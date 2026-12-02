@@ -1,0 +1,40 @@
+{
+ "char": "goblin",
+ "tres": "res://art_preview/goblin_frames.tres",
+ "idle": "idle",
+ "colors_idle_before": 37,
+ "colors_all_before": 96,
+ "colors_after": 20,
+ "palette": [
+  "#000000",
+  "#698149",
+  "#435841",
+  "#2a3a33",
+  "#181916",
+  "#816b51",
+  "#6a4f41",
+  "#524139",
+  "#68e774",
+  "#4f6644",
+  "#e1f5e0",
+  "#6e8a48",
+  "#2edc2e",
+  "#7f8d5a",
+  "#212b27",
+  "#44332e",
+  "#2b2120",
+  "#a3b697",
+  "#40ad42",
+  "#518e7c"
+ ],
+ "frames": 45,
+ "deltaE_mean": 1.29,
+ "deltaE_p95": 4.69,
+ "deltaE_max": 19.57,
+ "changed_px_ratio": 0.483,
+ "effect_anims_kept": [
+  "spawn"
+ ],
+ "frames_kept": 6,
+ "effect_colors": 9
+}

@@ -1,0 +1,40 @@
+{
+ "char": "sorcerer",
+ "tres": "res://art_preview/sorcerer_frames.tres",
+ "idle": "idle",
+ "colors_idle_before": 39,
+ "colors_all_before": 140,
+ "colors_after": 20,
+ "palette": [
+  "#050002",
+  "#99282f",
+  "#53212c",
+  "#2e131d",
+  "#421b26",
+  "#e0c3a8",
+  "#c88d60",
+  "#89406f",
+  "#8c86b0",
+  "#762c32",
+  "#af3437",
+  "#aa5c4a",
+  "#4d2d2d",
+  "#8e3b3e",
+  "#360f1a",
+  "#8a262d",
+  "#541822",
+  "#ac7252",
+  "#72483f",
+  "#733457"
+ ],
+ "frames": 52,
+ "deltaE_mean": 2.48,
+ "deltaE_p95": 9.08,
+ "deltaE_max": 18.45,
+ "changed_px_ratio": 0.402,
+ "effect_anims_kept": [
+  "dead"
+ ],
+ "frames_kept": 11,
+ "effect_colors": 33
+}
