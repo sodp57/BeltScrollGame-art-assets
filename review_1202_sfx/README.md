@@ -20,3 +20,6 @@
 - 규격(사운드 바이블 v1): 48kHz 16bit 모노 WAV, 시작 무음 ≤1ms, 끝 20ms 페이드, 피크 ≤ −1 dBTP,
   크기 강 0 / 중 −3 / 약 −6 dB(가장 큰 50ms RMS 기준). 숫자는 `list_detail.md`.
 - 재료: Kenney Impact Sounds·RPG Audio(CC0) + 코드 합성. 0원.
+
+## 12/02 등록 (사용자 검수 위임 → 숫자 판정)
+- 등급×재질 후보까지 109개로 늘려 `select_sfx.py`로 판정, 85개를 BSG `audio/sfx/<폴더>/`에 등록. 판정 표·이유 = `selection.md`. 후보는 지우지 않음(`files/`).
