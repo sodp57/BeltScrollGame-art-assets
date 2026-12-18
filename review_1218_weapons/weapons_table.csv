@@ -31,19 +31,19 @@ short_a2,숏소드,A,핏빛 맹세,Crimson Vow,31.0,0.66,1.38,1.05,16,8
 short_a3,숏소드,A,왕실 근위검,Royal Guard Blade,31.0,0.66,1.44,1.08,16,8
 short_s1,숏소드,S,카른웨난,Carnwennan,31.0,0.66,1.57,1.14,20,9
 short_s2,숏소드,S,클라렌트,Clarent,31.0,0.66,1.7,1.2,20,9
-axe_d1,양날 도끼,D,나무꾼의 양날도끼,Woodsman's Double Axe,40.5,0.86,1.12,1.28,7,8
-axe_d2,양날 도끼,D,무쇠 양날도끼,Iron Double Axe,40.0,0.85,1.19,1.32,7,8
-axe_d3,양날 도끼,D,광부의 양날도끼,Miner's Double Axe,40.5,0.86,1.25,1.35,7,8
-axe_d4,양날 도끼,D,병사의 양날도끼,Footman's Double Axe,41.0,0.87,1.31,1.38,7,8
-axe_c1,양날 도끼,C,강철 양날도끼,Steel Double Axe,41.5,0.88,1.38,1.42,9,8
-axe_c2,양날 도끼,C,띠쇠 양날도끼,Banded Double Axe,40.5,0.86,1.44,1.45,9,8
-axe_c3,양날 도끼,C,초승달 양날도끼,Crescent Double Axe,43.0,0.92,1.5,1.49,9,8
-axe_c4,양날 도끼,C,성문 파괴자,Gatebreaker,41.0,0.87,1.56,1.52,9,8
-axe_b1,양날 도끼,B,푸른 강철 라브리스,Bluesteel Labrys,43.0,0.92,1.69,1.59,11,9
-axe_b2,양날 도끼,B,서리 쌍날도끼,Frostcleaver,43.0,0.92,1.75,1.62,11,9
-axe_b3,양날 도끼,B,폭풍 양날도끼,Stormcleaver,43.0,0.92,1.81,1.65,11,9
-axe_a1,양날 도끼,A,용비늘 도끼,Dragonscale Axe,44.0,0.94,1.94,1.72,13,10
-axe_a2,양날 도끼,A,황금 나비도끼,Golden Butterfly Axe,44.0,0.94,2.03,1.77,13,10
-axe_a3,양날 도끼,A,피의 맹세 도끼,Bloodoath Axe,44.0,0.94,2.12,1.82,13,9
-axe_s1,양날 도끼,S,펜드래곤의 분노,Pendragon's Wrath,45.0,0.96,2.31,1.92,17,11
-axe_s2,양날 도끼,S,아발론의 쌍월,Twin Moons of Avalon,45.0,0.96,2.5,2.03,17,11
+axe_d1,양날 도끼,D,나무꾼의 양날도끼,Woodsman's Double Axe,35.0,0.75,1.12,1.28,7,8
+axe_d2,양날 도끼,D,무쇠 양날도끼,Iron Double Axe,34.5,0.74,1.19,1.32,7,8
+axe_d3,양날 도끼,D,광부의 양날도끼,Miner's Double Axe,35.0,0.75,1.25,1.35,7,8
+axe_d4,양날 도끼,D,병사의 양날도끼,Footman's Double Axe,35.5,0.76,1.31,1.38,7,8
+axe_c1,양날 도끼,C,강철 양날도끼,Steel Double Axe,36.0,0.77,1.38,1.42,9,8
+axe_c2,양날 도끼,C,띠쇠 양날도끼,Banded Double Axe,35.0,0.75,1.44,1.45,9,8
+axe_c3,양날 도끼,C,초승달 양날도끼,Crescent Double Axe,37.0,0.79,1.5,1.49,9,8
+axe_c4,양날 도끼,C,성문 파괴자,Gatebreaker,35.5,0.76,1.56,1.52,9,8
+axe_b1,양날 도끼,B,푸른 강철 라브리스,Bluesteel Labrys,37.5,0.8,1.69,1.59,11,9
+axe_b2,양날 도끼,B,서리 쌍날도끼,Frostcleaver,37.0,0.79,1.75,1.62,11,9
+axe_b3,양날 도끼,B,폭풍 양날도끼,Stormcleaver,36.5,0.78,1.81,1.65,11,9
+axe_a1,양날 도끼,A,용비늘 도끼,Dragonscale Axe,37.5,0.8,1.94,1.72,13,10
+axe_a2,양날 도끼,A,황금 나비도끼,Golden Butterfly Axe,38.5,0.82,2.03,1.77,13,10
+axe_a3,양날 도끼,A,피의 맹세 도끼,Bloodoath Axe,37.5,0.8,2.12,1.82,13,9
+axe_s1,양날 도끼,S,펜드래곤의 분노,Pendragon's Wrath,39.0,0.83,2.31,1.92,17,11
+axe_s2,양날 도끼,S,아발론의 쌍월,Twin Moons of Avalon,38.5,0.82,2.5,2.03,17,11
