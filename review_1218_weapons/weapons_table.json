@@ -9,7 +9,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 0.9,
   "knockback_mul": 0.95,
-  "colours": 6
+  "colours": 6,
+  "element": "NONE"
  },
  {
   "id": "long_d2",
@@ -21,7 +22,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 0.95,
   "knockback_mul": 0.97,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "long_d3",
@@ -33,7 +35,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.0,
   "knockback_mul": 1.0,
-  "colours": 6
+  "colours": 6,
+  "element": "NONE"
  },
  {
   "id": "long_d4",
@@ -45,7 +48,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.05,
   "knockback_mul": 1.02,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "long_c1",
@@ -57,7 +61,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.1,
   "knockback_mul": 1.05,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "long_c2",
@@ -69,7 +74,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.15,
   "knockback_mul": 1.07,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "long_c3",
@@ -81,7 +87,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.2,
   "knockback_mul": 1.1,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "long_c4",
@@ -93,7 +100,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.25,
   "knockback_mul": 1.12,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "long_b1",
@@ -105,7 +113,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.35,
   "knockback_mul": 1.18,
-  "colours": 8
+  "colours": 8,
+  "element": "LIGHTNING"
  },
  {
   "id": "long_b2",
@@ -117,7 +126,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.4,
   "knockback_mul": 1.2,
-  "colours": 8
+  "colours": 8,
+  "element": "HOLY"
  },
  {
   "id": "long_b3",
@@ -129,7 +139,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.45,
   "knockback_mul": 1.23,
-  "colours": 8
+  "colours": 8,
+  "element": "ICE"
  },
  {
   "id": "long_a1",
@@ -141,7 +152,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.55,
   "knockback_mul": 1.27,
-  "colours": 9
+  "colours": 9,
+  "element": "FIRE"
  },
  {
   "id": "long_a2",
@@ -153,7 +165,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.62,
   "knockback_mul": 1.31,
-  "colours": 8
+  "colours": 8,
+  "element": "BLOOD"
  },
  {
   "id": "long_a3",
@@ -165,7 +178,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.7,
   "knockback_mul": 1.35,
-  "colours": 9
+  "colours": 9,
+  "element": "HOLY"
  },
  {
   "id": "long_s1",
@@ -177,7 +191,8 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.85,
   "knockback_mul": 1.43,
-  "colours": 8
+  "colours": 8,
+  "element": "HOLY"
  },
  {
   "id": "long_s2",
@@ -189,7 +204,8 @@
   "attack_range_ratio": 1.0,
   "damage_mul": 2.0,
   "knockback_mul": 1.5,
-  "colours": 10
+  "colours": 10,
+  "element": "HOLY"
  },
  {
   "id": "short_d1",
@@ -201,7 +217,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.77,
   "knockback_mul": 0.76,
-  "colours": 6
+  "colours": 6,
+  "element": "NONE"
  },
  {
   "id": "short_d2",
@@ -213,7 +230,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.81,
   "knockback_mul": 0.78,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "short_d3",
@@ -225,7 +243,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.85,
   "knockback_mul": 0.8,
-  "colours": 6
+  "colours": 6,
+  "element": "NONE"
  },
  {
   "id": "short_d4",
@@ -237,7 +256,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.89,
   "knockback_mul": 0.82,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "short_c1",
@@ -249,7 +269,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.94,
   "knockback_mul": 0.84,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "short_c2",
@@ -261,7 +282,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.98,
   "knockback_mul": 0.86,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "short_c3",
@@ -273,7 +295,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.02,
   "knockback_mul": 0.88,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "short_c4",
@@ -285,7 +308,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.06,
   "knockback_mul": 0.9,
-  "colours": 7
+  "colours": 7,
+  "element": "NONE"
  },
  {
   "id": "short_b1",
@@ -297,7 +321,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.15,
   "knockback_mul": 0.94,
-  "colours": 8
+  "colours": 8,
+  "element": "ICE"
  },
  {
   "id": "short_b2",
@@ -309,7 +334,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.19,
   "knockback_mul": 0.96,
-  "colours": 8
+  "colours": 8,
+  "element": "POISON"
  },
  {
   "id": "short_b3",
@@ -321,7 +347,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.23,
   "knockback_mul": 0.98,
-  "colours": 8
+  "colours": 8,
+  "element": "HOLY"
  },
  {
   "id": "short_a1",
@@ -333,7 +360,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.32,
   "knockback_mul": 1.02,
-  "colours": 8
+  "colours": 8,
+  "element": "POISON"
  },
  {
   "id": "short_a2",
@@ -345,7 +373,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.38,
   "knockback_mul": 1.05,
-  "colours": 8
+  "colours": 8,
+  "element": "BLOOD"
  },
  {
   "id": "short_a3",
@@ -357,7 +386,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.44,
   "knockback_mul": 1.08,
-  "colours": 8
+  "colours": 8,
+  "element": "LIGHTNING"
  },
  {
   "id": "short_s1",
@@ -369,7 +399,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.57,
   "knockback_mul": 1.14,
-  "colours": 9
+  "colours": 9,
+  "element": "BLOOD"
  },
  {
   "id": "short_s2",
@@ -381,7 +412,8 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.7,
   "knockback_mul": 1.2,
-  "colours": 9
+  "colours": 9,
+  "element": "FIRE"
  },
  {
   "id": "axe_d1",
@@ -393,7 +425,8 @@
   "attack_range_ratio": 0.75,
   "damage_mul": 1.12,
   "knockback_mul": 1.28,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_d2",
@@ -405,7 +438,8 @@
   "attack_range_ratio": 0.74,
   "damage_mul": 1.19,
   "knockback_mul": 1.32,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_d3",
@@ -417,7 +451,8 @@
   "attack_range_ratio": 0.75,
   "damage_mul": 1.25,
   "knockback_mul": 1.35,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_d4",
@@ -429,7 +464,8 @@
   "attack_range_ratio": 0.76,
   "damage_mul": 1.31,
   "knockback_mul": 1.38,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_c1",
@@ -441,7 +477,8 @@
   "attack_range_ratio": 0.77,
   "damage_mul": 1.38,
   "knockback_mul": 1.42,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_c2",
@@ -453,7 +490,8 @@
   "attack_range_ratio": 0.75,
   "damage_mul": 1.44,
   "knockback_mul": 1.45,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_c3",
@@ -465,7 +503,8 @@
   "attack_range_ratio": 0.79,
   "damage_mul": 1.5,
   "knockback_mul": 1.49,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_c4",
@@ -477,7 +516,8 @@
   "attack_range_ratio": 0.76,
   "damage_mul": 1.56,
   "knockback_mul": 1.52,
-  "colours": 8
+  "colours": 8,
+  "element": "NONE"
  },
  {
   "id": "axe_b1",
@@ -489,7 +529,8 @@
   "attack_range_ratio": 0.8,
   "damage_mul": 1.69,
   "knockback_mul": 1.59,
-  "colours": 9
+  "colours": 9,
+  "element": "LIGHTNING"
  },
  {
   "id": "axe_b2",
@@ -501,7 +542,8 @@
   "attack_range_ratio": 0.79,
   "damage_mul": 1.75,
   "knockback_mul": 1.62,
-  "colours": 9
+  "colours": 9,
+  "element": "ICE"
  },
  {
   "id": "axe_b3",
@@ -513,7 +555,8 @@
   "attack_range_ratio": 0.78,
   "damage_mul": 1.81,
   "knockback_mul": 1.65,
-  "colours": 9
+  "colours": 9,
+  "element": "LIGHTNING"
  },
  {
   "id": "axe_a1",
@@ -525,7 +568,8 @@
   "attack_range_ratio": 0.8,
   "damage_mul": 1.94,
   "knockback_mul": 1.72,
-  "colours": 10
+  "colours": 10,
+  "element": "FIRE"
  },
  {
   "id": "axe_a2",
@@ -537,7 +581,8 @@
   "attack_range_ratio": 0.82,
   "damage_mul": 2.03,
   "knockback_mul": 1.77,
-  "colours": 10
+  "colours": 10,
+  "element": "HOLY"
  },
  {
   "id": "axe_a3",
@@ -549,7 +594,8 @@
   "attack_range_ratio": 0.8,
   "damage_mul": 2.12,
   "knockback_mul": 1.82,
-  "colours": 9
+  "colours": 9,
+  "element": "BLOOD"
  },
  {
   "id": "axe_s1",
@@ -561,7 +607,8 @@
   "attack_range_ratio": 0.83,
   "damage_mul": 2.31,
   "knockback_mul": 1.92,
-  "colours": 11
+  "colours": 11,
+  "element": "FIRE"
  },
  {
   "id": "axe_s2",
@@ -573,6 +620,7 @@
   "attack_range_ratio": 0.82,
   "damage_mul": 2.5,
   "knockback_mul": 2.03,
-  "colours": 11
+  "colours": 11,
+  "element": "ICE"
  }
 ]
