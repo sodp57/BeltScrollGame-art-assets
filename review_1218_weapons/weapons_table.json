@@ -205,7 +205,7 @@
   "damage_mul": 2.0,
   "knockback_mul": 1.5,
   "durability": 18,
-  "colours": 11
+  "colours": 10
  },
  {
   "id": "short_d1",
