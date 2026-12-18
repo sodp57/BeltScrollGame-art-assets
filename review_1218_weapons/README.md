@@ -5,7 +5,7 @@
 ## 파일
 - `sheet_long.png` · `sheet_short.png` · `sheet_axe.png` — 클래스별 무기 16개 × (대기 f00 | 1타 f07), 2배. 이름 색 = 등급(D 회색 · C 초록 · B 파랑 · A 보라 · S 주황).
 - `combo_<클래스>_DAS_30fps.mp4` — 대표 D·A·S 무기의 대기 → 1·2·3타 → 대기, 30fps, 게임 박자(20fps × 프레임 길이). 프레임 합성본이고, 게임 화면 영상은 게임 연결 뒤에.
-- `weapons_table.csv` / `.md` / `.json` — 48개 id·클래스·등급·이름(한/영)·끝 길이(px)·attack_range_ratio·피해×·넉백×·내구·색 수.
+- `weapons_table.csv` / `.md` / `.json` — 48개 id·클래스·등급·이름(한/영)·끝 길이(px)·attack_range_ratio·피해×·넉백×·색 수(내구는 12/18 사용자 결정으로 없앰).
 
 ## 숫자
 - 롱소드 C1 "강철 롱소드" = 지금 칼: 설치 프레임과 1~14px 차이(팔레트 반올림).

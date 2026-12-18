@@ -9,7 +9,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 0.9,
   "knockback_mul": 0.95,
-  "durability": 8,
   "colours": 6
  },
  {
@@ -22,7 +21,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 0.95,
   "knockback_mul": 0.97,
-  "durability": 8,
   "colours": 7
  },
  {
@@ -35,7 +33,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.0,
   "knockback_mul": 1.0,
-  "durability": 8,
   "colours": 6
  },
  {
@@ -48,7 +45,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.05,
   "knockback_mul": 1.02,
-  "durability": 8,
   "colours": 7
  },
  {
@@ -61,7 +57,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.1,
   "knockback_mul": 1.05,
-  "durability": 10,
   "colours": 7
  },
  {
@@ -74,7 +69,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.15,
   "knockback_mul": 1.07,
-  "durability": 10,
   "colours": 7
  },
  {
@@ -87,7 +81,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.2,
   "knockback_mul": 1.1,
-  "durability": 10,
   "colours": 7
  },
  {
@@ -100,7 +93,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.25,
   "knockback_mul": 1.12,
-  "durability": 10,
   "colours": 7
  },
  {
@@ -113,7 +105,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.35,
   "knockback_mul": 1.18,
-  "durability": 12,
   "colours": 8
  },
  {
@@ -126,7 +117,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.4,
   "knockback_mul": 1.2,
-  "durability": 12,
   "colours": 8
  },
  {
@@ -139,7 +129,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.45,
   "knockback_mul": 1.23,
-  "durability": 12,
   "colours": 8
  },
  {
@@ -152,7 +141,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.55,
   "knockback_mul": 1.27,
-  "durability": 14,
   "colours": 9
  },
  {
@@ -165,7 +153,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.62,
   "knockback_mul": 1.31,
-  "durability": 14,
   "colours": 8
  },
  {
@@ -178,7 +165,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.7,
   "knockback_mul": 1.35,
-  "durability": 14,
   "colours": 9
  },
  {
@@ -191,7 +177,6 @@
   "attack_range_ratio": 0.98,
   "damage_mul": 1.85,
   "knockback_mul": 1.43,
-  "durability": 18,
   "colours": 8
  },
  {
@@ -204,7 +189,6 @@
   "attack_range_ratio": 1.0,
   "damage_mul": 2.0,
   "knockback_mul": 1.5,
-  "durability": 18,
   "colours": 10
  },
  {
@@ -217,7 +201,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.77,
   "knockback_mul": 0.76,
-  "durability": 10,
   "colours": 6
  },
  {
@@ -230,7 +213,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.81,
   "knockback_mul": 0.78,
-  "durability": 10,
   "colours": 7
  },
  {
@@ -243,7 +225,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.85,
   "knockback_mul": 0.8,
-  "durability": 10,
   "colours": 6
  },
  {
@@ -256,7 +237,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.89,
   "knockback_mul": 0.82,
-  "durability": 10,
   "colours": 7
  },
  {
@@ -269,7 +249,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.94,
   "knockback_mul": 0.84,
-  "durability": 12,
   "colours": 7
  },
  {
@@ -282,7 +261,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 0.98,
   "knockback_mul": 0.86,
-  "durability": 12,
   "colours": 7
  },
  {
@@ -295,7 +273,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.02,
   "knockback_mul": 0.88,
-  "durability": 12,
   "colours": 7
  },
  {
@@ -308,7 +285,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.06,
   "knockback_mul": 0.9,
-  "durability": 12,
   "colours": 7
  },
  {
@@ -321,7 +297,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.15,
   "knockback_mul": 0.94,
-  "durability": 14,
   "colours": 8
  },
  {
@@ -334,7 +309,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.19,
   "knockback_mul": 0.96,
-  "durability": 14,
   "colours": 8
  },
  {
@@ -347,7 +321,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.23,
   "knockback_mul": 0.98,
-  "durability": 14,
   "colours": 8
  },
  {
@@ -360,7 +333,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.32,
   "knockback_mul": 1.02,
-  "durability": 16,
   "colours": 8
  },
  {
@@ -373,7 +345,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.38,
   "knockback_mul": 1.05,
-  "durability": 16,
   "colours": 8
  },
  {
@@ -386,7 +357,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.44,
   "knockback_mul": 1.08,
-  "durability": 16,
   "colours": 8
  },
  {
@@ -399,7 +369,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.57,
   "knockback_mul": 1.14,
-  "durability": 20,
   "colours": 9
  },
  {
@@ -412,7 +381,6 @@
   "attack_range_ratio": 0.66,
   "damage_mul": 1.7,
   "knockback_mul": 1.2,
-  "durability": 20,
   "colours": 9
  },
  {
@@ -425,7 +393,6 @@
   "attack_range_ratio": 0.75,
   "damage_mul": 1.12,
   "knockback_mul": 1.28,
-  "durability": 7,
   "colours": 8
  },
  {
@@ -438,7 +405,6 @@
   "attack_range_ratio": 0.74,
   "damage_mul": 1.19,
   "knockback_mul": 1.32,
-  "durability": 7,
   "colours": 8
  },
  {
@@ -451,7 +417,6 @@
   "attack_range_ratio": 0.75,
   "damage_mul": 1.25,
   "knockback_mul": 1.35,
-  "durability": 7,
   "colours": 8
  },
  {
@@ -464,7 +429,6 @@
   "attack_range_ratio": 0.76,
   "damage_mul": 1.31,
   "knockback_mul": 1.38,
-  "durability": 7,
   "colours": 8
  },
  {
@@ -477,7 +441,6 @@
   "attack_range_ratio": 0.77,
   "damage_mul": 1.38,
   "knockback_mul": 1.42,
-  "durability": 9,
   "colours": 8
  },
  {
@@ -490,7 +453,6 @@
   "attack_range_ratio": 0.75,
   "damage_mul": 1.44,
   "knockback_mul": 1.45,
-  "durability": 9,
   "colours": 8
  },
  {
@@ -503,7 +465,6 @@
   "attack_range_ratio": 0.79,
   "damage_mul": 1.5,
   "knockback_mul": 1.49,
-  "durability": 9,
   "colours": 8
  },
  {
@@ -516,7 +477,6 @@
   "attack_range_ratio": 0.76,
   "damage_mul": 1.56,
   "knockback_mul": 1.52,
-  "durability": 9,
   "colours": 8
  },
  {
@@ -529,7 +489,6 @@
   "attack_range_ratio": 0.8,
   "damage_mul": 1.69,
   "knockback_mul": 1.59,
-  "durability": 11,
   "colours": 9
  },
  {
@@ -542,7 +501,6 @@
   "attack_range_ratio": 0.79,
   "damage_mul": 1.75,
   "knockback_mul": 1.62,
-  "durability": 11,
   "colours": 9
  },
  {
@@ -555,7 +513,6 @@
   "attack_range_ratio": 0.78,
   "damage_mul": 1.81,
   "knockback_mul": 1.65,
-  "durability": 11,
   "colours": 9
  },
  {
@@ -568,7 +525,6 @@
   "attack_range_ratio": 0.8,
   "damage_mul": 1.94,
   "knockback_mul": 1.72,
-  "durability": 13,
   "colours": 10
  },
  {
@@ -581,7 +537,6 @@
   "attack_range_ratio": 0.82,
   "damage_mul": 2.03,
   "knockback_mul": 1.77,
-  "durability": 13,
   "colours": 10
  },
  {
@@ -594,7 +549,6 @@
   "attack_range_ratio": 0.8,
   "damage_mul": 2.12,
   "knockback_mul": 1.82,
-  "durability": 13,
   "colours": 9
  },
  {
@@ -607,7 +561,6 @@
   "attack_range_ratio": 0.83,
   "damage_mul": 2.31,
   "knockback_mul": 1.92,
-  "durability": 17,
   "colours": 11
  },
  {
@@ -620,7 +573,6 @@
   "attack_range_ratio": 0.82,
   "damage_mul": 2.5,
   "knockback_mul": 2.03,
-  "durability": 17,
   "colours": 11
  }
 ]
