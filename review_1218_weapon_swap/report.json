@@ -1,0 +1,118 @@
+{
+ "combat_idle_se": [
+  {
+   "f": 0,
+   "sword_px": 319,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 1,
+   "sword_px": 319,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 2,
+   "sword_px": 319,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 3,
+   "sword_px": 319,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  }
+ ],
+ "attack_1_se": [
+  {
+   "f": 0,
+   "sword_px": 350,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 1,
+   "sword_px": 352,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 2,
+   "sword_px": 336,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 3,
+   "sword_px": 367,
+   "unmapped": 0,
+   "redraw_vs_installed": 1,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 4,
+   "sword_px": 365,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 5,
+   "sword_px": 343,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 6,
+   "sword_px": 355,
+   "unmapped": 0,
+   "redraw_vs_installed": 2,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 7,
+   "sword_px": 345,
+   "unmapped": 0,
+   "redraw_vs_installed": 1,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 8,
+   "sword_px": 350,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 9,
+   "sword_px": 360,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 10,
+   "sword_px": 342,
+   "unmapped": 0,
+   "redraw_vs_installed": 2,
+   "body_px_changed_outside_sword": 0
+  },
+  {
+   "f": 11,
+   "sword_px": 335,
+   "unmapped": 0,
+   "redraw_vs_installed": 0,
+   "body_px_changed_outside_sword": 0
+  }
+ ]
+}

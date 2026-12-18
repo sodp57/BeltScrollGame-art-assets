@@ -1,0 +1,44 @@
+{
+ "combat_idle_se f00": {
+  "inpaint": {
+   "px": 615,
+   "span_x": 51,
+   "span_y": 28,
+   "metal": 125
+  },
+  "code": {
+   "px": 440,
+   "span_x": 54,
+   "span_y": 25,
+   "metal": 142
+  }
+ },
+ "attack_1_se f07": {
+  "inpaint": {
+   "px": 442,
+   "span_x": 51,
+   "span_y": 25,
+   "metal": 92
+  },
+  "code": {
+   "px": 445,
+   "span_x": 48,
+   "span_y": 20,
+   "metal": 143
+  }
+ },
+ "code_all_attack_1_metal": [
+  142,
+  147,
+  143,
+  140,
+  144,
+  143,
+  146,
+  143,
+  142,
+  145,
+  142,
+  147
+ ]
+}
