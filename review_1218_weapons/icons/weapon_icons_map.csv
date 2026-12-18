@@ -1,0 +1,49 @@
+﻿id,class,grade,item_name(en),ko,icon,hud
+long_d1,long,D,Worn Longsword,낡은 롱소드,art/items/icons/long_d1.png,art/items/icons/hud/long_d1.png
+long_d2,long,D,Iron Longsword,무쇠 롱소드,art/items/icons/long_d2.png,art/items/icons/hud/long_d2.png
+long_d3,long,D,Footman's Longsword,병사의 롱소드,art/items/icons/long_d3.png,art/items/icons/hud/long_d3.png
+long_d4,long,D,Patrol Longsword,순찰대 롱소드,art/items/icons/long_d4.png,art/items/icons/hud/long_d4.png
+long_c1,long,C,Steel Longsword,강철 롱소드,art/items/icons/long_c1.png,art/items/icons/hud/long_c1.png
+long_c2,long,C,Order Longsword,기사단 롱소드,art/items/icons/long_c2.png,art/items/icons/hud/long_c2.png
+long_c3,long,C,Broadblade Longsword,넓은날 롱소드,art/items/icons/long_c3.png,art/items/icons/hud/long_c3.png
+long_c4,long,C,Keep Warden's Sword,성채 수호검,art/items/icons/long_c4.png,art/items/icons/hud/long_c4.png
+long_b1,long,B,Bluesteel Longsword,푸른 강철 장검,art/items/icons/long_b1.png,art/items/icons/hud/long_b1.png
+long_b2,long,B,Silver Oath Blade,은빛 맹세검,art/items/icons/long_b2.png,art/items/icons/hud/long_b2.png
+long_b3,long,B,Galecutter,바람 가르는 검,art/items/icons/long_b3.png,art/items/icons/hud/long_b3.png
+long_a1,long,A,Lionheart Blade,사자왕의 검,art/items/icons/long_a1.png,art/items/icons/hud/long_a1.png
+long_a2,long,A,Twilight Longsword,황혼의 장검,art/items/icons/long_a2.png,art/items/icons/hud/long_a2.png
+long_a3,long,A,Round Table Sword,원탁의 검,art/items/icons/long_a3.png,art/items/icons/hud/long_a3.png
+long_s1,long,S,Caliburn,칼리번,art/items/icons/long_s1.png,art/items/icons/hud/long_s1.png
+long_s2,long,S,Excalibur,엑스칼리버,art/items/icons/long_s2.png,art/items/icons/hud/long_s2.png
+short_d1,short,D,Rusty Shortsword,녹슨 숏소드,art/items/icons/short_d1.png,art/items/icons/hud/short_d1.png
+short_d2,short,D,Iron Shortsword,무쇠 숏소드,art/items/icons/short_d2.png,art/items/icons/hud/short_d2.png
+short_d3,short,D,Squire's Shortsword,종자의 숏소드,art/items/icons/short_d3.png,art/items/icons/hud/short_d3.png
+short_d4,short,D,Hunter's Shortsword,사냥꾼의 숏소드,art/items/icons/short_d4.png,art/items/icons/hud/short_d4.png
+short_c1,short,C,Steel Shortsword,강철 숏소드,art/items/icons/short_c1.png,art/items/icons/hud/short_c1.png
+short_c2,short,C,Gladius,글라디우스,art/items/icons/short_c2.png,art/items/icons/hud/short_c2.png
+short_c3,short,C,Watchman's Shortsword,경비병 숏소드,art/items/icons/short_c3.png,art/items/icons/hud/short_c3.png
+short_c4,short,C,Barbed Shortsword,가시날 숏소드,art/items/icons/short_c4.png,art/items/icons/hud/short_c4.png
+short_b1,short,B,Frostbite,서리 숏소드,art/items/icons/short_b1.png,art/items/icons/hud/short_b1.png
+short_b2,short,B,Bronze Leafblade,청동 잎날검,art/items/icons/short_b2.png,art/items/icons/hud/short_b2.png
+short_b3,short,B,Silver Stinger,은빛 송곳검,art/items/icons/short_b3.png,art/items/icons/hud/short_b3.png
+short_a1,short,A,Viper's Fang,독사의 송곳니,art/items/icons/short_a1.png,art/items/icons/hud/short_a1.png
+short_a2,short,A,Crimson Vow,핏빛 맹세,art/items/icons/short_a2.png,art/items/icons/hud/short_a2.png
+short_a3,short,A,Royal Guard Blade,왕실 근위검,art/items/icons/short_a3.png,art/items/icons/hud/short_a3.png
+short_s1,short,S,Carnwennan,카른웨난,art/items/icons/short_s1.png,art/items/icons/hud/short_s1.png
+short_s2,short,S,Clarent,클라렌트,art/items/icons/short_s2.png,art/items/icons/hud/short_s2.png
+axe_d1,axe,D,Woodsman's Double Axe,나무꾼의 양날도끼,art/items/icons/axe_d1.png,art/items/icons/hud/axe_d1.png
+axe_d2,axe,D,Iron Double Axe,무쇠 양날도끼,art/items/icons/axe_d2.png,art/items/icons/hud/axe_d2.png
+axe_d3,axe,D,Miner's Double Axe,광부의 양날도끼,art/items/icons/axe_d3.png,art/items/icons/hud/axe_d3.png
+axe_d4,axe,D,Footman's Double Axe,병사의 양날도끼,art/items/icons/axe_d4.png,art/items/icons/hud/axe_d4.png
+axe_c1,axe,C,Steel Double Axe,강철 양날도끼,art/items/icons/axe_c1.png,art/items/icons/hud/axe_c1.png
+axe_c2,axe,C,Banded Double Axe,띠쇠 양날도끼,art/items/icons/axe_c2.png,art/items/icons/hud/axe_c2.png
+axe_c3,axe,C,Crescent Double Axe,초승달 양날도끼,art/items/icons/axe_c3.png,art/items/icons/hud/axe_c3.png
+axe_c4,axe,C,Gatebreaker,성문 파괴자,art/items/icons/axe_c4.png,art/items/icons/hud/axe_c4.png
+axe_b1,axe,B,Bluesteel Labrys,푸른 강철 라브리스,art/items/icons/axe_b1.png,art/items/icons/hud/axe_b1.png
+axe_b2,axe,B,Frostcleaver,서리 쌍날도끼,art/items/icons/axe_b2.png,art/items/icons/hud/axe_b2.png
+axe_b3,axe,B,Stormcleaver,폭풍 양날도끼,art/items/icons/axe_b3.png,art/items/icons/hud/axe_b3.png
+axe_a1,axe,A,Dragonscale Axe,용비늘 도끼,art/items/icons/axe_a1.png,art/items/icons/hud/axe_a1.png
+axe_a2,axe,A,Golden Butterfly Axe,황금 나비도끼,art/items/icons/axe_a2.png,art/items/icons/hud/axe_a2.png
+axe_a3,axe,A,Bloodoath Axe,피의 맹세 도끼,art/items/icons/axe_a3.png,art/items/icons/hud/axe_a3.png
+axe_s1,axe,S,Pendragon's Wrath,펜드래곤의 분노,art/items/icons/axe_s1.png,art/items/icons/hud/axe_s1.png
+axe_s2,axe,S,Twin Moons of Avalon,아발론의 쌍월,art/items/icons/axe_s2.png,art/items/icons/hud/axe_s2.png
