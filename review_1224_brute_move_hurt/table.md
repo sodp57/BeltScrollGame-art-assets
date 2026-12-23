@@ -18,22 +18,22 @@
 ## hurt
 | 장 | ms | 철퇴 가로x세로 | 앞 장과 변화율 | 덩어리 | 털 px | 여유 위/오른쪽 |
 |---|---|---|---|---|---|---|
-| f00 hit | 50 | 23x24 | 42% | 1 | 206 | 77/49 |
-| f01 recoil | 90 | 24x25 | 20% | 1 | 211 | 78/54 |
-| f02 settle | 70 | 28x24 | 20% | 1 | 210 | 78/48 |
-| f03 back | 70 | 27x24 | 34% | 1 | 210 | 76/39 |
-| A로 | | | 32% | | | |
+| f00 hit | 50 | 24x32 | 55% | 1 | 172 | 80/56 |
+| f01 recoil | 90 | 23x24 | 20% | 1 | 190 | 83/58 |
+| f02 settle | 70 | 25x23 | 24% | 1 | 189 | 80/50 |
+| f03 back | 70 | 24x24 | 35% | 1 | 196 | 78/42 |
+| A로 | | | 38% | | | |
 
 디딘 가까운 발 f06~f00: 가운데 x [67.0, 65.0, 62.5, 59.5, 57.0, 53.5, 52.0], 2.4px/장 기준과의 차 [0.0, 0.4, 0.3, -0.3, -0.4, -1.5, -0.6]
 디딘 먼 발 f00~f04: 가운데 x [83.5, 81.0, 78.0, 76.0, 73.5], 2.4px/장 기준과의 차 [0.0, -0.1, -0.7, -0.3, -0.4]
 
 피격과 예고 실루엣 겹침(IoU)·철퇴 머리 높이 차(피격이 아래면 +)
-hit vs brace: 62%, +47px
-recoil vs brace: 61%, +58px
-settle vs brace: 65%, +54px
-hit vs back: 66%, +66px
-recoil vs back: 66%, +78px
-settle vs back: 68%, +73px
-hit vs hold: 47%, +99px
-recoil vs hold: 48%, +111px
-settle vs hold: 47%, +106px
+hit vs brace: 47%, +51px
+recoil vs brace: 50%, +57px
+settle vs brace: 57%, +53px
+hit vs back: 51%, +70px
+recoil vs back: 55%, +76px
+settle vs back: 62%, +73px
+hit vs hold: 40%, +103px
+recoil vs hold: 38%, +109px
+settle vs hold: 42%, +106px
