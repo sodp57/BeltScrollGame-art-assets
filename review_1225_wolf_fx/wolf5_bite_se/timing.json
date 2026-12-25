@@ -1,0 +1,62 @@
+{
+ "animation": "wolf5_bite_se",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  3.6,
+  5.4,
+  9.6,
+  7.8,
+  2.4,
+  2.22,
+  6.6,
+  8.4,
+  7.8,
+  7.2
+ ],
+ "duration_ms": 1017,
+ "frame_ms": [
+  60,
+  90,
+  160,
+  130,
+  40,
+  37,
+  110,
+  140,
+  130,
+  120
+ ],
+ "frame_size": [
+  224,
+  160
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  112,
+  148
+ ],
+ "frame_centre_from_origin_east": [
+  0.0,
+  -68.0
+ ],
+ "biggest_frame": 6,
+ "opaque_px": [
+  0,
+  0,
+  0,
+  0,
+  187,
+  468,
+  742,
+  0,
+  0,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "layer": "front",
+ "recipe": "tools/wolf_v5_fx.py",
+ "note": "FRAME-SYNCED to wolf_v5 attack (10 f), hit f06 = 517 ms"
+}
