@@ -1,0 +1,62 @@
+{
+ "animation": "orc5_smash_se",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  3.6,
+  5.4,
+  10.2,
+  2.4,
+  2.4,
+  6.6,
+  9.0,
+  6.6,
+  6.6,
+  7.2
+ ],
+ "duration_ms": 1000,
+ "frame_ms": [
+  60,
+  90,
+  170,
+  40,
+  40,
+  110,
+  150,
+  110,
+  110,
+  120
+ ],
+ "frame_size": [
+  256,
+  160
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  128,
+  148
+ ],
+ "frame_centre_from_origin_east": [
+  0.0,
+  -68.0
+ ],
+ "biggest_frame": 5,
+ "opaque_px": [
+  0,
+  0,
+  0,
+  245,
+  369,
+  786,
+  0,
+  0,
+  0,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "layer": "front",
+ "recipe": "tools/orc_v5_fx.py",
+ "note": "FRAME-SYNCED to orc_v5 smash (10 f), hit f05 = 400 ms"
+}
