@@ -1,0 +1,65 @@
+{
+ "animation": "goblin5_stab_se",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  3.6,
+  5.4,
+  9.6,
+  5.58,
+  2.4,
+  2.4,
+  6.6,
+  6.0,
+  4.8,
+  3.6,
+  3.0
+ ],
+ "duration_ms": 883,
+ "frame_ms": [
+  60,
+  90,
+  160,
+  93,
+  40,
+  40,
+  110,
+  100,
+  80,
+  60,
+  50
+ ],
+ "frame_size": [
+  224,
+  160
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  112,
+  148
+ ],
+ "frame_centre_from_origin_east": [
+  0.0,
+  -68.0
+ ],
+ "biggest_frame": 6,
+ "opaque_px": [
+  0,
+  0,
+  0,
+  0,
+  60,
+  75,
+  96,
+  0,
+  0,
+  0,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "layer": "front",
+ "recipe": "tools/goblin_v5_fx.py",
+ "note": "FRAME-SYNCED to goblin_v5 attack (11 f), hit f06 = 483 ms"
+}
