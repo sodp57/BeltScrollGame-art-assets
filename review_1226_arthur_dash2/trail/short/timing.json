@@ -1,0 +1,31 @@
+{
+ "animation": "gs_dash_sweep_se",
+ "weapon_length": "short",
+ "durations_ms": [
+  60,
+  60,
+  60,
+  70,
+  100,
+  100
+ ],
+ "loop": false,
+ "frame_size": [
+  192,
+  160
+ ],
+ "origin_in_frame": [
+  96,
+  148
+ ],
+ "opaque_px": [
+  0,
+  0,
+  795,
+  124,
+  0,
+  0
+ ],
+ "scale": 3,
+ "note": "SYNCED trail: play with the dash body from its first frame"
+}
