@@ -1,0 +1,43 @@
+{
+ "animation": "cw_spark_lightning_l",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  2.25,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  1.25
+ ],
+ "duration_ms": 400.0,
+ "frame_size": [
+  432,
+  160
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  216,
+  148
+ ],
+ "scale": 3,
+ "opaque_px": [
+  0,
+  58,
+  150,
+  212,
+  217,
+  238,
+  146,
+  26,
+  0,
+  0,
+  0
+ ]
+}

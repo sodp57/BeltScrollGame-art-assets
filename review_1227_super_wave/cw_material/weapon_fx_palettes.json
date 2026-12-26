@@ -1,0 +1,68 @@
+{
+ "note": "원본 색 -> 바꿀 색. 속성이 있으면 속성, 없으면 등급(normal/rare/legend). 셰이더 palette_swap.gdshader. normal은 원본 그대로",
+ "swap": {
+  "fire": {
+   "#5d6168": "#8a1e14",
+   "#8a8f96": "#d8402a",
+   "#a9adb3": "#ff8a30",
+   "#c8ccd2": "#ffd27a",
+   "#ffffff": "#fff6e0"
+  },
+  "ice": {
+   "#5d6168": "#1e4f96",
+   "#8a8f96": "#3f8fd8",
+   "#a9adb3": "#8cc8f4",
+   "#c8ccd2": "#d4eeff",
+   "#ffffff": "#ffffff"
+  },
+  "lightning": {
+   "#5d6168": "#2c1a6e",
+   "#8a8f96": "#6a4ae8",
+   "#a9adb3": "#a890ff",
+   "#c8ccd2": "#e4dcff",
+   "#ffffff": "#ffffff"
+  },
+  "holy": {
+   "#5d6168": "#a87a00",
+   "#8a8f96": "#e0aa18",
+   "#a9adb3": "#f8d850",
+   "#c8ccd2": "#fff0a0",
+   "#ffffff": "#ffffff"
+  },
+  "poison": {
+   "#5d6168": "#2f5a10",
+   "#8a8f96": "#5c9418",
+   "#a9adb3": "#9ccc2a",
+   "#c8ccd2": "#d8f070",
+   "#ffffff": "#f8ffe0"
+  },
+  "blood": {
+   "#5d6168": "#2e0a2a",
+   "#8a8f96": "#5e1440",
+   "#a9adb3": "#9a1e4a",
+   "#c8ccd2": "#d24a6a",
+   "#ffffff": "#ffd8e0"
+  },
+  "normal": {
+   "#5d6168": "#5d6168",
+   "#8a8f96": "#8a8f96",
+   "#a9adb3": "#a9adb3",
+   "#c8ccd2": "#c8ccd2",
+   "#ffffff": "#ffffff"
+  },
+  "rare": {
+   "#5d6168": "#1f4a8c",
+   "#8a8f96": "#3f7fd0",
+   "#a9adb3": "#6eb0ff",
+   "#c8ccd2": "#bcdcff",
+   "#ffffff": "#ffffff"
+  },
+  "legend": {
+   "#5d6168": "#8a5a10",
+   "#8a8f96": "#d89a20",
+   "#a9adb3": "#ffd65a",
+   "#c8ccd2": "#ffeea8",
+   "#ffffff": "#ffffff"
+  }
+ }
+}
