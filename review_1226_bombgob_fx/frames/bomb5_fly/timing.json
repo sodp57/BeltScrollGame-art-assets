@@ -13,26 +13,26 @@
  ],
  "duration_ms": 240,
  "frame_size": [
-  34,
-  34
+  46,
+  46
  ],
  "origin": "floor",
  "origin_in_frame": [
-  17,
-  17
+  23,
+  23
  ],
  "biggest_frame": 3,
  "opaque_px": [
-  103,
-  104,
-  103,
-  105,
-  103,
-  105
+  152,
+  154,
+  152,
+  155,
+  152,
+  155
  ],
  "scale": 3,
  "facing": "east; flip_h",
  "layer": "front",
  "recipe": "tools/bomb_v5_fx.py",
- "note": "projectile_frames / projectile_animation. Canvas centre = bomb centre"
+ "note": "projectile_frames / projectile_animation. Canvas centre = centre of the iron ball"
 }
