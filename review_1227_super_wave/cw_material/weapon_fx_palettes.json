@@ -1,5 +1,5 @@
 {
- "note": "원본 색 -> 바꿀 색. 속성이 있으면 속성, 없으면 등급(normal/rare/legend). 셰이더 palette_swap.gdshader. normal은 원본 그대로",
+ "note": "원본 색 -> 바꿀 색. 속성이 있으면 속성, 없으면 등급(normal/rare/legend). 셰이더 palette_swap.gdshader. 무속성 세 등급은 같은 회색",
  "swap": {
   "fire": {
    "#5d6168": "#8a1e14",
@@ -44,25 +44,25 @@
    "#ffffff": "#ffd8e0"
   },
   "normal": {
-   "#5d6168": "#5d6168",
-   "#8a8f96": "#8a8f96",
-   "#a9adb3": "#a9adb3",
-   "#c8ccd2": "#c8ccd2",
-   "#ffffff": "#ffffff"
+   "#5d6168": "#3f434c",
+   "#8a8f96": "#666c77",
+   "#a9adb3": "#8b919b",
+   "#c8ccd2": "#b3b9c2",
+   "#ffffff": "#eef1f4"
   },
   "rare": {
-   "#5d6168": "#1f4a8c",
-   "#8a8f96": "#3f7fd0",
-   "#a9adb3": "#6eb0ff",
-   "#c8ccd2": "#bcdcff",
-   "#ffffff": "#ffffff"
+   "#5d6168": "#3f434c",
+   "#8a8f96": "#666c77",
+   "#a9adb3": "#8b919b",
+   "#c8ccd2": "#b3b9c2",
+   "#ffffff": "#eef1f4"
   },
   "legend": {
-   "#5d6168": "#8a5a10",
-   "#8a8f96": "#d89a20",
-   "#a9adb3": "#ffd65a",
-   "#c8ccd2": "#ffeea8",
-   "#ffffff": "#ffffff"
+   "#5d6168": "#3f434c",
+   "#8a8f96": "#666c77",
+   "#a9adb3": "#8b919b",
+   "#c8ccd2": "#b3b9c2",
+   "#ffffff": "#eef1f4"
   }
  }
 }

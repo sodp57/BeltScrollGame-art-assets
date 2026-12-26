@@ -11,7 +11,9 @@ for c in ('long', 'short', 'axe'):
 for e in EL:
     for t in (1, 2): F.thrust('long', t, e, f"cw_spark_{e}_{'nrl'[t]}", O, 'spark', M)
 P = {k: {hx(a): hx(b) for a, b in zip(M, F.RAMPS[r])} for k, r in [(e, e) for e in EL[:-1]] + [('normal', 'none0'), ('rare', 'none1'), ('legend', 'none2')]}
-json.dump({"note": "원본 색 -> 바꿀 색. 속성이 있으면 속성, 없으면 등급(normal/rare/legend). 셰이더 palette_swap.gdshader. normal은 원본 그대로", "swap": P}, open(O + '/weapon_fx_palettes.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+GRAY = ('#3f434c', '#666c77', '#8b919b', '#b3b9c2', '#eef1f4')     # 무속성은 등급과 상관없이 회색(사용자 12/27, 총괄 전달). 신성 흰빛과 갈리게 한 단계 어둡게
+for g in ('normal', 'rare', 'legend'): P[g] = {hx(a): b for a, b in zip(M, GRAY)}
+json.dump({"note": "원본 색 -> 바꿀 색. 속성이 있으면 속성, 없으면 등급(normal/rare/legend). 셰이더 palette_swap.gdshader. 무속성 세 등급은 같은 회색", "swap": P}, open(O + '/weapon_fx_palettes.json', 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 # 검사
 ok = set(map(tuple, M)); n = 0
 for p in glob.glob(O + '/cw_*/f*.png'):
