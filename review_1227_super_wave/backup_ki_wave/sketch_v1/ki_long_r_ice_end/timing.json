@@ -1,0 +1,27 @@
+{
+ "animation": "ki_long_r_ice_end",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 150.0,
+ "frame_size": [
+  112,
+  72
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  70,
+  66
+ ],
+ "scale": 3,
+ "opaque_px": [
+  936,
+  563,
+  180
+ ]
+}

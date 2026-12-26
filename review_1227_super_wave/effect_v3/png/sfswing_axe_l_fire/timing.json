@@ -1,0 +1,43 @@
+{
+ "animation": "sfswing_axe_l_fire",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  4.5
+ ],
+ "duration_ms": 500.0,
+ "frame_size": [
+  288,
+  200
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  144,
+  164
+ ],
+ "scale": 3,
+ "opaque_px": [
+  0,
+  437,
+  529,
+  436,
+  397,
+  1983,
+  2128,
+  1546,
+  722,
+  235,
+  0
+ ]
+}

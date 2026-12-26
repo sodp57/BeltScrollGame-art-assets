@@ -1,0 +1,47 @@
+{
+ "animation": "ki_long_n_none_birth",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "duration_ms": 325.0,
+ "frame_size": [
+  172,
+  92
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  82,
+  84
+ ],
+ "scale": 3,
+ "opaque_px": [
+  130,
+  197,
+  259,
+  326,
+  392,
+  460,
+  521,
+  593,
+  667,
+  744,
+  884,
+  964,
+  1048
+ ]
+}

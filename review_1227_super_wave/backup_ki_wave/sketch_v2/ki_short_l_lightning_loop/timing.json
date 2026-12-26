@@ -1,0 +1,29 @@
+{
+ "animation": "ki_short_l_lightning_loop",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": true,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 200.0,
+ "frame_size": [
+  172,
+  92
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  82,
+  84
+ ],
+ "scale": 3,
+ "opaque_px": [
+  1848,
+  1851,
+  1842,
+  1863
+ ]
+}

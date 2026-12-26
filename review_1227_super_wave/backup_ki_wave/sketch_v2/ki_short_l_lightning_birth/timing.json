@@ -1,0 +1,47 @@
+{
+ "animation": "ki_short_l_lightning_birth",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "duration_ms": 325.0,
+ "frame_size": [
+  172,
+  92
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  82,
+  84
+ ],
+ "scale": 3,
+ "opaque_px": [
+  307,
+  422,
+  515,
+  639,
+  728,
+  869,
+  947,
+  1101,
+  1207,
+  1317,
+  1549,
+  1658,
+  1791
+ ]
+}

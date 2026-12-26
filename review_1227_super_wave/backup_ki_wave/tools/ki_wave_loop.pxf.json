@@ -1,0 +1,685 @@
+{
+ "format": "pxf.graph@1",
+ "name": "ki wave projectile loop 64x48 (native)",
+ "settings": {
+  "size": 64,
+  "frames": 4,
+  "fps": 20,
+  "loop": false
+ },
+ "nodes": [
+  {
+   "id": "cres_o",
+   "type": "Shape",
+   "x": 40,
+   "y": 40,
+   "params": {
+    "shape": "circle",
+    "x": 0.6562,
+    "y": 0.5312,
+    "size": {
+     "k": [
+      [
+       0,
+       17.5,
+       "linear"
+      ],
+      [
+       1,
+       18.0,
+       "linear"
+      ],
+      [
+       2,
+       17.5,
+       "linear"
+      ],
+      [
+       3,
+       17.0
+      ]
+     ]
+    },
+    "aspect": 1.2,
+    "rot": 0,
+    "stroke": 0,
+    "falloff": 0,
+    "size2": 0.4,
+    "points": 5,
+    "intensity": 1.0
+   }
+  },
+  {
+   "id": "cres_oc",
+   "type": "Shape",
+   "x": 40,
+   "y": 60,
+   "params": {
+    "shape": "circle",
+    "x": 0.6562,
+    "y": 0.5312,
+    "size": {
+     "k": [
+      [
+       0,
+       17.5,
+       "linear"
+      ],
+      [
+       1,
+       18.0,
+       "linear"
+      ],
+      [
+       2,
+       17.5,
+       "linear"
+      ],
+      [
+       3,
+       17.0
+      ]
+     ]
+    },
+    "aspect": 1.2,
+    "rot": 0,
+    "stroke": 0,
+    "falloff": 0,
+    "size2": 0.4,
+    "points": 5,
+    "intensity": 0.5
+   }
+  },
+  {
+   "id": "cres_i",
+   "type": "Shape",
+   "x": 40,
+   "y": 80,
+   "params": {
+    "shape": "circle",
+    "x": {
+     "k": [
+      [
+       0,
+       0.5469,
+       "linear"
+      ],
+      [
+       1,
+       0.5654,
+       "linear"
+      ],
+      [
+       2,
+       0.5469,
+       "linear"
+      ],
+      [
+       3,
+       0.559
+      ]
+     ]
+    },
+    "y": 0.5312,
+    "size": {
+     "k": [
+      [
+       0,
+       15.4994,
+       "linear"
+      ],
+      [
+       1,
+       16.3114,
+       "linear"
+      ],
+      [
+       2,
+       15.4994,
+       "linear"
+      ],
+      [
+       3,
+       15.2209
+      ]
+     ]
+    },
+    "aspect": 1.2,
+    "rot": 0,
+    "stroke": 0,
+    "falloff": 0,
+    "size2": 0.4,
+    "points": 5,
+    "intensity": 1
+   }
+  },
+  {
+   "id": "cres_ib",
+   "type": "Shape",
+   "x": 40,
+   "y": 100,
+   "params": {
+    "shape": "circle",
+    "x": {
+     "k": [
+      [
+       0,
+       0.5469,
+       "linear"
+      ],
+      [
+       1,
+       0.5654,
+       "linear"
+      ],
+      [
+       2,
+       0.5469,
+       "linear"
+      ],
+      [
+       3,
+       0.559
+      ]
+     ]
+    },
+    "y": 0.5312,
+    "size": {
+     "k": [
+      [
+       0,
+       18.4994,
+       "linear"
+      ],
+      [
+       1,
+       19.3114,
+       "linear"
+      ],
+      [
+       2,
+       18.4994,
+       "linear"
+      ],
+      [
+       3,
+       18.2209
+      ]
+     ]
+    },
+    "aspect": 1.2,
+    "rot": 0,
+    "stroke": 0,
+    "falloff": 0,
+    "size2": 0.4,
+    "points": 5,
+    "intensity": 1
+   }
+  },
+  {
+   "id": "cres_w",
+   "type": "Blend",
+   "x": 160,
+   "y": 40,
+   "params": {
+    "mode": "subtract",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "cres_c",
+   "type": "Blend",
+   "x": 160,
+   "y": 80,
+   "params": {
+    "mode": "subtract",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "cres",
+   "type": "Blend",
+   "x": 240,
+   "y": 40,
+   "params": {
+    "mode": "max",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "trail0",
+   "type": "Spike",
+   "x": 40,
+   "y": 160,
+   "params": {
+    "width": 1,
+    "taper": 0,
+    "taperPow": 1,
+    "grow": 1,
+    "base": 1.0,
+    "tip": 0.6,
+    "facet": 0,
+    "ridge": 0.1,
+    "shine": -1,
+    "intensity": 0.5,
+    "x0": {
+     "k": [
+      [
+       0,
+       0.3438,
+       "linear"
+      ],
+      [
+       1,
+       0.2812,
+       "linear"
+      ],
+      [
+       2,
+       0.2188,
+       "linear"
+      ],
+      [
+       3,
+       0.1562
+      ]
+     ]
+    },
+    "y0": 0.3594,
+    "x1": {
+     "k": [
+      [
+       0,
+       0.5,
+       "linear"
+      ],
+      [
+       1,
+       0.4375,
+       "linear"
+      ],
+      [
+       2,
+       0.375,
+       "linear"
+      ],
+      [
+       3,
+       0.3125
+      ]
+     ]
+    },
+    "y1": 0.3594
+   }
+  },
+  {
+   "id": "trail1",
+   "type": "Spike",
+   "x": 40,
+   "y": 280,
+   "params": {
+    "width": 1,
+    "taper": 0,
+    "taperPow": 1,
+    "grow": 1,
+    "base": 1.0,
+    "tip": 0.6,
+    "facet": 0,
+    "ridge": 0.1,
+    "shine": -1,
+    "intensity": 0.5,
+    "x0": {
+     "k": [
+      [
+       0,
+       0.1875,
+       "linear"
+      ],
+      [
+       1,
+       0.125,
+       "linear"
+      ],
+      [
+       2,
+       0.0625,
+       "linear"
+      ],
+      [
+       3,
+       0.25
+      ]
+     ]
+    },
+    "y0": 0.5312,
+    "x1": {
+     "k": [
+      [
+       0,
+       0.4062,
+       "linear"
+      ],
+      [
+       1,
+       0.3438,
+       "linear"
+      ],
+      [
+       2,
+       0.2812,
+       "linear"
+      ],
+      [
+       3,
+       0.4688
+      ]
+     ]
+    },
+    "y1": 0.5312
+   }
+  },
+  {
+   "id": "trail2",
+   "type": "Spike",
+   "x": 40,
+   "y": 400,
+   "params": {
+    "width": 1,
+    "taper": 0,
+    "taperPow": 1,
+    "grow": 1,
+    "base": 1.0,
+    "tip": 0.6,
+    "facet": 0,
+    "ridge": 0.1,
+    "shine": -1,
+    "intensity": 0.5,
+    "x0": {
+     "k": [
+      [
+       0,
+       0.1875,
+       "linear"
+      ],
+      [
+       1,
+       0.125,
+       "linear"
+      ],
+      [
+       2,
+       0.3125,
+       "linear"
+      ],
+      [
+       3,
+       0.25
+      ]
+     ]
+    },
+    "y0": 0.7031,
+    "x1": {
+     "k": [
+      [
+       0,
+       0.3281,
+       "linear"
+      ],
+      [
+       1,
+       0.2656,
+       "linear"
+      ],
+      [
+       2,
+       0.4531,
+       "linear"
+      ],
+      [
+       3,
+       0.3906
+      ]
+     ]
+    },
+    "y1": 0.7031
+   }
+  },
+  {
+   "id": "grit",
+   "type": "Particles",
+   "x": 40,
+   "y": 520,
+   "params": {
+    "count": 6,
+    "seed": 2,
+    "emit": "stream",
+    "start": 0,
+    "span": 1,
+    "life": 0.5,
+    "lifeVar": 0.2,
+    "area": "point",
+    "aw": 2,
+    "ah": 2,
+    "dirMode": "fixed",
+    "angle": -160,
+    "spread": 40,
+    "speed": 2,
+    "speedVar": 0.3,
+    "gravity": 0,
+    "drag": 0,
+    "turb": 0,
+    "sizeA": 1,
+    "sizeB": 1,
+    "pshape": "dot",
+    "stretch": 1,
+    "fade": "flat",
+    "bright": 0.36,
+    "brightVar": 0.1,
+    "loop": true,
+    "bounce": 0.2,
+    "x": 0.5625,
+    "y": 0.8594
+   }
+  },
+  {
+   "id": "color",
+   "type": "Palette",
+   "x": 560,
+   "y": 40,
+   "params": {
+    "colors": [
+     "#f2d27e",
+     "#fff1c2",
+     "#ffffff",
+     "#ffffff"
+    ],
+    "cutoff": 0.2,
+    "shift": 0.0,
+    "mode": "bands",
+    "key": "alpha"
+   }
+  },
+  {
+   "id": "rim",
+   "type": "Outline",
+   "x": 700,
+   "y": 40,
+   "params": {
+    "color": "#e3b34f",
+    "threshold": 0.5,
+    "width": 1,
+    "corners": false,
+    "mode": "outer"
+   }
+  },
+  {
+   "id": "bmix0",
+   "type": "Blend",
+   "x": 300,
+   "y": 160,
+   "params": {
+    "mode": "max",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "bmix1",
+   "type": "Blend",
+   "x": 300,
+   "y": 280,
+   "params": {
+    "mode": "max",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "bmix2",
+   "type": "Blend",
+   "x": 300,
+   "y": 400,
+   "params": {
+    "mode": "max",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "color_b",
+   "type": "Palette",
+   "x": 560,
+   "y": 200,
+   "params": {
+    "colors": [
+     "#f2d27e",
+     "#fff1c2",
+     "#ffffff",
+     "#ffffff"
+    ],
+    "cutoff": 0.2,
+    "shift": 0.0,
+    "mode": "bands",
+    "key": "alpha"
+   }
+  },
+  {
+   "id": "stack",
+   "type": "Blend",
+   "x": 760,
+   "y": 120,
+   "params": {
+    "mode": "over",
+    "opacity": 1
+   }
+  },
+  {
+   "id": "out",
+   "type": "Output",
+   "x": 840,
+   "y": 40,
+   "params": {
+    "alpha": "hard",
+    "threshold": 0.5
+   }
+  }
+ ],
+ "links": [
+  {
+   "f": "cres_o",
+   "t": "cres_w",
+   "p": 0
+  },
+  {
+   "f": "cres_ib",
+   "t": "cres_w",
+   "p": 1
+  },
+  {
+   "f": "cres_oc",
+   "t": "cres_c",
+   "p": 0
+  },
+  {
+   "f": "cres_i",
+   "t": "cres_c",
+   "p": 1
+  },
+  {
+   "f": "cres_w",
+   "t": "cres",
+   "p": 0
+  },
+  {
+   "f": "cres_c",
+   "t": "cres",
+   "p": 1
+  },
+  {
+   "f": "cres",
+   "t": "color",
+   "p": 0
+  },
+  {
+   "f": "color",
+   "t": "rim",
+   "p": 0
+  },
+  {
+   "f": "trail0",
+   "t": "bmix0",
+   "p": 0
+  },
+  {
+   "f": "trail1",
+   "t": "bmix0",
+   "p": 1
+  },
+  {
+   "f": "bmix0",
+   "t": "bmix1",
+   "p": 0
+  },
+  {
+   "f": "trail2",
+   "t": "bmix1",
+   "p": 1
+  },
+  {
+   "f": "bmix1",
+   "t": "bmix2",
+   "p": 0
+  },
+  {
+   "f": "grit",
+   "t": "bmix2",
+   "p": 1
+  },
+  {
+   "f": "bmix2",
+   "t": "color_b",
+   "p": 0
+  },
+  {
+   "f": "color_b",
+   "t": "stack",
+   "p": 0
+  },
+  {
+   "f": "rim",
+   "t": "stack",
+   "p": 1
+  },
+  {
+   "f": "stack",
+   "t": "out",
+   "p": 0
+  }
+ ],
+ "game": {
+  "pivot": [
+   0.5625,
+   0.875
+  ],
+  "logicalSize": 64,
+  "blend": "normal",
+  "impactFrame": 1
+ }
+}

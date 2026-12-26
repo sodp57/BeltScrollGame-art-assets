@@ -1,0 +1,36 @@
+{
+ "animation": "ki_wave_end",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 150.0,
+ "frame_size": [
+  64,
+  48
+ ],
+ "origin": "projectile_floor",
+ "origin_in_frame": [
+  36,
+  46
+ ],
+ "frame_centre_from_origin_east": [
+  -4.0,
+  -22.0
+ ],
+ "biggest_frame": 0,
+ "opaque_px": [
+  386,
+  228,
+  132
+ ],
+ "scale": 3,
+ "facing": "east (flip_h + negate x offsets for west)",
+ "layer": "front",
+ "pxf_graph": "ki_wave_end.pxf.json",
+ "note": "command wave end (hits a wall / max range): play once at the projectile's last position."
+}
