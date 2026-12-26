@@ -1,10 +1,10 @@
-"""아서 공중 공격 내려 베기 궤적 gs_jump_slash_se 시안(12/27): 머리 위 -> 앞 -> 45도 아래. 192x160, 발 (96,148), 몸(점프 높이 포함)과 같이 움직임.
+"""아서 공중 공격 내려 베기 궤적 gs_jump_slash_se (12/27): 머리 위 -> 앞 -> 45도 아래. 192x160, 발 (96,148), 몸(점프 높이 포함)과 같이 움직임.
 무기 길이 셋(long, short, axe). usage: python jump_slash_fx.py <출력>"""
-import sys, os, json, math
+import sys, os, json, math, glob
 import numpy as np
 from PIL import Image
 W, H, FX, FY = 192, 160, 96, 148
-MS = [65, 20, 15, 30, 30, 35, 35, 50]              # c0·c1 빈 장 65 | c2 | c3 | c4(타격 0.1초) 30+30 | c5 35+35 | 빈 장
+MS = [64, 15, 20, 30, 30, 35, 35, 50]              # c0·c1 빈 장 64(타격 장이 0.1초보다 1ms 먼저 시작해야 seek의 소수 오차로 앞 장이 안 잡힘) | c2 | c3 | c4(타격 0.1초) 30+30 | c5 35+35 | 빈 장
 RIM, GREY, CREAM, WHITE = (109, 114, 122), (158, 163, 170), (220, 223, 227), (255, 255, 255)
 KEY = [((111.5, 79), 111), ((121.5, 89), 51), ((126.5, 100), 3), ((124, 114), -47)]      # c1..c4 가까운 주먹, 칼 각도(review_1227_arthur_jump2/table.md)
 REACH = {"long": 45, "short": 30.2, "axe": 36}
@@ -13,6 +13,12 @@ TH = [0, .3, .42, .5, .42, .28, .14, 0]
 def at(u, L):
     q = u * 3; i = min(2, int(q)); t = q - i; (h0, a0), (h1, a1) = KEY[i], KEY[i + 1]; a = math.radians(a0 + (a1 - a0) * t); hx, hy = h0[0] + (h1[0] - h0[0]) * t, h0[1] + (h1[1] - h0[1]) * t
     return np.array([hx, hy]), np.array([hx + L * math.cos(a), hy - L * math.sin(a)])
+AP = "C:/GameDev/BeltScrollGame/art_preview/weapons/"
+def weapon_mask(kind, f):
+    m = np.zeros((H, W), bool)
+    for d in glob.glob(AP + kind + "_*/"):
+        l = json.load(open(d + "layer.json"))["frames"]["jump_attack"][f]; g = np.array(Image.open(d + l["png"]).convert("RGBA"))[..., 3] > 0; x, y = l["x"], l["y"]; h, w = g.shape; m[y:y + h, x:x + w] |= g
+    return m
 def frame(kind, k):
     a = np.zeros((H, W, 4), np.uint8)
     if not WIN[k]: return a
@@ -25,8 +31,20 @@ def frame(kind, k):
     m = a[..., 3] > 0; g = m.copy()
     for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)): g |= np.roll(np.roll(m, dy, 0), dx, 1)
     a[g & ~m] = RIM + (255,)
-    h, p = at(1 if k > 2 else (.333, .667)[k - 1], L); d = (p - h) / L; yy, xx = np.mgrid[:H, :W]; X, Y = xx - h[0], yy - h[1]; al = X * d[0] + Y * d[1]
-    a[(abs(-X * d[1] + Y * d[0]) < 2.6) & (al > -6) & (al < L - 1)] = 0        # 그려진 칼 자리
+    a[weapon_mask(kind, (0, 2, 3, 4, 4, 5, 5, 5)[k])] = 0                     # 구운 무기 그림 자리(같은 종류 16종의 합)
+    big = None; seen = np.zeros((H, W), bool); m = a[..., 3] > 0                          # 무기 자리에 잘려 떨어진 조각은 지우고 가장 큰 덩어리만
+    for y0, x0 in zip(*np.where(m)):
+        if seen[y0, x0]: continue
+        q = [(y0, x0)]; seen[y0, x0] = True
+        for y, x in q:
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    v, u = y + dy, x + dx
+                    if 0 <= v < H and 0 <= u < W and m[v, u] and not seen[v, u]: seen[v, u] = True; q.append((v, u))
+        if big is None or len(q) > len(big): big = q
+    keep = np.zeros((H, W), bool)
+    if big: keep[tuple(np.array(big).T)] = True
+    a[~keep] = 0
     return a
 if __name__ == "__main__":
     for kind in REACH:
