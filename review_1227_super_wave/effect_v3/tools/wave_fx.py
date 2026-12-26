@@ -319,7 +319,7 @@ def ki(cls, tier, el, name, out):
 
 TW, TH, TX, TY = 432, 160, 216, 148             # 지금 hero_command_wave_se와 같은 캔버스·기준점
 TT = [112.5] + [25] * 9 + [62.5]                 # 총 400ms. 줄기는 112.5ms에 나옴(타격 120ms)
-REACH = dict(long=208, short=176, axe=184)       # 줄기 끝(발에서, 그림 px) = 맞는 거리. 등급과 상관없이 같음
+REACH = dict(long=208, short=208, axe=208)       # 줄기 끝(발에서, 그림 px). 판정이 무기와 상관없이 같으므로 셋 다 같음(총괄 12/27)
 TIPY = 47                                        # 칼끝 높이(발에서)
 def thrust(cls, tier, el, name, out):
     R = RAMPS[el if el != 'none' else 'none%d' % tier]; kind = WT.EL_KIND[el][0]; fr = [np.zeros((TH, TW, 4), np.uint8)]; X0 = TX + 74; L = REACH[cls] - 74; rn = np.random.RandomState(hash_(name))
