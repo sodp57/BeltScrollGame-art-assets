@@ -1,0 +1,43 @@
+{
+ "animation": "sfswing_long_r",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  4.5
+ ],
+ "duration_ms": 500.0,
+ "frame_size": [
+  288,
+  200
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  144,
+  164
+ ],
+ "scale": 3,
+ "opaque_px": [
+  0,
+  293,
+  393,
+  337,
+  322,
+  1723,
+  1816,
+  1288,
+  624,
+  195,
+  0
+ ]
+}

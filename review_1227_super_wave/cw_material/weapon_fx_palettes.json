@@ -23,10 +23,10 @@
    "#ffffff": "#ffffff"
   },
   "holy": {
-   "#5d6168": "#a87a00",
-   "#8a8f96": "#e0aa18",
-   "#a9adb3": "#f8d850",
-   "#c8ccd2": "#fff0a0",
+   "#5d6168": "#d29a1e",
+   "#8a8f96": "#f1e8cc",
+   "#a9adb3": "#fcf9ee",
+   "#c8ccd2": "#fffefa",
    "#ffffff": "#ffffff"
   },
   "poison": {
