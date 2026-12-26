@@ -1,0 +1,44 @@
+{
+ "animation": "bomb5_scorch",
+ "fps": 10,
+ "speed_fps": 10.0,
+ "loop": false,
+ "durations": [
+  2.0,
+  2.0,
+  3.0,
+  4.0,
+  20.0,
+  2.0,
+  2.0,
+  2.0,
+  1.0
+ ],
+ "duration_ms": 3800,
+ "frame_size": [
+  42,
+  16
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  20,
+  8
+ ],
+ "biggest_frame": 0,
+ "opaque_px": [
+  298,
+  298,
+  298,
+  298,
+  297,
+  279,
+  203,
+  78,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h",
+ "layer": "floor",
+ "recipe": "tools/bomb_v5_fx.py",
+ "note": "floor decal, soot edge = the damage radius 70 world px. Speed 10 fps, durations = life"
+}

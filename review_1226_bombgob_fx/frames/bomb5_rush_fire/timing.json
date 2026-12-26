@@ -1,0 +1,50 @@
+{
+ "animation": "bomb5_rush_fire",
+ "fps": 25,
+ "speed_fps": 25.0,
+ "loop": true,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 480,
+ "frame_size": [
+  34,
+  22
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  26,
+  15
+ ],
+ "biggest_frame": 8,
+ "opaque_px": [
+  151,
+  150,
+  152,
+  150,
+  141,
+  152,
+  156,
+  149,
+  159,
+  155,
+  139,
+  152
+ ],
+ "scale": 3,
+ "facing": "east; flip_h",
+ "layer": "front",
+ "recipe": "tools/bomb_v5_fx.py",
+ "note": "bomb_rush_fire_fx: origin = fuse tip of the carried bomb (bomb_rush_fire_offset); smoke streams west"
+}
