@@ -1,0 +1,55 @@
+{
+ "animation": "hero_super_finisher_se",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  0.75,
+  1.25,
+  1.0,
+  0.5,
+  0.75,
+  0.75,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  0.5,
+  0.5,
+  1.0
+ ],
+ "duration_ms": 550.0,
+ "frame_size": [
+  432,
+  160
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  216,
+  148
+ ],
+ "frame_centre_from_origin_east": [
+  0,
+  -68.0
+ ],
+ "biggest_frame": 10,
+ "opaque_px": [
+  0,
+  630,
+  772,
+  377,
+  0,
+  0,
+  1877,
+  2394,
+  3732,
+  5498,
+  6727,
+  6093,
+  6093
+ ],
+ "scale": 3,
+ "facing": "east-south-east (3/4); flip_h with the body",
+ "layer": "front",
+ "note": "SYNCED trail: same canvas/anchor/frames/durations as super_finisher_se; play together from the body's first frame with the body's offset/flip. WIDE canvas: feet at the horizontal centre, same height -> the centred body sprite lines up as is."
+}
