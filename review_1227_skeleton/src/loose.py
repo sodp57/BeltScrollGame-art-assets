@@ -30,9 +30,9 @@ def sword():
     r(0,3,-2,1,'c'); r(1,2,-2,-1,'e'); r(4,13,-1,0,'b'); r(4,13,-1,-1,'d')
     for x in(6,9,12): o[x,-1]=o[x,0]=A['a']
     r(14,16,-5,4,'c'); r(14,14,-5,4,'e'); r(16,16,-4,4,'b')
-    for x in range(17,58):
-        for y,c in zip(range(-3,2),'wutts'):
-            if x>=52 and (y+3<(x-51)*.5 or 1-y<(x-51)*.5): continue
+    for x in range(17,57):
+        for y,c in zip(range(-3,2),'wuust'):
+            if x>=53 and (y+3<(x-52)*.6 or 1-y<(x-53)*.2): continue
             o[x,y]=A[c]
     return o
 def merge(*n): 
@@ -55,7 +55,7 @@ L={n:strip(o) for n,o in RAW.items()}
 def cen(o): xs=[k[0] for k in o]; ys=[k[1] for k in o]; return (min(xs)+max(xs)+1)/2,(min(ys)+max(ys)+1)/2
 C={n:cen(o) for n,o in L.items()}
 C['helmo']=C['helmet']
-HOME={n:C[n]+(0,) for n in L}; HOME['sword']=(98,130.5,21.5)      # 칼은 눕혀 그려 두었으니 손에 쥔 자리·각도
+HOME={n:C[n]+(0,) for n in L}; HOME['sword']=(97.5,130.5,22)      # 칼은 눕혀 그려 두었으니 손에 쥔 자리·각도
 def s2(o):
     n={}
     for (x,y),c in o.items():
@@ -79,6 +79,9 @@ def rot(n,a):
         for x in range(-r,r+1):
             c=B.get((math.floor((cx+ca*x+sa*y)*8),math.floor((cy-sa*x+ca*y)*8)))
             if c: o[x,y]=c
+    for (x,y),c in L[n].items():                                                # 한 점짜리 눈빛은 돌린 뒤 다시 찍음
+        if c in(A['E'],A['F']):
+            u,v=x+.5-cx,y+.5-cy; o[math.floor(ca*u-sa*v+.5),math.floor(sa*u+ca*v+.5)]=c
     for (x,y) in list(o):
         for q in((x+1,y),(x-1,y),(x,y+1),(x,y-1)): o.setdefault(q,K)
     return o

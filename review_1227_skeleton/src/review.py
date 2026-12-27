@@ -11,8 +11,8 @@ def at(F,t,loop=False):
     for f,m in F:
         if t<m: return f
         t-=m
-def side(A,B,T,path,loop=False,k=4,step=10,speed=1,title=('지금 게임','새 시안')):
-    b=(44,60,152,154); w,h=(b[2]-b[0])*k,(b[3]-b[1])*k; I=[];ms=[];last=None
+def side(A,B,T,path,loop=False,k=4,step=10,speed=1,title=('지금 게임','새 시안'),b=(44,60,152,154)):
+    w,h=(b[2]-b[0])*k,(b[3]-b[1])*k; I=[];ms=[];last=None
     for t in range(0,T,step):
         p=(id(at(A,t,loop)),id(at(B,t,loop)))
         if p==last: ms[-1]+=step*speed; continue
