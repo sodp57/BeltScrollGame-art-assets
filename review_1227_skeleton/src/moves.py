@@ -63,6 +63,14 @@ def shift(q,d):
 # 칼끝이 판정 앞끝(내려치기 145px, 두 번 베기 155px)에 맞게 내딛는 장을 뒤로 당김. 게임에서 몸이 앞으로 나가는 거리가 메운다
 for n,D in(('attack',{4:-2,5:-9,6:-16,7:-24,8:-24,9:-24,10:-13,11:-4}),('chop2',{3:-4,4:-9,5:-12,6:-12,7:-11,8:-10,9:-11,10:-15,11:-12,12:-10,13:-6,14:-2})):
     for i,d in D.items(): M[n][i]=(shift(M[n][i][0],d),M[n][i][1])
+# 걷기: 딛은 발은 한 장에 정확히 4px씩 뒤로(몸이 1초에 130/3=43.33px 가므로 초당 10.833장). 6장 딛고 4장 든다. 먼 발은 5장 늦음
+STEP=4; WALK_FPS=130/3/STEP
+FX=[10,6,2,-2,-6,-10,-10,-2,6,11]; FY=[0,0,0,0,0,0,-5,-7,-5,-2]; FA=[-12,0,0,0,4,16,30,14,-8,-18]
+def walk(i):
+    a,b=i%10,(i+5)%10; c=math.cos(2*math.pi*i/10); c1=math.cos(2*math.pi*(i-1)/10); bob=[1,1,0,-1,0][i%5]; bl=[0,1,1,0,-1][i%5]
+    fx=FX[b]+(2 if FX[b]==-10 and FY[b]==0 else 0)*0
+    return dict(p=(0,bob+1),pa=2*c,ta=4+2*c,ha=1+2*bl,u=DEF['u']+9*c1,f=DEF['f']+4*c1,s=18+4*bl,fu=DEF['fu']-26*c,ff=DEF['ff']-24*c1,n=(91+FX[a],144+FY[a]),na=FA[a],fr=(102+fx,140.5+FY[b]*.8),fa=FA[b]*.8)
+M['move']=[(walk(i),60/WALK_FPS) for i in range(10)]
 def build(n):
     F=[];Q=[]
     for q,t in M[n]: f,r=frame(**q); F.append((f,round(t*1000/60))); Q.append(r)
