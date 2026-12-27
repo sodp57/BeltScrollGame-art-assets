@@ -395,18 +395,18 @@ def ki(cls, tier, el, name, out):
     export(name + '_end', [one(1, .3), one(2, .55), one(3, .75)], [50] * 3, out, (KW, KH), (KX, KY), False)
 
 TW, TH, TX, TY = 432, 160, 216, 148             # 지금 hero_command_wave_se와 같은 캔버스·기준점
-TT = [112.5] + [25] * 9 + [62.5]                 # 총 400ms. 줄기는 112.5ms에 나옴(타격 120ms)
+TT = [112.5, 18.75, 18.75] + [25] * 7 + [75]      # 총 400ms. 줄기는 112.5ms에 나옴(타격 120ms). 150·225ms에 몸 그림이 바뀌는 것과 장 경계를 맞춤
+TIPS = dict(long=((70, 45), (83, 46), (82, 44)), short=((56, 43), (69, 44), (69, 42)), axe=((59, 44), (72, 45), (71, 43)))   # 아트 12/27: 몸 f04·f05·f06의 무기 끝(발에서 앞, 위). 도끼 = 자루 끝
 REACH = dict(long=208, short=208, axe=208)       # 줄기 끝(발에서, 그림 px). 판정이 무기와 상관없이 같으므로 셋 다 같음(총괄 12/27)
-TIPY = 47                                        # 칼끝 높이(발에서)
 def thrust(cls, tier, el, name, out, part=None, R=None):
     """part: None = 한 장에 다, 'body' = 줄기·고리·나선만, 'spark' = 속성 알갱이만(무기 종류 공용)"""
-    R = R or RAMPS[el if el != 'none' else 'none%d' % tier]; kind = WT.EL_KIND[el][0]; fr = [np.zeros((TH, TW, 4), np.uint8)]; X0 = TX + 74; L = REACH[cls] - 74; rn = np.random.RandomState(hash_(name))
+    R = R or RAMPS[el if el != 'none' else 'none%d' % tier]; kind = WT.EL_KIND[el][0]; fr = [np.zeros((TH, TW, 4), np.uint8)]; rn = np.random.RandomState(hash_(name))
     PP = [(rn.uniform(0, 1), rn.uniform(-1, 1), rn.uniform(-.05, .12), rn.uniform(0, 110), rn.uniform(0, 6.28)) for _ in range({0: 0, 1: 22, 2: 64}[tier])]
     half = 11 if part == 'spark' else dict(long=6.5, short=9, axe=17)[cls]
     for k in range(9):
-        a = np.zeros((TH, TW, 4), np.uint8); tm = k * 25 + 12; head = (.62, 1, 1, 1, 1, 1, 1, 1, 1)[k]; tail = (0, 0, 0, .04, .16, .34, .55, .74, .9)[k]; pw = (.8, 1.15, 1, .86, .66, .48, .34, .24, .14)[k]; y0 = TY - TIPY
+        a = np.zeros((TH, TW, 4), np.uint8); tm = k * 25 + 12; head = (.62, 1, 1, 1, 1, 1, 1, 1, 1)[k]; tail = (0, 0, 0, .04, .16, .34, .55, .74, .9)[k]; pw = (.8, 1.15, 1, .86, .66, .48, .34, .24, .14)[k]; fi = 0 if k < 2 else 1 if k < 5 else 2; tx, ty = TIPS[cls][fi]; X0 = TX + tx; L = REACH[cls] - tx; y0 = TY - ty
         if k < 6:                                # 칼을 감싸며 뒤로 빠지는 바람 두 줄(칼날은 비움)
-            for sgn in (-1, 1): stroke(a, [(X0 + 4 - z * (44 + 5 * k), y0 + sgn * (3 + (half * .55 + 7) * z ** .7)) for z in np.linspace(0, 1, 90)], 2.4 - .3 * k, R, 3 if k < 3 else 2)
+            for sgn in (-1, 1): stroke(a, [(X0 + 4 - z * (44 + 5 * k), y0 + sgn * (3 + (half * .55 + 7) * z ** .7)) for z in np.linspace(0 if cls != 'axe' else 26 / (44 + 5 * k), 1, 90)], 2.4 - .3 * k, R, 3 if k < 3 else 2)
         def lance(y1, u0, u1, w, cs, wob=0., blunt=0.):
             """끝 점이 REACH에 정확히 닿는 창. y1 = 끝의 세로 벌어짐"""
             for x in range(int(X0 + L * u0), int(X0 + L * u1) + 1):
@@ -455,16 +455,43 @@ def thrust(cls, tier, el, name, out, part=None, R=None):
                     WT.particle(a, kind, x, y, g, R, an)
                     if tier == 2 and kind != 'bolt' and an > 3: blob(a, x, y, 1.7 - .5 * g, R, 4 - min(2, g)) if g < 3 else None
         a[:, TX + REACH[cls] + 1:][:, :] = a[:, TX + REACH[cls] + 1:] * (tier > 0)      # 노말은 끝 너머 0
-        a[:, TX + 22:TX + 74][abs(np.arange(TH) - y0) <= 3] = 0                          # 칼날 자리
-        a[:, :TX + 22] = 0                                                               # 몸·얼굴 자리
+        hx_, hy_ = ((26, 40.5), (39, 40.7), (38.5, 39.7))[fi]                             # 칼날 자리: 주먹에서 무기 끝까지 기운 선을 따라 비움
+        for x in range(TX + 22, X0):
+            c = TY - (hy_ + (ty - hy_) * (x - TX - hx_) / (tx - hx_)); ax = cls == 'axe' and x > X0 - 22; a[max(0, int(c - (15 if ax else 3))):int(c + (18 if ax else 4)), x] = 0
+        a[:, :TX + (22, 36, 36)[fi]] = 0                                                               # 몸·얼굴 자리
         fr.append(a)
     fr.append(np.zeros((TH, TW, 4), np.uint8)); export(name, fr, TT, out, (TW, TH), (TX, TY), False)
 
 SW, SH, SX, SY = 288, 200, 144, 164              # 기 모으기 + 베는 궤적(몸과 같이 시작, 총 500ms)
-ST = [50, 25, 25, 25, 25, 25, 25, 25, 25, 25, 225]
+ST = [50, 25, 25, 25, 25, 25, 18.75, 18.75, 25, 25, 237.5]      # 몸 f04 150 / f05 175 / f06 212.5 / f07 262.5ms 경계에 맞춤
+SBODY = [0, 2, 2, 3, 3, 4, 5, 5, 6, 6, 7]                       # 궤적 장마다 그때 나오는 몸 장
+SFK = 'super_finisher'; AP = 'C:/GameDev/BeltScrollGame/art_preview/weapons/'
+def sf_mask(cls, f, need=1):
+    """구운 무기 그림 자리(같은 종류 16종의 합)를 궤적 캔버스로"""
+    import glob
+    m = np.zeros((SH, SW), int)
+    for d in glob.glob(AP + cls + '_*/'):
+        l = json.load(open(d + 'layer.json'))['frames'][SFK][f]; g = np.array(Image.open(d + l['png']).convert('RGBA'))[..., 3] > 0
+        x, y = l['x'] + SX - 96, l['y'] + SY - 148; h, w = g.shape; m[y:y + h, x:x + w] += g
+    return m >= need
+def biggest(a):
+    """무기 자리에 잘려 떨어진 조각은 지우고 가장 큰 덩어리만"""
+    m = a[..., 3] > 0; seen = np.zeros(m.shape, bool); big = []
+    for y0, x0 in zip(*np.where(m)):
+        if seen[y0, x0]: continue
+        q = [(y0, x0)]; seen[y0, x0] = True
+        for y, x in q:
+            for v in (-1, 0, 1):
+                for u in (-1, 0, 1):
+                    Y, X = y + v, x + u
+                    if 0 <= Y < m.shape[0] and 0 <= X < m.shape[1] and m[Y, X] and not seen[Y, X]: seen[Y, X] = True; q.append((Y, X))
+        if len(q) > len(big): big = q
+    k = np.zeros(m.shape, bool)
+    if big: k[tuple(np.array(big).T)] = True
+    a[~k] = 0
 TIP = [(-55, 10), (-24, -5), (26, -5), (62, 10), (77, 35), (71, 75)]; HND = [(-14.5, 28), (0, 28), (18, 31), (25.5, 34), (33.5, 37.5), (35, 50)]   # review_1227_super_wave/table.md
 def swing(cls, tier, el, name, out, R=None):
-    R = R or RAMPS[el if el != 'none' else 'none%d' % tier]; kind = WT.EL_KIND[el][0]; q_ = dict(long=1., short=.68, axe=.8)[cls]; fr = []; rn = np.random.RandomState(hash_(name) + 5)
+    R = R or RAMPS[el if el != 'none' else 'none%d' % tier]; kind = WT.EL_KIND[el][0]; q_ = dict(long=1.02, short=.70, axe=.77)[cls]; fr = []; rn = np.random.RandomState(hash_(name) + 5)
     n = 300; hd = crv(HND, n); tp = hd + (crv(TIP, n) - hd) * q_; M = [(rn.uniform(0, 6.283), rn.uniform(26, 58), rn.uniform(.15, 1), rn.uniform(0, .45)) for _ in range((12, 26, 48)[tier])]
     for k in range(len(ST)):
         a = np.zeros((SH, SW, 4), np.uint8)
@@ -481,9 +508,17 @@ def swing(cls, tier, el, name, out, R=None):
                 for z in np.linspace(.12, 1.06, 110):
                     o = 3.2 + (1.5 + 2.2 * tier) * g * (.55 + .45 * math.sin(z * 14 - k * 2.1 + sg)) * (1 - abs(z - .55)); 
                     for w in np.arange(3, o + .6 * tier, .5): WT.put(a, *P(h0 + d * Lb * z + nn * sg * w), R[4 if w < 3.8 else 3 if w < 5 else 2])
+            if cls == 'axe':                     # 도끼날은 축에서 옆으로 나오므로 날 둘레도 밝힘
+                m0 = sf_mask(cls, SBODY[k], 8); d0 = m0.copy()
+                for w in range(1, 2 + tier):
+                    d1 = d0.copy()
+                    for dy, dx in ((0, 1), (0, -1), (1, 0), (-1, 0)): d1 |= np.roll(np.roll(d0, dy, 0), dx, 1)
+                    for y, x in zip(*np.where(d1 & ~d0)):
+                        if noise(x / 5 + k * 1.7, y / 5) < .2 + (.16, .22, .3)[tier] * g + .06 * (2 - w): a[y, x] = tuple(R[4 if w == 1 else 3 if w == 2 else 2]) + (255,)
+                    d0 = d1
             if k >= 3: WT.star(a, *P(t0), (5, 9, 15)[tier] - (4 - k) * 3, R[4], R[3], (2, 4, 7)[tier])
         if 5 <= k <= 9:                          # 150~275ms: 뒤 → 바닥 가까이 → 앞 수평 → 앞 위
-            u0, u1 = ((0, .6), (.14, .82), (.4, 1), (.66, 1), (.84, 1))[k - 5]; th = dict(long=.3, short=.28, axe=.46)[cls] * (1, .95, .8, .5, .25)[k - 5] * (1 + .12 * tier)
+            u0, u1 = ((0, .6), (.14, .8), (.36, .8), (.5, 1), (.78, 1))[k - 5]; th = dict(long=.3, short=.28, axe=.46)[cls] * (1, .95, .8, .5, .25)[k - 5] * (1 + .12 * tier)
             for r in np.linspace(1, 0, 60):
                 for i in range(int(u0 * (n - 1)), int(u1 * (n - 1)) + 1):
                     v = (i / (n - 1) - u0) / (u1 - u0); w = th * math.sin(math.pi * min(1, v * .93 + .02) ** .75)
@@ -493,8 +528,9 @@ def swing(cls, tier, el, name, out, R=None):
                     WT.put(a, *P(p), R[4 if r < .25 else 3 if r < .5 else 2 if r < .8 else 1])
             if tier:                             # 바깥에 한 줄(레전드 두 줄) 더
                 for j in range(tier): stroke(a, [P(tp[i] + (tp[i] - hd[i]) * (.12 + .11 * j)) for i in range(int((u0 + .06) * (n - 1)), int((u1 - .05) * (n - 1)))], 2.4 - .7 * j, R, 3 - j)
-            rim(a, R[0]); i = int(u1 * (n - 1)); A, B = hd[i], tp[i]; yy, xx = np.mgrid[:SH, :SW]; X, Y = xx - SX - A[0], SY - yy - A[1]; D = (B - A) / np.hypot(*(B - A)); al = X * D[0] + Y * D[1]
-            a[(abs(-X * D[1] + Y * D[0]) < 2.6) & (al > -4) & (al < np.hypot(*(B - A)) - 1)] = 0      # 그려진 칼 자리
+            rim(a, R[0])
+            a[sf_mask(cls, SBODY[k])] = 0; biggest(a)      # 그려진 무기 자리(16종 합)
+        if 1 <= k <= 4: a[sf_mask(cls, SBODY[k], 8)] = 0      # 기 모으는 빛은 절반 이상이 겹치는 자리만 비움
         fr.append(a)
     export(name, fr, ST, out, (SW, SH), (SX, SY), False)
 
