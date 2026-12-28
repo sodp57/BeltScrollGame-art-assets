@@ -1,0 +1,43 @@
+{
+ "animation": "sboss_eye_flash_b",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "duration_ms": 333.3,
+ "frame_size": [
+  129,
+  89
+ ],
+ "origin_in_frame": [
+  64,
+  44
+ ],
+ "opaque_px": [
+  71,
+  55,
+  1,
+  863,
+  767,
+  506,
+  65,
+  85,
+  62,
+  45
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py",
+ "note": "발도 직전 번쩍 B안: 모임 6틱(마지막 2틱 한 점) → 터짐 6 → 잔광 8. 기준 = 눈"
+}
