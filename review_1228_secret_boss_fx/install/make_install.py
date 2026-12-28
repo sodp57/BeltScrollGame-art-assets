@@ -10,6 +10,7 @@ def put(src,n,pick=None,loop=None):
 for n in('eye','eye_p2','eye_trail','eye_trail_p2','issen_burst'): put(A+'sboss_'+n,'sboss_'+n)
 put(A+'sboss_issen_line','sboss_issen_line',range(0,3),False); put(A+'sboss_issen_line','sboss_issen_hold',range(3,7),True)
 for n in('eye_flash_a','slash_1','slash_2','slash_3','iai','iai_sheath'): put(A+'v3/sboss_'+n,'sboss_'+n)
+for n in('eye_out','eye_light','eye_flare'): put(A+'react/fx/sboss_'+n,'sboss_'+n)   # 먼저: python ../react/eye_react_fx.py ../react/fx
 T=json.load(open('C:/GameDev/BeltScrollGame-art-assets/review_1228_secret_boss/v4/tips.json',encoding='utf-8'))
 r=lambda p,ox=96,oy=148:[round(p[0]-ox,1),round(p[1]-oy,1)]
 J={'note':'원본 px, 발 기준, 오른쪽 보기(왼쪽이면 x 반전). eye=가까운 눈, null=눈빛이 꺼진 장. mouth=칼집 입구'}

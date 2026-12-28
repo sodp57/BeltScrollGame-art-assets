@@ -8,6 +8,6 @@ python art_preview/vfx/tools/fx_install.py C:/GameDev/BeltScrollGame-art-assets/
 python art_preview/vfx/gen_vfx_frames.py      # 이어서 Godot --headless --import 두 번(두 번째 오류 0)
 ```
 
-13개, 새 이름뿐이라 옛 이펙트를 덮지 않는다. 사본(C:/temp/bsg_gol)에서 설치해 두 번째 import 오류 0, 모든 장이 열리는 것을 확인했다.
+16개, 새 이름뿐이라 옛 이펙트를 덮지 않는다. 12/29에 더한 셋(`sboss_eye_out`·`_light`·`_flare`, `../react/README.md`)은 검수 전이고 import도 안 해 봤다. 나머지 13개는 사본(C:/temp/bsg_gol)에서 설치해 두 번째 import 오류 0, 모든 장이 열리는 것을 확인했다.
 그림은 통과한 것 그대로이고, 일섬 선만 한 번 나오는 앞 3장(`sboss_issen_line`)과 반복하는 뒤 4장(`sboss_issen_hold`)으로 나눴다.
 다시 모으기: `make_install.py`. 자리 표: `eye_offsets.json`(몸 4차 tips.json에서 계산).

@@ -1,0 +1,35 @@
+{
+ "animation": "sboss_eye_out",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  4,
+  3,
+  4,
+  5,
+  5,
+  1
+ ],
+ "duration_ms": 366.7,
+ "frame_size": [
+  52,
+  52
+ ],
+ "origin_in_frame": [
+  42,
+  42
+ ],
+ "opaque_px": [
+  42,
+  28,
+  27,
+  19,
+  12,
+  0
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py",
+ "note": "무너짐 0틱에 한 번, 첫 장의 눈 자리에 고정. 4틱에 눈빛이 꺼지고 불씨만 떠오름"
+}
