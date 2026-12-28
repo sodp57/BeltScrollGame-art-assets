@@ -22,7 +22,7 @@ COLD=lambda:[(.5,CR),(1.0,DK)]                             # 식음
 def shard(a,x,y,l,ang,c):
     for i in range(int(l)): put(a,x+i*math.cos(ang),y+i*math.sin(ang),c)
 def save(out,n,F,D,org,loop,note):
-    d=f'{out}/{n}'; os.makedirs(d,exist_ok=True); h,w=F[0].shape[:2]
+    d=f'{out}/{n}'; os.makedirs(d,exist_ok=True); [os.remove(f'{d}/{q}') for q in os.listdir(d) if q.endswith('.png')]; h,w=F[0].shape[:2]
     for i,f in enumerate(F): Image.fromarray(f,'RGBA').save(f'{d}/f{i:02d}.png')
     json.dump({'animation':n,'fps':60,'speed_fps':60.0,'loop':loop,'durations':D,'duration_ms':round(sum(D)*1000/60,1),'frame_size':[w,h],'origin_in_frame':list(org),'opaque_px':[int((f[...,3]>0).sum()) for f in F],'scale':3,'facing':'east','recipe':'secret_boss_fx.py','note':note},open(d+'/timing.json','w',encoding='utf-8'),indent=1,ensure_ascii=False)
     print(n,len(F),'장',round(sum(D)/60,2),'초',(w,h),'기준',org)
@@ -67,7 +67,7 @@ def issen(out):
     for i in range(4):                                     # 납도까지 남는 실선(끝 4장 반복용)
         a=new(LW,H)
         for x in range(LW):
-            g=(x*7+i*53)%97; put(a,x,4,WH if g<9 else PK if g<24 else CR)
+            g=(x-i*24)%96; put(a,x,3,CR); put(a,x,5,CR); put(a,x,4,WH if g<60 else PK)   # 끊기지 않는 3px: 이 줄에 있으면 맞는다는 표시
         F.append(a); D.append(5)
     save(out,'sboss_issen_line',F,D,o,False,'발도: f00~f02 한 번, f03~f06은 납도까지 반복. 기준 = 칼 높이의 왼쪽 끝')
     H=81; o=(0,40); F=[]; D=[]; R=random.Random(7); S=[(R.uniform(10,LW-10),R.choice((-1,1)),R.uniform(.5,1.3),R.randint(4,11)) for _ in range(46)]
@@ -100,7 +100,7 @@ def flurry(out):
         F.append(a); D.append(step)
     a=new(W,H); [cut(a,*l,1.0,[(.5,PK)]) for l in L]; F.append(a); D.append(5)       # 한 박자 멈춤
     P=[(R.uniform(0,math.tau),R.uniform(14,40),R.uniform(5,11)) for _ in range(34)]
-    for i,(w,c,d) in enumerate(((4.6,HOT,2),(5.2,OPEN,3),(4.2,OPEN,3),(3.2,OPEN,3),(2.2,COLD,3),(1,COLD,3))):
+    for i,(w,c,d) in enumerate(((3.6,HOT,2),(3.4,OPEN,2),(2.6,OPEN,2),(1.8,COLD,2),(1.2,COLD,3),(.8,COLD,3))):
         a=new(W,H)
         for l in L: cut(a,*l,w,[c()[-1]])                                             # 테두리 먼저 → 겹친 자리가 한 덩어리로
         for k in range(len(c())-2,-1,-1):

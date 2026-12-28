@@ -15,7 +15,9 @@ def at(n,t,loop=False,lo=0):
     for f,d in zip(F,D):
         if t<d: return f,T['origin_in_frame']
         t-=d
-def boss(im,x,lean=0,draw=0):                       # 자리만 보는 그림자 인형
+def boss(im,x,lean=0,draw=0,low=0.0):                 # 자리만 보는 그림자 인형, low = 몸을 낮춘 px
+    if low:
+        l=Image.new('RGBA',im.size); e=boss(l,x,lean,draw); q=l.crop((0,FY-70,384,FY+6)); k=(76-low)/76; h=round(76*k); im.alpha_composite(q.resize((384,h),0),(0,FY+6-h)); return e[0],round(FY+6-(FY+6-e[1])*k)
     d=ImageDraw.Draw(im); c=(18,16,24,255); e=(52,46,62,255); y=FY
     d.ellipse((x-22,y-4,x+22,y+4),fill=(12,10,18,255))
     d.polygon([(x-14,y),(x-6+lean,y-44),(x+8+lean,y-46),(x+13,y)],fill=c,outline=e); d.polygon([(x-9+lean,y-50),(x+10+lean,y-50),(x+8+lean,y-42),(x-6+lean,y-42)],fill=c)
@@ -39,17 +41,17 @@ def eyes():
     out(fr,'eye.gif'); fr[24].convert('RGB').resize((1152,648),0).save(R+'s0.png'); fr[200].convert('RGB').resize((1152,648),0).save(R+'s1.png')
 def issen():
     fr=[]
-    for t in range(150):                                   # 자세 40 → 번쩍 20 → 발도(순간이동) → 33틱 뒤 납도
-        T0=62; im=base(t,250); d=t-T0; bx=44 if d<0 else 340; e=boss(im,bx,4 if d<0 else 0,1 if 0<=d<30 else 0)
+    for t in range(150):                                   # 낮추기 20 → 번쩍 20(합계 0.67초) → 발도(순간이동) → 33틱 뒤 납도
+        T0=62; im=base(t,250); d=t-T0; bx=44 if d<0 else 340; e=boss(im,bx,4 if d<0 else 0,1 if 0<=d<30 else 0,14*min(1,max(0,(d+40)/14)) if d<0 else 0)
         pst(im,at('sboss_eye',t,True),*e); pst(im,at('sboss_eye_flash',t-T0+20),*e)
         if 0<=d<33: pst(im,at('sboss_issen_line',d,lo=3),0,FY-28)
         pst(im,at('sboss_issen_burst',d-33),0,FY-28); fr.append(im)
-    out(fr,'issen.gif'); out(fr[36:130],'issen_slow3x.gif',3); return fr
+    out(fr,'issen.gif'); out(fr[18:130],'issen_slow3x.gif',3); return fr
 def flur():
     fr=[]
     for t in range(120):
-        im=base(t,210); d=t-46; e=boss(im,96,3 if d>-20 else 0,1 if d>=0 else 0); pst(im,at('sboss_eye_p2',t,True),*e); pst(im,at('sboss_eye_flash',d+20),*e); pst(im,at('sboss_flurry',d),96,FY); fr.append(im)
-    out(fr,'flurry.gif'); out(fr[20:104],'flurry_slow3x.gif',3); return fr
+        im=base(t,210); d=t-46; e=boss(im,96,3 if d>-20 else 0,1 if d>=0 else 0,14*min(1,max(0,(d+40)/14)) if d<0 else 0); pst(im,at('sboss_eye_p2',t,True),*e); pst(im,at('sboss_eye_flash',d+20),*e); pst(im,at('sboss_flurry',d),96,FY); fr.append(im)
+    out(fr,'flurry.gif'); out(fr[4:104],'flurry_slow3x.gif',3); return fr
 eyes(); a=issen(); b=flur()
 S=Image.new('RGB',(768*3,432*3)); P=[Image.open(R+'s0.png'),Image.open(R+'s1.png'),a[49],a[63],a[80],a[62+33+1],a[62+33+5],b[46+13],b[46+27]]
 for i,p in enumerate(P): S.paste(p.convert('RGB').resize((768,432),0),((i%3)*768,(i//3)*432))
