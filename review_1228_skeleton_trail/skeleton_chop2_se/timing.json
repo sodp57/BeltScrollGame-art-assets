@@ -1,0 +1,60 @@
+{
+ "animation": "skeleton_chop2_se",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  6,
+  6,
+  14,
+  1,
+  2,
+  3,
+  6,
+  6,
+  13,
+  2,
+  2,
+  4,
+  8,
+  7,
+  6
+ ],
+ "duration_ms": 1433.3,
+ "frame_size": [
+  192,
+  160
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  96,
+  148
+ ],
+ "frame_centre_from_origin_east": [
+  0.0,
+  -68.0
+ ],
+ "biggest_frame": 5,
+ "opaque_px": [
+  0,
+  0,
+  0,
+  0,
+  835,
+  1375,
+  399,
+  0,
+  0,
+  0,
+  428,
+  1049,
+  456,
+  0,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "layer": "front",
+ "recipe": "tools/skeleton_v5_fx.py",
+ "note": "SYNCED: same canvas/anchor/frames/durations as the new skeleton chop2"
+}
