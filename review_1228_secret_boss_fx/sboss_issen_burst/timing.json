@@ -1,0 +1,41 @@
+{
+ "animation": "sboss_issen_burst",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  1,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  1
+ ],
+ "duration_ms": 366.7,
+ "frame_size": [
+  384,
+  81
+ ],
+ "origin_in_frame": [
+  0,
+  40
+ ],
+ "opaque_px": [
+  1370,
+  5812,
+  7271,
+  6352,
+  4513,
+  2919,
+  931,
+  23,
+  0
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py",
+ "note": "납도 순간의 참격(판정은 f01). 기준 = 선의 왼쪽 끝"
+}

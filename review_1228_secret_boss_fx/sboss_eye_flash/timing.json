@@ -1,0 +1,39 @@
+{
+ "animation": "sboss_eye_flash",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  3,
+  1
+ ],
+ "duration_ms": 333.3,
+ "frame_size": [
+  97,
+  57
+ ],
+ "origin_in_frame": [
+  48,
+  28
+ ],
+ "opaque_px": [
+  29,
+  187,
+  577,
+  601,
+  337,
+  145,
+  59,
+  0
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py",
+ "note": "발도 직전 번쩍 = 회피 신호"
+}

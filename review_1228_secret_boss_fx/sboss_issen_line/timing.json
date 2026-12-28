@@ -1,0 +1,37 @@
+{
+ "animation": "sboss_issen_line",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  1,
+  2,
+  2,
+  5,
+  5,
+  5,
+  5
+ ],
+ "duration_ms": 416.7,
+ "frame_size": [
+  384,
+  9
+ ],
+ "origin_in_frame": [
+  0,
+  4
+ ],
+ "opaque_px": [
+  506,
+  1284,
+  846,
+  384,
+  384,
+  384,
+  384
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py",
+ "note": "발도: f00~f02 한 번, f03~f06은 납도까지 반복. 기준 = 칼 높이의 왼쪽 끝"
+}
