@@ -1,0 +1,28 @@
+{
+ "animation": "sboss_issen_line",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  1,
+  2,
+  2
+ ],
+ "duration_ms": 83.3,
+ "frame_size": [
+  384,
+  9
+ ],
+ "origin_in_frame": [
+  0,
+  4
+ ],
+ "opaque_px": [
+  506,
+  1284,
+  846
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py / secret_boss_fx3.py (art-assets review_1228_secret_boss_fx)"
+}

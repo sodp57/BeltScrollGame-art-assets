@@ -1,0 +1,36 @@
+{
+ "animation": "sboss_iai",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  1,
+  2,
+  3,
+  3,
+  3,
+  3,
+  1
+ ],
+ "duration_ms": 266.7,
+ "frame_size": [
+  152,
+  136
+ ],
+ "origin_in_frame": [
+  30,
+  116
+ ],
+ "opaque_px": [
+  516,
+  1876,
+  2155,
+  1481,
+  626,
+  190,
+  0
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py / secret_boss_fx3.py (art-assets review_1228_secret_boss_fx)"
+}

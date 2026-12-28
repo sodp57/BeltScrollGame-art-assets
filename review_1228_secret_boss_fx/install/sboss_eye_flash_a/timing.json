@@ -1,0 +1,42 @@
+{
+ "animation": "sboss_eye_flash_a",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2
+ ],
+ "duration_ms": 333.3,
+ "frame_size": [
+  129,
+  89
+ ],
+ "origin_in_frame": [
+  64,
+  44
+ ],
+ "opaque_px": [
+  71,
+  55,
+  1,
+  716,
+  443,
+  194,
+  93,
+  68,
+  44,
+  16
+ ],
+ "scale": 3,
+ "facing": "east",
+ "recipe": "secret_boss_fx.py / secret_boss_fx3.py (art-assets review_1228_secret_boss_fx)"
+}
