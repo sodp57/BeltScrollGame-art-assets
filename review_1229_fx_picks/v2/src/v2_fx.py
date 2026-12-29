@@ -58,16 +58,20 @@ def potion(O,name,p):
         B.append(b); Fr.append(g)
     save(O,name+'_back',B,[3]*N,o,False,'한 번. 몸 너비(좌우 22px) 안에서 끝남'); save(O,name+'_front',Fr,[3]*N,o,False,'한 번. _back과 같이 시작')
 def power(O):
-    p=P['power']; W,H,o=72,112,(36,102); N=24; B,Fr=[],[]; R=random.Random(3); L=[(sx*(12+10*((i*.618)%1)),(i*.382+(.5 if sx>0 else 0))%1,R.uniform(26,40),i*7.0,R.uniform(1.9,3.0)) for sx in(-1,1) for i in range(8)]; M=[(R.uniform(-17,17),R.random(),R.uniform(10,50)) for _ in range(5)]
+    """금빛 알갱이: 몸 둘레에서 천천히 떠오르며 반짝임. 주황·불꽃 꼴 없음(화상과 구분, 사용자 12/29)"""
+    p=[tuple(int(c[i:i+2],16) for i in(0,2,4)) for c in('fffbe0','ffe27a','e8c04a','8a6a24')]; W,H,o=72,112,(36,102); N=24; B,Fr=[],[]; R=random.Random(5)
+    L=[(sx*(11+14*((i*.618)%1)),(i*.382+(.5 if sx>0 else 0))%1,2+((i*29)%62),R.uniform(16,30),(2,2,1,3,2,1,2,3,2,1,2,2,3,1)[i],R.random()*TAU) for sx in(-1,1) for i in range(14)]
+    M=[(x,s,y,R.uniform(14,22),z,R.random()*TAU) for x,s,y,z in((-9,.1,12,2),(8,.45,34,1),(-3,.75,52,2),(12,.3,20,1),(3,.6,8,1))]
+    def mote(a,x,y,z,u,ph):
+        k=math.sin(u*math.pi); z=min(z,1+int(k*3)) if k>.25 else 0; tw=math.sin(u*TAU*2+ph)>.3      # 커졌다 작아지고 두 번 반짝임
+        x,y=round(x),round(y)
+        if z>=2: [px(a,x+i,y+j,p[3]) for i,j in((1,1),(-1,1),(1,-1),(-1,-1))] if z>2 else None; [px(a,x+i,y+j,p[1] if tw else p[2]) for i,j in((1,0),(-1,0),(0,1),(0,-1))]
+        if z>2 and tw: [px(a,x+i,y+j,p[1]) for i,j in((2,0),(-2,0),(0,2),(0,-2))]; [px(a,x+i,y+j,p[2]) for i,j in((0,3),(0,-3))]
+        px(a,x,y,p[0] if z>=2 or tw else p[1] if z else p[2])
     for f in range(N):
         t=f/N; b,g=new(W,H),new(W,H)
-        for x,s,h,y0,w in L:                                                           # 몸 옆을 타고 오르는 불꽃 줄기
-            u=(t+s)%1; y=-y0-h*u; l=15*math.sin(u*math.pi)+2; xx=x*(1-.2*u)
-            for i in range(int(l)+1):
-                v=i/max(1,l); q=w*math.sin(math.pi*min(1,.06+v**1.4*.9))*math.sin(u*math.pi)   # 위가 뾰족, 아래가 통통
-                for j in np.arange(-q,q+.1,.5): px(b,o[0]+xx+j+1.2*math.sin(v*3+t*TAU+s*9),o[1]+y+i-l,p[3] if abs(j)>q*.75 and q>.8 else p[2] if v<.35 else p[1] if v<.8 else p[0])
-        for x,s,y0 in M:
-            u=(t+s)%1; px(g,o[0]+x,o[1]-y0-30*u,p[0] if u<.6 else p[2]); .2<u<.6 and px(g,o[0]+x,o[1]-y0-30*u+1,p[1])
+        for a,Q in((b,L),(g,M)):
+            for x,s,y0,h,z,ph in Q: u=(t+s)%1; mote(a,o[0]+x+1.5*math.sin(u*TAU+ph),o[1]-y0-h*u,z,u,ph)
         B.append(b); Fr.append(g)
     save(O,'buff_power_back',B,[3]*N,o,True,'지속되는 동안 반복. 몸을 따라감'); save(O,'buff_power_front',Fr,[3]*N,o,True,'지속되는 동안 반복')
 def haste(O):
