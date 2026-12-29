@@ -1,0 +1,267 @@
+{
+ "raise_": [
+  {
+   "body": "smash f10",
+   "deg": 18,
+   "dx": 0,
+   "sink": 0,
+   "ms": 50,
+   "hand": [
+    103,
+    113
+   ],
+   "contact": [
+    20.8,
+    -38.8
+   ]
+  },
+  {
+   "body": "attack_1 f10",
+   "deg": 48,
+   "dx": 0,
+   "sink": 0,
+   "ms": 50,
+   "hand": [
+    113,
+    114
+   ],
+   "contact": [
+    26.9,
+    -43.9
+   ]
+  },
+  {
+   "body": "mega_crush f07",
+   "deg": 78,
+   "dx": 0,
+   "sink": 0,
+   "ms": 50,
+   "hand": [
+    116.5,
+    110.5
+   ],
+   "contact": [
+    23.9,
+    -50.7
+   ]
+  }
+ ],
+ "hold": [
+  {
+   "body": "mega_crush f07",
+   "deg": 66,
+   "dx": 0,
+   "sink": 0,
+   "ms": 220,
+   "hand": [
+    116.5,
+    110.5
+   ],
+   "contact": [
+    26.7,
+    -49.8
+   ]
+  },
+  {
+   "body": "mega_crush f07",
+   "deg": 66,
+   "dx": 0,
+   "sink": 1,
+   "ms": 180,
+   "hand": [
+    116.5,
+    111.5
+   ],
+   "contact": [
+    26.7,
+    -48.8
+   ]
+  },
+  {
+   "body": "mega_crush f07",
+   "deg": 66,
+   "dx": 0,
+   "sink": 1,
+   "ms": 220,
+   "hand": [
+    116.5,
+    111.5
+   ],
+   "contact": [
+    26.7,
+    -48.8
+   ]
+  },
+  {
+   "body": "mega_crush f07",
+   "deg": 66,
+   "dx": 0,
+   "sink": 0,
+   "ms": 180,
+   "hand": [
+    116.5,
+    110.5
+   ],
+   "contact": [
+    26.7,
+    -49.8
+   ]
+  }
+ ],
+ "light": [
+  {
+   "body": "attack_1 f10",
+   "deg": 56,
+   "dx": 5,
+   "sink": 5,
+   "ms": 50,
+   "hand": [
+    118,
+    119
+   ],
+   "contact": [
+    30.3,
+    -40.1
+   ]
+  },
+  {
+   "body": "mega_crush f07",
+   "deg": 74,
+   "dx": -1,
+   "sink": 2,
+   "ms": 50,
+   "hand": [
+    115.5,
+    112.5
+   ],
+   "contact": [
+    23.9,
+    -48.5
+   ]
+  },
+  {
+   "body": "mega_crush f07",
+   "deg": 69,
+   "dx": 0,
+   "sink": 1,
+   "ms": 60,
+   "hand": [
+    116.5,
+    111.5
+   ],
+   "contact": [
+    26.0,
+    -49.1
+   ]
+  }
+ ],
+ "heavy": [
+  {
+   "body": "attack_1 f09",
+   "deg": 70,
+   "dx": -5,
+   "sink": 2,
+   "ms": 60,
+   "hand": [
+    124,
+    120
+   ],
+   "contact": [
+    33.3,
+    -40.7
+   ]
+  },
+  {
+   "body": "attack_1 f10",
+   "deg": 84,
+   "dx": -9,
+   "sink": 3,
+   "ms": 100,
+   "hand": [
+    104,
+    117
+   ],
+   "contact": [
+    10.0,
+    -44.4
+   ]
+  },
+  {
+   "body": "attack_1 f10",
+   "deg": 80,
+   "dx": -10,
+   "sink": 4,
+   "ms": 90,
+   "hand": [
+    103,
+    118
+   ],
+   "contact": [
+    9.9,
+    -43.3
+   ]
+  },
+  {
+   "body": "attack_1 f10",
+   "deg": 62,
+   "dx": -4,
+   "sink": 2,
+   "ms": 80,
+   "hand": [
+    109,
+    116
+   ],
+   "contact": [
+    20.1,
+    -43.9
+   ]
+  },
+  {
+   "body": "mega_crush f07",
+   "deg": 68,
+   "dx": 0,
+   "sink": 1,
+   "ms": 70,
+   "hand": [
+    116.5,
+    111.5
+   ],
+   "contact": [
+    26.2,
+    -49.0
+   ]
+  }
+ ],
+ "lower": [
+  {
+   "body": "attack_1 f10",
+   "deg": 40,
+   "dx": 0,
+   "sink": 0,
+   "ms": 50,
+   "hand": [
+    113,
+    114
+   ],
+   "contact": [
+    28.2,
+    -42.5
+   ]
+  },
+  {
+   "body": "smash f10",
+   "deg": 12,
+   "dx": 0,
+   "sink": 0,
+   "ms": 60,
+   "hand": [
+    103,
+    113
+   ],
+   "contact": [
+    21.2,
+    -37.4
+   ]
+  }
+ ]
+}
