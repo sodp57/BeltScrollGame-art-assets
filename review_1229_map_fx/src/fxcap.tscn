@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="C:/GameDev/BeltScrollGame-art-assets/review_1229_map_fx/src/fxcap.gd" id="1"]
+
+[node name="T" type="Node"]
+script = ExtResource("1")
