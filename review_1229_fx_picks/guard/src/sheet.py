@@ -1,4 +1,4 @@
-import sys,os; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H,H+'/../../v2/src']
+import sys,os,math; H=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[H,H+'/../../v2/src']
 from lib import *; from PIL import ImageFont
 IN=sys.argv[1]+'/'; FT=ImageFont.truetype('C:/Windows/Fonts/malgunbd.ttf',15)
 def fr(n):

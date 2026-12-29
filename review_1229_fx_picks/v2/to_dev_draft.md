@@ -14,6 +14,6 @@
 | 전설 무기 | `flashy/legend_drop` 한 번 → 끝나기 24틱 전부터 `flashy/loot_beam_legend` 반복 | 그대로 |
 | 레어 무기 | `loot_beam_rare` 반복(지금 등급 빛 위에 더함) | 그대로 |
 
-- `respawn_beam`과 `resurrection`에는 대기 자세의 몸 윤곽이 들어 있다. 통과한 GIF에서는 그동안 진짜 몸을 숨기고(그림자는 켬), `respawn_beam`은 시작 78틱 뒤, `resurrection`은 1.6배 빠르기로 102틱 뒤에 대기 자세로 다시 보인다. 1틱 = 1/60초.
+- `respawn_beam`과 `resurrection`에는 대기 자세의 몸 윤곽이 들어 있다. 통과한 GIF에서는 그동안 진짜 몸을 숨기고(그림자는 켬), `respawn_beam`은 시작 **87틱** 뒤(12/29 고침: 78틱이면 그림 속 몸이 9틱 더 남아, 바로 걸으면 둘로 보임), `resurrection`은 1.6배 빠르기로 102틱 뒤에 대기 자세로 다시 보인다. 1틱 = 1/60초.
 - 몸 빛남 값(색·주기·세기)은 `README.md`의 표.
 - MP 물약은 총괄 결정으로 MP를 쓸 때까지 게임에 나오지 않는다. 그림만 준비한다.

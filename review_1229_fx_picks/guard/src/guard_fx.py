@@ -5,6 +5,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))+'/../../v2/src'); i
 px,new=X.px,X.new; TAU=math.tau
 h=lambda *c:[tuple(int(v[i:i+2],16) for i in(0,2,4)) for v in c]
 EL={'none':h('ffffff','dcdfe3','9ea3aa','6d727a'),'fire':h('fff4c8','ffc24a','f06a20','8e2412'),'ice':h('ffffff','c4f0ff','66bff0','2f63b8'),'lightning':h('ffffff','fff27a','8fb0ff','4a4ad0'),'poison':h('f4ffc0','b6e84a','5fae2c','2c5a24'),'dark':h('f6e4ff','c98cff','8040d8','381a70')}
+ANG=float(os.environ.get('ANG',-20))   # 베기 자국 각도(-=오른쪽 위로). 처음 시안은 -52, 새 막기 자세의 칼(56~70°)과 나란해 눕힘
 KIND=('slash','blunt','pierce','shot','magic'); SZ={'s':(.62,5,5),'m':(1.0,9,7),'l':(1.55,16,10)}      # 배율, 불꽃 수, 장 수(2틱씩)
 def seg(a,x0,y0,x1,y1,w,c):
     n=int(max(abs(x1-x0),abs(y1-y0))*2)+1
@@ -24,7 +25,7 @@ def burst(kind,size,p):
         a=new(W,H); t=f/(N-1); e=1-(1-t)**2.2; hot=max(0,1-t*2.4)
         if kind=='slash':                                  # 칼날을 긁고 지나간 비스듬한 선
             if t<.6:
-                l=22*k; q=math.radians(-52); s0=-.9+1.2*t; s1=min(1,-.1+3*t+.6)
+                l=22*k; q=math.radians(ANG); s0=-.9+1.2*t; s1=min(1,-.1+3*t+.6)
                 for w,c in((2.6,p[2]),(1.7,p[1]),(.8,p[0])): seg(a,o[0]+l*s0*math.cos(q),o[1]+l*s0*math.sin(q),o[0]+l*s1*math.cos(q),o[1]+l*s1*math.sin(q),w*k**.5*(1-t*1.3),c)
         if kind=='blunt':                                  # 둥근 충격 + 굵은 조각
             r=(4+9*e)*k
