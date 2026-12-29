@@ -13,4 +13,4 @@ def go(j):
         F.append(o)
     gifpal.save(F,[130,130,140]*25,O+n); return n,os.path.getsize(O+n)//1024
 if __name__=='__main__':
-    with ProcessPoolExecutor(2) as p: print(list(p.map(go,[('sU_now','sU_new','swamp/swamp_upper.gif'),('sD_now','sD_new','swamp/swamp_lower.gif'),('mR_now','mR_new','mine/mine_fire.gif'),('mU_now','mU_new','mine/mine_upper.gif')])))
+    with ProcessPoolExecutor(2) as p: print(list(p.map(go,[j for j in [('sU_now','sU_new','swamp/swamp_upper.gif'),('sD_now','sD_new','swamp/swamp_lower.gif'),('mR_now','mR_new','mine/mine_fire.gif'),('mU_now','mU_new','mine/mine_upper.gif'),('nU_now','nU_new','nest/nest_upper.gif'),('nD_now','n_new','nest/nest_lower.gif')] if len(sys.argv)<2 or j[2].startswith(sys.argv[1])])))

@@ -1,8 +1,8 @@
-"""배경 오브젝트로 내보냄(날리는 잎 export.py와 같은 방식을 여러 맵이 쓰게). usage: python bgexport.py <사본 프로젝트> <swamp|mine>
+"""배경 오브젝트로 내보냄(날리는 잎 export.py와 같은 방식을 여러 맵이 쓰게). usage: python bgexport.py <사본 프로젝트> <swamp|mine|nest|nest2>
 원본 목록은 BSG에서 읽고, 사본에만 씀. 같은 그림은 한 번만 저장(아틀라스 + 여백)."""
 import sys,os,re
 from PIL import Image
-HERE=os.path.dirname(os.path.abspath(__file__)); W=sys.argv[2]; sys.path.insert(0,HERE+f'/../{W}/src'); BSG='C:/GameDev/BeltScrollGame/'
+HERE=os.path.dirname(os.path.abspath(__file__)); W=sys.argv[2]; sys.path.insert(0,HERE+f'/../{W.rstrip("2")}/src'); BSG='C:/GameDev/BeltScrollGame/'
 def export(R,D,T,PRE,anims,act,light=False):
     """anims = [(이름, fps, 왼쪽 위 x, y(원본 px, 월드 x는 더한 값), [RGBA|None], z, 추가 줄)]"""
     os.makedirs(R+D,exist_ok=True); U={}; order=[]; cells=[]
@@ -46,6 +46,9 @@ if __name__=='__main__':
         for i,(x,y,f) in enumerate(bubbles()):
             c={k:Image.new('RGBA',(12,8)) for k in 'abcdpr'}; [put(c[k],6,6,k) for k in c]; A.append((f'swamp_bubble_{i}',BF,x-6+5000/3,y-6,[c[k] if k else None for k in f],-7,''))
         export(R,'art_preview/maps/stage2/swamp_fx/','art/lighting/stage2_background_objects.tres','swamp',A,(5000,6152))
+    elif W in('nest','nest2'):   # nest2 = 2px 판
+        from nest import *
+        export(R,'art_preview/maps/stage2/nest_fx/','art/lighting/stage2_background_objects.tres',W,anims(2 if W=='nest2' else 1),(25000,26152))
     else:
         from mine import *
         export(R,'art_preview/maps/stage3/mine_fx/','art/lighting/stage3_background_objects.tres','mine',anims(40000/3),(40000,42304),light=True)
