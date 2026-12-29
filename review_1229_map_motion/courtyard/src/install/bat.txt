@@ -1,0 +1,14 @@
+kind = 2
+frames = ExtResource("3")
+animation = &"bat_fly"
+scale = 3.0
+z_index = -10
+active_x_min = 5000.0
+active_x_max = 6152.0
+y_min = 70.0
+y_max = 135.0
+fly_speed = 130.0
+interval_min = 14.0
+interval_max = 28.0
+flock_max = 4
+max_alive = 4
