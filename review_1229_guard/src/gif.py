@@ -19,7 +19,7 @@ def line(new,w):
     og=0
     for k,ms in SEQ:
         R=G.MV.get(k);tot=ms or sum(r[4] for r in R)
-        if k in KINDS: hit=(len(out)*20,k,push/3);v=KINDS[k][1]
+        if k in KINDS: hit=[len(out)*20,k,push/3];FI=-1;D0=G.MV[k][0][2];v=KINDS[k][1]
         for t in range(0,tot,20):
             push+=v*.02;v=max(0,v-900*.02)
             if k=='idle': m=ID[t//200%4];og=0
@@ -31,6 +31,9 @@ def line(new,w):
                 if k=='lower': m=ID[t//200%4]
                 else: m=OG[min(2,int(og*12/1000))];og+=20
             now=len(out)*20
+            if hit and new:                                   # 이펙트 처음 3장(33ms씩)은 몸을 따라가고 그 뒤 제자리
+                q=(now-hit[0])//33
+                if q<3 and q!=FI: FI=q;hit[2]=push/3-((R[i][2]-D0) if k==hit[1] else 0)
             out.append((m,CAP[k] if new or k!='lower' else '바로 대기',(now-hit[0],hit[1],hit[2]) if hit else None,push/3))
     return out
 def draw(e,new):
@@ -38,7 +41,7 @@ def draw(e,new):
     c.alpha_composite(m.crop((96-x if x<96 else 0,31,192,160)),(0,0)) if x<=96 else None
     if hit:
         u,k,p0=hit;x=66-round(p0);A=fx(KINDS[k][0]) if new else [Image.open(f).convert('RGBA') for f in OS]
-        i=u//40
+        i=u//33
         if i<len(A): a=A[i];p=(x+FXAT[0],118+FXAT[1]-1) if new else (x+10,118-39);c.alpha_composite(a,(max(0,p[0]-a.width//2),max(0,p[1]-a.height//2)))
     return c.convert('RGB').resize((130*S,130*S),0)
 OS=[f for f in GS if f.endswith('.png')]
