@@ -37,7 +37,7 @@ func _ready() -> void:
 			await RenderingServer.frame_post_draw
 			var im := get_viewport().get_texture().get_image()
 			if t == 0: im.save_png(a[0] + "/big.png")
-			im.resize(384, 216, Image.INTERPOLATE_NEAREST); im.save_png("%s/%03d.png" % [a[0], t / 4])
+			im.resize(384, 250, Image.INTERPOLATE_NEAREST); im.save_png("%s/%03d.png" % [a[0], t / 4])
 		await get_tree().process_frame
 	print("enemies ", get_tree().get_nodes_in_group("enemy").size(), " chand ", stage.get_node_or_null("Characters/BruteChandelier/Sprite"))
 	print("state ", p.state_machine.current_state.name)

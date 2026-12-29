@@ -3,9 +3,9 @@ import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 O='C:/GameDev/BeltScrollGame-art-assets/review_1229_map_motion/courtyard/'; os.makedirs(O,exist_ok=True); FT=ImageFont.truetype('C:/Windows/Fonts/malgun.ttf',15); F=[]
 for k in range(150):
-    o=Image.new('RGB',(768,694),'white')
+    o=Image.new('RGB',(768,806),'white')
     for i,d in enumerate(('now','new')):
-        c=Image.open(f'g_{d}/{k:03d}.png').convert('RGB').crop((0,29,384,201)).resize((768,344),0); ImageDraw.Draw(c).text((6,2),('지금','시안')[i],font=FT,fill='white'); o.paste(c,(0,i*350))
+        c=Image.open(f'g_{d}/{k:03d}.png').convert('RGB').crop((0,33,384,233)).resize((768,400),0); ImageDraw.Draw(c).text((6,2),('지금','시안')[i],font=FT,fill='white'); o.paste(c,(0,i*406))
     F.append(o)
 gifpal.save(F,[70,70,60]*50,O+'courtyard_fight.gif')
 B=[Image.open(f'fr/{k:03d}.png').convert('RGB') for k in range(0,150)]; gifpal.save([b.resize((768,432),0) for b in B[::2]],[130,130,140]*25,O+'courtyard_bg.gif')
