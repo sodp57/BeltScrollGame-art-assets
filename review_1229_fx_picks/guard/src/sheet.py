@@ -3,7 +3,7 @@ from lib import *; from PIL import ImageFont
 IN=sys.argv[1]+'/'; FT=ImageFont.truetype('C:/Windows/Fonts/malgunbd.ttf',15)
 def fr(n):
     t=json.load(open(IN+n+'/timing.json',encoding='utf-8')); return [(Image.open(p).convert('RGBA'),*t['origin_in_frame']) for p in sorted(glob.glob(IN+n+'/f*.png'))]
-KO={'slash':'베기','blunt':'둔기','pierce':'찌르기','shot':'투사체','magic':'마법'}; G=hero('guard_se')[-1]; CX_,CY_=17,-54
+KO={'slash':'베기','blunt':'둔기','pierce':'찌르기','shot':'투사체','magic':'마법'}; G=hero('guard_se')[-1]; CX_,CY_=19,-62
 if __name__=='__main__':
     S=Image.new('RGB',(9*200,5*190),(40,40,54)); d=ImageDraw.Draw(S)
     for j,k in enumerate(KO):

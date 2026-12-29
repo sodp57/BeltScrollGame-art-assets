@@ -2,12 +2,12 @@
 from sheet import *; import sys
 OUT,WHO=sys.argv[2]+'/',sys.argv[3]; os.makedirs(OUT,exist_ok=True); BG_=Image.open(B+'art_preview/maps/throne_room/throne_room_bg.png').convert('RGBA').crop((100,100,200,216)); EN={'none':'무','fire':'불','ice':'얼음','lightning':'번개','poison':'독','dark':'어둠'}
 def cell(t,spec):
-    im=BG_.copy(); u=t-12; k,z,e=spec if spec else(None,'s','none'); rec=0 if u<0 or not spec else {'s':1,'m':2,'l':4}[z]*max(0,1-u/{'s':10,'m':16,'l':26}[z]); x=36-round(rec); ImageDraw.Draw(im).ellipse((x-20,99,x+20,107),fill=(12,10,18,255)); put(im,G,x,103)
+    im=BG_.copy(); u=t-12; k,z,e=spec if spec else(None,'s','none'); R_=lambda u:0 if u<0 or not spec else {'s':1,'m':2,'l':4}[z]*max(0,1-u/{'s':10,'m':16,'l':26}[z]); x=36-round(R_(u)); fx=36-round(R_(min(u,5))); ImageDraw.Draw(im).ellipse((x-20,99,x+20,107),fill=(12,10,18,255)); put(im,G,x,103)
     if u>=0:
         if not spec: put(im,vat('guard_spark',u),x+10,103-39)
         else:
-            i=u//2; A=C(f'guard_{k}_{z}'+('' if e=='none' else '_'+e)); i<len(A) and put(im,A[i],x+CX_,103+CY_)
-            if e!='none': L=C(f'guard_el_{e}_{z}'); i<len(L) and put(im,L[i],x+CX_,103+CY_)
+            i=u//2; A=C(f'guard_{k}_{z}'+('' if e=='none' else '_'+e)); i<len(A) and put(im,A[i],fx+CX_,103+CY_)
+            if e!='none': L=C(f'guard_el_{e}_{z}'); i<len(L) and put(im,L[i],fx+CX_,103+CY_)
     return im.convert('RGB').resize((200,232),0)
 C=functools.lru_cache(None)(fr)
 if WHO=='1': ROW=[[('지금',None)]+[(f'{KO[k]} {w}{" · 불" if e=="fire" else ""}',(k,z,e)) for e in('none','fire') for z,w in(('s','약'),('m','강'),('l','보스'))] for k in KO]; name='5_guard_step1'
