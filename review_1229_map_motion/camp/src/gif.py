@@ -14,5 +14,5 @@ def go(n):
     gifpal.save(F,[130,130,140]*25,O+n[1])
 if __name__=='__main__':
     os.makedirs(O+'src',exist_ok=True)
-    with ProcessPoolExecutor(3) as p: list(p.map(go,[('a','camp_slope.gif'),('b','camp_cave.gif'),'pan']))
+    with ProcessPoolExecutor(4) as p: list(p.map(go,[('a','camp_slope.gif'),('b','camp_cave.gif'),('e','camp_first_spot.gif'),'pan']))
     for f in os.listdir(O): print(f,os.path.getsize(O+f)//1024)

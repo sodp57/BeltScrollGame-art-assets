@@ -11,7 +11,7 @@ for m in re.finditer(r'id="camp_\d+"\]\n(.*?)\n\n',t,re.S):
     if 'kind = 1' in s or k in('near','patch'): continue
     for f in glob.glob(D+k+'_*.png'):
         al=np.array(Image.open(f))[...,3]>0; x=round((p[0]-10000)/3-al.shape[1]/2); y=round(p[1]/3-al.shape[0]/2); dyn[y:y+al.shape[0],x:x+al.shape[1]]|=al
-dyn|=(np.hypot((xx-250),(yy-115))<55)                      # 원래 있던 불꽃·연기
+dyn|=(np.hypot((xx-250),(yy-115))<55)|(np.hypot(xx-205,yy-168)<14)|(np.hypot(xx-232,yy-172)<14)
 dyn=N.binary_dilation(dyn,E8,2); C=[tuple(map(float,v)) for v in re.findall(r'CAM \d+ ([-\d.]+) ([-\d.]+)',open('r_pn.log').read())]; C2=[tuple(map(float,v)) for v in re.findall(r'CAM \d+ ([-\d.]+) ([-\d.]+)',open('r_po.log').read())]
 bad=[]; big=np.repeat(np.repeat(~dyn,3,0),3,1)
 for k in range(80):

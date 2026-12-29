@@ -56,9 +56,9 @@ func _ready() -> void:
 			await get_tree().process_frame
 	elif a[2] == "wrap":
 		# 시간을 빨리 감아(한 장에 1.37초) 10분 치
-		for t in 440:
+		for t in (150 if a[0].contains("bg_") else 440):
 			for e in bo._entries:
-				if e.has("drift"): e["drift"] += e["obj"].speed * 1.37
+				if e.has("drift"): e["drift"] += e["obj"].speed * (0.0 if a[0].contains("bg_") else 1.37)
 			p.global_position = Vector2(x, gy.call(x)); await shot("%s/%03d.png" % [a[0], t]); await get_tree().process_frame
 	else:
 		var rid := get_viewport().get_viewport_rid(); RenderingServer.viewport_set_measure_render_time(rid, true)
