@@ -24,8 +24,44 @@ def puffs(P,items,seed):                                      # 떠 있는 납�
         d=(X-cx+P/2)%P-P/2; m|=(np.abs(d)<w/2*.95)&(np.abs(yy-cy)<=np.where(np.abs(d)<w*.32,1,0))
     return m
 T_CLD=billow(700,38,16,14,30,26,3); T_FD=billow(620,56,14,12,26,30,8); T_FM=billow(540,70,16,11,24,34,2); T_FL=billow(480,112,10,8,18,40,4); T_F2=billow(420,121,6,6,13,46,9)
-P_SKY=puffs(560,[(60,30,92,7),(170,16,60,5),(265,36,110,8),(400,22,84,7),(500,40,70,5)],6)
-P_WSP=puffs(520,[(40,103,70,4),(150,108,54,3),(270,100,90,4),(390,106,64,4),(470,110,40,3)],7)
+# 원래 그림에서 오린 구름(cut.py): 색 번호 그대로 띠 하나에 늘어놓음. 옆 끝은 들쭉날쭉한 줄로 풀어 줌
+def ragged(v,l,r_,seed):
+    q=np.random.default_rng(seed); v=v.copy(); h,w=v.shape
+    def ins(n): return np.rint(np.interp(np.arange(h),np.arange(0,h+4,4),q.uniform(0,n,len(np.arange(0,h+4,4))))+q.integers(0,3,h)).astype(int)
+    a_,b_=ins(l),ins(r_)
+    for y in range(h):
+        if l: v[y,:a_[y]]=0
+        if r_: v[y,w-b_[y]:]=0
+    return v
+PS=640; P_SKY=np.zeros((H,PS),int)
+def put_(P,v,x,y):
+    h,w=v.shape; xs=(x+np.arange(w))%P.shape[1]
+    for k in range(h):
+        if 0<=y+k<P.shape[0]: m=v[k]>0; P[y+k,xs[m]]=v[k][m]
+cA,cB,cC=[np.load('cl/%s.npy'%k) for k in 'ABC']; cA=ragged(cA,26,0,1); cB=ragged(cB,0,34,2); cC=ragged(cC,14,8,3)
+def body(v):                                                  # 달 앞을 지날 때 속이 비쳐 보이지 않게: 몸 안의 어두운 자리도 구름으로
+    p=np.pad(v>0,12); b=N.binary_fill_holes(N.binary_closing(p,((np.mgrid[-4:5,-7:8][0]/4)**2+(np.mgrid[-4:5,-7:8][1]/7)**2)<=1)); b=N.binary_opening(b,((np.mgrid[-3:4,-5:6][0]/3)**2+(np.mgrid[-3:4,-5:6][1]/5)**2)<=1)[12:-12,12:-12]|(v>0); o=v.copy(); o[b&(v==0)]=6; l,k=N.label(o>0,np.ones((3,3))); z=N.sum(o>0,l,range(1,k+1)); o[~np.isin(l,1+np.nonzero(z>=12)[0])]=0; return o
+cA,cB,cC=map(body,(cA,cB,cC))
+for v,x,y in((cC,60,30),(cA,150,8),(cB,228,0),(cC[:,::-1],352,38),(cB[:,::-1],410,-6),(cA[:,::-1],512,6)): put_(P_SKY,v,x,y)
+CC=np.array([(0,0,0),(42,32,43),(51,37,49),(37,27,36),(83,64,67),(65,48,46),(34,26,33)]); CC_L=np.array([(0,0,0),(32,24,33),(37,27,36),(26,21,30),(52,41,50),(42,32,43),(24,20,29)])
+# 원래 안개 가닥: 이어진 덩어리만 골라 끝을 뾰족하게 풂
+def wisp(n,i,tl,tr):
+    v=np.load('cl/%s.npy'%n)[:22]; l,k=N.label(v,np.ones((3,3))); z=N.sum(v,l,range(1,k+1)); m=l==1+np.argsort(-z)[i]; ys,xs=np.nonzero(m); m=m[ys.min():ys.max()+1,xs.min():xs.max()+1].copy(); w=m.shape[1]
+    q=np.random.default_rng(len(n)+w)
+    for side,n_ in((0,tl),(1,tr)):
+        for d in range(n_):
+            x=d if side==0 else w-1-d; c=np.nonzero(m[:,x])[0]
+            if len(c):
+                mid=c.mean()+1.2; keep=max(.5,(c[-1]-c[0]+1)/2*(d/n_)**1.3)
+                m[:,x]&=np.abs(np.arange(m.shape[0])-mid)<=keep+(.8 if q.random()<.35 else 0)
+    l,k=N.label(m,np.ones((3,3))); z=N.sum(m,l,range(1,k+1)); return np.isin(l,1+np.nonzero(z>=3)[0]).astype(int)
+def wsp(items):
+    P=np.zeros((H,520),int)
+    for v,x,y in items: put_(P,v,x,y)
+    return P>0
+W1,W2,W3=wisp('F',0,0,16),wisp('H',0,0,16),wisp('G',0,14,0)
+P_WSP=wsp([(W1,20,97),(W3,120,103),(W2[:,::-1],236,96),(W3[:,::-1],330,106),(W1[:,::-1],430,100)])
+P_WS2=wsp([(W3,60,111),(W2,190,108),(W1[:,::-1],300,112),(W2[:,::-1],420,109)])
 # 달 채우기
 md=np.hypot(xx[None,:]-632,yy-24); MOON=np.where((md<14.8)[...,None],np.array((147,37,43)),0); HAL=(md<23)&(md>=14.8); HAL2=(md<18.5)&(md>=14.8)
 # 앞쪽(안개보다 앞) = 가까운 나무·땅·덤불. y 95 아래만 손으로 자리 지정
@@ -69,10 +105,10 @@ def frame(t):
     pul=.5+.5*math.sin(s*1.05); o[HAL]=(64,24,32) if pul<.75 else (72,26,34); o[HAL2]=(88,30,38) if pul>.25 else (78,27,35); o[md<14.8]=(147,37,43)
     def lay(m,c): c=np.broadcast_to(c,(H,W,3)); o[m]=c[m]
     lay(bank(T_CLD,s*3),CLD)
-    ps=P_SKY[:,(xx+int(s*7))%560]; lay(ps,LR((37,27,36),(51,37,49))); lay(ps&~np.roll(ps,1,0),RIMC)
+    ps=P_SKY[:,(xx-420+int(s*6))%PS]; lay(ps>0,np.where((xx<XB)[None,:,None],CC_L[ps],CC[ps]))
     fd=bank(T_FD,-s*3.5); lay(fd,FD); fm=bank(T_FM,s*5); lay(fm,FM)
     o[FAR2]=solid[FAR2]
-    w=P_WSP[:,(xx-int(s*11))%520]; lay(w&(yy>90),FL)
+    lay(P_WSP[:,(xx-int(s*7))%520],FL); lay(P_WS2[:,(xx+int(s*10))%520],FL)
     lay(bank(T_FL,-s*8),FB_); lay(bank(T_F2,s*13),FL)
     o[NEAR2]=solid[NEAR2]
     # 풀 끝: 1px 흔들림
