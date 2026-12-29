@@ -1,0 +1,43 @@
+{
+ "animation": "guard_blunt_l_lightning",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1
+ ],
+ "duration_ms": 316.7,
+ "frame_size": [
+  136,
+  136
+ ],
+ "origin_in_frame": [
+  68,
+  68
+ ],
+ "opaque_px": [
+  176,
+  319,
+  485,
+  429,
+  278,
+  246,
+  36,
+  28,
+  8,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "recipe": "v2_fx.py (art-assets review_1229_fx_picks/v2)",
+ "note": "가드 모양"
+}

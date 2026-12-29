@@ -1,0 +1,47 @@
+{
+ "animation": "guard_el_dark_l",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1
+ ],
+ "duration_ms": 383.3,
+ "frame_size": [
+  154,
+  154
+ ],
+ "origin_in_frame": [
+  77,
+  77
+ ],
+ "opaque_px": [
+  0,
+  54,
+  143,
+  239,
+  322,
+  370,
+  365,
+  328,
+  257,
+  160,
+  57,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "recipe": "v2_fx.py (art-assets review_1229_fx_picks/v2)",
+ "note": "속성 입자. 가드 모양 위에 겹침"
+}

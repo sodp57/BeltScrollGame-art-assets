@@ -1,0 +1,37 @@
+{
+ "animation": "guard_magic_m_dark",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1
+ ],
+ "duration_ms": 216.7,
+ "frame_size": [
+  96,
+  96
+ ],
+ "origin_in_frame": [
+  48,
+  48
+ ],
+ "opaque_px": [
+  83,
+  175,
+  240,
+  198,
+  124,
+  58,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "recipe": "v2_fx.py (art-assets review_1229_fx_picks/v2)",
+ "note": "가드 모양"
+}

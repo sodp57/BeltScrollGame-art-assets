@@ -1,0 +1,33 @@
+{
+ "animation": "guard_pierce_s_ice",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  2,
+  2,
+  2,
+  2,
+  1
+ ],
+ "duration_ms": 150.0,
+ "frame_size": [
+  66,
+  66
+ ],
+ "origin_in_frame": [
+  33,
+  33
+ ],
+ "opaque_px": [
+  92,
+  55,
+  23,
+  4,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "recipe": "v2_fx.py (art-assets review_1229_fx_picks/v2)",
+ "note": "가드 모양"
+}
