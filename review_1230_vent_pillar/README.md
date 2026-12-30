@@ -1,4 +1,6 @@
-# 분출구 불기둥 다시 그림 시안 둘 (12/30, 생성 0, BSG 미설치)
+# 분출구 불기둥 다시 그림 (12/30, 생성 0) — A 용암 분수 확정, QA 52에서 BSG 설치 끝
+
+설치한 게임 화면: `installed/lava_map.gif`(용암 맵), `installed/check.png`(위 용암 맵, 아래 굴). 맞는 폭은 두 맵 모두 가운데에서 44px 맞음, 52px 안 맞음(전과 같음).
 
 - 먼저 볼 것: `compare_lava.mp4`(용암 맵 발판 위), `compare_den.mp4`(굴). 왼쪽부터 지금 / A / B, 실제 속도 2번 → 4배 느리게 1번. 같은 이름의 GIF, 정지 화면 `compare_lava.png`, 전체 장 `frames_ab.png`(위 두 줄 A, 아래 두 줄 B).
 - 촬영은 BSG의 실제 맵과 실제 FloorVent로 함.
