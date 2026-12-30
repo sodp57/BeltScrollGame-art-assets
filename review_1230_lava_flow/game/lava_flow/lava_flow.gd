@@ -4,7 +4,8 @@ extends Node2D
 ## 발판: Sprite2D를 그룹 "lava_platform"에 넣기만 하면 그림의 밑선을 읽어 테두리를 붙인다(그림이 바뀌어도 그대로).
 ##  - 떠내려가는 바위: 그림을 옆으로 옮기면 테두리도 따라간다.
 ##  - 가라앉는 돌: 그림을 아래로 내리면 테두리는 용암 높이에 남고, 용암 밑으로 들어간 부분은 안 그려진다.
-##    (처음 붙을 때의 높이 = 떠 있는 높이. 내려간 채 시작하면 그림에 meta "lava_rest_y" = 떠 있을 때 global y)
+##    (처음 붙을 때의 높이 = 떠 있는 높이. 내려간 채 시작하면 그림에 meta "lava_rest_y" = 떠 있을 때 그림 위 끝의 부모 안 y)
+##    LavaFooting이 region_rect로 아래를 잘라도 된다(용암 선보다 늘 아래를 자르므로 결과가 같다)
 ## 그림에 다른 material이 이미 있으면 덮지 않는다(잘라 내기만 빠지고 테두리는 나옴).
 
 const DIR := "res://art_preview/maps/stage6/lava_flow/"
@@ -195,7 +196,12 @@ func attach(stone: Sprite2D) -> void:
 	if stone.flip_h:       # 뒤집은 그림은 테두리도 뒤집는다
 		r.flip_h = true
 	_rims.append({"stone": stone, "rim": r, "mat": m, "off": int(_rims.size() * 5), "sink": -1,
-		"rest": float(stone.get_meta(&"lava_rest_y", stone.global_position.y)), "at": stone.get_rect().position + Vector2(-PAD, lo)})
+		"rest": float(stone.get_meta(&"lava_rest_y", _top_of(stone))), "at": Vector2(-PAD, lo)})
+
+
+## 부모(발판 노드) 안에서 그림 위 끝 y. 가라앉은 깊이는 이것으로만 잰다 → 발판 노드째 떠내려가도, region으로 아래를 잘라도, 가운데 정렬이어도 같다.
+static func _top_of(s: Sprite2D) -> float:
+	return s.position.y + s.get_rect().position.y * s.scale.y
 
 
 func _update_rims(k: int) -> void:
@@ -205,8 +211,8 @@ func _update_rims(k: int) -> void:
 			_rims.remove_at(i)
 			continue
 		var stone: Sprite2D = e.stone
-		var sink := maxi(0, roundi((stone.global_position.y - float(e.rest)) / maxf(absf(stone.global_scale.y), 0.01)))
-		(e.rim as Sprite2D).position = e.at - Vector2(0, sink)
+		var sink := maxi(0, roundi((_top_of(stone) - float(e.rest)) / maxf(absf(stone.scale.y), 0.01)))
+		(e.rim as Sprite2D).position = stone.get_rect().position + e.at - Vector2(0, sink)
 		if k != _step:
 			var f := (k + int(e.off)) % 16
 			e.mat.set_shader_parameter("step16", 15 - f if stone.flip_h else f)

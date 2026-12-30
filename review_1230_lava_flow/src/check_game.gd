@@ -2,7 +2,7 @@ extends Node
 ## 게임용 묶음 시험(사본에서만). -- <출력> <장 수> <시작 x칸> [perf]
 const R := "C:/GameDev/BeltScrollGame-art-assets/"
 const PLAT := [["big_1", 0, 240], ["sink384_1", 350, 262], ["sink384_2", 424, 268], ["mid_2", 500, 243], ["drift_1", 660, 246]]
-var a := OS.get_cmdline_user_args(); var map: Node; var x0 := 0.0; var P := {}
+var a := OS.get_cmdline_user_args(); var map: Node; var x0 := 0.0; var P := {}; var F := {}; var md := ""
 func img(p: String) -> Texture2D: return ImageTexture.create_from_image(Image.load_from_file(p))
 func _process(_d: float) -> void:
 	for n in get_tree().get_nodes_in_group("story_ui"):
@@ -15,7 +15,7 @@ func splash(n: String, x: float, y: float) -> void:
 	var s := AnimatedSprite2D.new(); s.sprite_frames = sf; s.animation = "s"; s.centered = false; s.offset = -Vector2(j.origin_in_frame[0], j.origin_in_frame[1]); s.scale = Vector2(3, 3); s.position = Vector2(x0 + x * 3, y * 3); s.z_index = 10
 	map.add_child(s); s.play("s"); s.animation_finished.connect(s.queue_free)
 func _ready() -> void:
-	DirAccess.make_dir_recursive_absolute(a[0]); seed(7); var perf: bool = a.size() > 3
+	DirAccess.make_dir_recursive_absolute(a[0]); seed(7); md = a[3] if a.size() > 3 else ""; var perf: bool = md != "" and not md.begins_with("foot")
 	var stage: Node = load("res://scenes/stage6.tscn").instantiate()
 	map = stage.get_node("Maps/MapLava"); x0 = map.stage_min.x; var bg: Sprite2D = map.get_node("Bg"); bg.texture = img(R + "review_1230_stage6_art/native/lava.png")
 	for z in map.get_node("ZoneManager").get_children():
@@ -41,7 +41,12 @@ func _ready() -> void:
 		bg.add_sibling(lf)
 	for q in PLAT:
 		var s := Sprite2D.new(); s.texture = img(R + "review_1230_stage6_art/rocks_v2/%s.png" % q[0]); s.centered = false; s.scale = Vector2(3, 3); s.position = Vector2(x0 + q[1] * 3, q[2] * 3); s.z_index = -9
-		s.add_to_group("lava_platform"); map.add_child(s); P[q[0]] = s
+		s.add_to_group("lava_platform"); P[q[0]] = s
+		if md.begins_with("foot") and q[0].begins_with("sink"):   # 개발의 발판 노드(LavaFooting) 안에 넣어 시험. sink384_2는 뒤집은 그림
+			var ft = load("res://systems/stage/lava_footing.gd").new(); ft.kind = 1; ft.position = s.position; s.position = Vector2.ZERO; s.flip_h = q[0] == "sink384_2"
+			if md == "footc": s.centered = true; s.position = s.texture.get_size() * 1.5
+			ft.z_index = -9; s.z_index = 0; ft.add_child(s); map.add_child(ft); F[q[0]] = ft
+		else: map.add_child(s)
 	get_tree().root.add_child.call_deferred(stage)
 	for _i in 30: await get_tree().process_frame
 	get_tree().current_scene = stage
@@ -58,12 +63,24 @@ func _ready() -> void:
 		var d := 0.0
 		if t > 1.5: d = clampf((t - 1.5) / 1.2, 0, 1)
 		if t > 3.5: d = 1.0 - clampf((t - 3.5) / 1.0, 0, 1)
-		P.sink384_1.position = Vector2(x0 + (350 + (f % 2 if t > 1.0 and t < 1.5 else 0)) * 3, sy + roundf(d * 32) * 3)
+		if i == 60 and on:                      # 실행끼리 견줄 수 있게 시각을 맞춤
+			var l3 = map.get_node("LavaFlow"); l3._phase = 0.1; l3._t = 0.0; l3._step = -1
+			if md != "": l3.bubbles_per_10s = 0.0; l3.set_process(perf)
+			if md != "" and not perf:
+				for b in l3._bubbles: b.t = 99.0
+		if md.begins_with("foot"):
+			var kk := roundf(clampf((t - 0.3) / 1.2, 0, 1) * 31) / 31
+			if md == "footmine":
+				for q in F: P[q].position.y = roundf(P[q].texture.get_height() * kk) * 3; P[q].visible = kk < 1
+			else:
+				for q in F: F[q]._show_sink(kk, 0.0)
+		else: P.sink384_1.position = Vector2(x0 + (350 + (f % 2 if t > 1.0 and t < 1.5 else 0)) * 3, sy + roundf(d * 32) * 3)
 		P.drift_1.position.x = dx - roundf(t * 14) * 3
 		if not perf:
 			if f == 12: splash("lava_splash_l", 365 + 45, 256)
 			if f == 45: splash("lava_splash", 470, 272)
 			if f == 68: splash("lava_splash_s", 440, 250)
+		if i >= 60 and on and md != "" and not perf: map.get_node("LavaFlow")._process(1.0 / 15.0)   # 한 장에 한 번(실행끼리 똑같게)
 		cam.reset_smoothing()
 		var t0 := Time.get_ticks_usec(); await get_tree().process_frame
 		if perf and i == 91:
