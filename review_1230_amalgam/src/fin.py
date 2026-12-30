@@ -1,3 +1,4 @@
+import sys; sys.path.insert(0,'C:/temp/ama')
 import sys,os,json,shutil; sys.path.insert(0,'C:/temp/ek2')
 from rev import *
 import numpy as np
@@ -21,10 +22,12 @@ def lean(im,q):   # 대기 장을 발 기준으로 뒤로 젖힘(날개·도끼�
     for y in range(a.shape[0]): o[y]=np.roll(a[y],-round(q*(min(1,max(0,(148-y)/80)))**.9),0)
     return Image.fromarray(o)
 a_=[r(i,'rawA') for i in range(14)]; b_=[r(i,'rawB') for i in range(15)]; c_=[r(i,'rawC') for i in range(6)]
+from touch import fix
+d_=[fix(i,r(i,'rawD')) for i in range(5)]; c4=fix(5,c_[4])
 i0=A['idle'][0][0]; back=lean(i0,3); sl=A['slam']
 N=dict(move=[(a_[i],143) for i in range(8)],attack=[(b_[0],100),(b_[1],250),(b_[2],150),(b_[3],100),(b_[4],133),(b_[8],167),(i0,100)],
- slam=sl[:6]+[(b_[7],250),(b_[8],150),(a_[9],120),(i0,100)],hurt=[(a_[8],83),(a_[9],167),(back,125)],launched=[(a_[10],100),(a_[11],400)],
- knockdown=[(c_[0],70),(c_[1],80),(c_[2],400)],wake_up=[(c_[4],100),(a_[12],100),(back,100)],dead=[(a_[13],200),(b_[12],300),(b_[13],130),(b_[14],1230)])
+ slam=sl[:6]+[(b_[7],250),(b_[8],150),(a_[9],120),(i0,100)],hurt=[(a_[8],83),(a_[9],167),(back,125)],launched=[(d_[0],100),(d_[1],400)],
+ knockdown=[(d_[2],70),(d_[3],80),(d_[4],400)],wake_up=[(c4,100),(a_[12],100),(back,100)],dead=[(a_[13],200),(b_[12],300),(b_[13],130),(b_[14],1230)])
 O='C:/GameDev/BeltScrollGame-art-assets/review_1230_amalgam/'; shutil.rmtree(O+'frames',ignore_errors=True)
 for n,F in N.items():
     os.makedirs(O+'frames/'+n); [g.save(f'{O}frames/{n}/f{i:02d}.png') for i,(g,_) in enumerate(F)]; print(n,[g.getbbox() for g,_ in F],sum(m for _,m in F),'/',sum(m for _,m in A[n]))
