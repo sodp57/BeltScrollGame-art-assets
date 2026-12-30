@@ -1,0 +1,62 @@
+{
+ "animation": "vent_burst",
+ "fps": 30,
+ "speed_fps": 30.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 666.7,
+ "frame_size": [
+  48,
+  120
+ ],
+ "origin_in_frame": [
+  24,
+  112
+ ],
+ "opaque_px": [
+  375,
+  843,
+  1684,
+  2170,
+  2231,
+  2240,
+  2045,
+  2045,
+  1941,
+  1814,
+  1784,
+  1758,
+  1776,
+  1755,
+  1665,
+  1321,
+  866,
+  436,
+  105,
+  0
+ ],
+ "scale": 3,
+ "recipe": "art-assets review_1230_vent_bridge/src/vent.py",
+ "note": "FloorVent eruption; origin = vent centre on the floor; hit ~f02-f12"
+}
