@@ -31,3 +31,16 @@
 | 운석 떨어짐 `spell_meteor_strike` | 지금 소리 1 | spell_meteor_strike__now1.mp3 |  |
 | 번개 주문 `spell_thunder_strike` | **다 별로 → 새 후보** |  |  |
 | 레벨 업 `level_up` | **다 별로 → 새 후보** |  |  |
+
+## 2차 (다 별로였던 6자리, 12/30)
+
+| 자리 | 고른 것 | 파일 |
+|---|---|---|
+| 순간이동 `teleport` | 새 소리 1 · 순간이동 주문(부풀었다 사라짐) | teleport__r2_1.mp3 |
+| 울부짖기 `howl` | 새 소리 2 · 사람이 낸 트롤 고함 | howl__r2_2.mp3 |
+| 보스 포효 `boss_roar` | 새 소리 5 · 목소리 대신 영화식 울림 | boss_roar__r2_5.mp3 |
+| 적 쓰러짐 `enemy_death` | 새 소리 3 · 사람 신음 / 새 소리 2 · 짧은 괴물 비명 | enemy_death__r2_3.mp3 / enemy_death__r2_2.mp3 |
+| 번개 주문 `spell_thunder_strike` | 새 소리 5 · 가까운 벼락 | spell_thunder_strike__r2_5.mp3 |
+| 레벨 업 `level_up` | 새 소리 4 · 하프가 쓸려 올라감 | level_up__r2_4.mp3 |
+
+적 쓰러짐 메모(사용자): "인간 형태는 사람 신음을 쓰고 괴물 형태는 짧은 괴물 비명 사용."

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "teleport",
+  "picks": [
+   {
+    "id": "oga/teleport-spell/teleport.wav",
+    "mp3": "teleport__r2_1.mp3"
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "howl",
+  "picks": [
+   {
+    "id": "oga/big-scary-troll-sounds/troll-roars_0.ogg#7.08",
+    "mp3": "howl__r2_2.mp3"
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "boss_roar",
+  "picks": [
+   {
+    "id": "wave21-sfx-orchestral-braams-hits/sfx-orc-whoosh-braam-impact",
+    "mp3": "boss_roar__r2_5.mp3"
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "enemy_death",
+  "picks": [
+   {
+    "id": "oga/grunts-male-death-and-pain/death_pain_grunts.wav#27.57",
+    "mp3": "enemy_death__r2_3.mp3"
+   },
+   {
+    "id": "oga/80-cc0-creture-sfx-2/die_03.ogg",
+    "mp3": "enemy_death__r2_2.mp3"
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "spell_thunder_strike",
+  "picks": [
+   {
+    "id": "wave21-sfx-weather-storms-rain/sfx-stm-lightning-bolt-close",
+    "mp3": "spell_thunder_strike__r2_5.mp3"
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "level_up",
+  "picks": [
+   {
+    "id": "wave19-sfx-musical-instruments/sfx-mus-harp-glissando-up",
+    "mp3": "level_up__r2_4.mp3"
+   }
+  ],
+  "needs_code": false
+ }
+]
