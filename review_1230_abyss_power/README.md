@@ -26,17 +26,49 @@
 | `cast.mp4` | `demon_bolt` | `projectile_animation` | 발사 직전 불덩이와 같은 크기의 탄 |
 | `bolt_hits.mp4` | `demon_bolt_hit`·`_floor`·`_wall`·`_fizzle` | `impact_fx_prefix` = `demon_bolt` | 맞음·바닥·벽·사라짐 |
 | `charge_stop.mp4` | `demon_charge_stop` | `charge_stop_fx` | 등 뒤 불이 앞으로 쏠려 몸을 넘어 치솟음, 앞 불물결은 높이로 키움(앞으로 98px, 1차와 비슷) |
-| `attack.mp4` | `demon_awake_axe_se` | 지금 이름 | 하얀 심지 → 앞이 큰 용암 두 갈래 → 금. 불 밑동 앞끝이 판정 앞끝(발에서 62px) 근처 |
+| `attack.mp4` | `demon_awake_axe_se` | 지금 이름 | 하얀 심지 → 용암 두 갈래 → 금 |
 | `slam.mp4` | `demon_axe_impact` + `demon_awake_slam_se` | `slam_fx_layers` = `["demon_axe_impact:floor"]`, 궤적은 지금 이름 | 몸 뒤 = 불 고리·용암 벽·금, 몸 앞 = 낮은 불 |
 | `charge.mp4` | `demon_charge_fire` + `fire_track` | `charge_aura_fx`, `charge_dust_fx` | 불 앞머리 + 두꺼운 꼬리, 지나간 자리의 불 |
-| `pillar.mp4` | `demon_pillar` | `summon_pillar_fx` | 용암 기둥. 솟은 뒤 0.08~0.38초(판정)에 가장 굵음, 폭은 판정(46px)과 비슷 |
+| `pillar.mp4`, `pillar_line.mp4`(한 줄 셋) | `demon_pillar` + `demon_pillar_front` | 뒤 겹 = 새 칸 필요(to_dev 요청), 앞 겹 = `summon_pillar_fx` | 굵은 용암 기둥은 캐릭터 뒤, 발밑 낮은 불과 파편만 앞 → 플레이어 상체가 늘 보임 |
 
 확인할 것(설치 때 게임에서):
 - `slam_fx`로 넣으면 몸을 가림(앞에 그려짐) → 꼭 `slam_fx_layers`의 `:floor`로.
 - 돌진의 판정 앞끝은 발에서 37px인데 몸 그림의 도끼가 이미 54px까지 나감. 불 앞머리는 도끼 끝(54px)에 맞춤 → 판정보다 17px 앞.
-- 기둥은 지금처럼 캐릭터보다 앞에 그려져 0.4초쯤 플레이어를 가림. 전보다 넓어서 더 가림.
-- 탄의 실제 판정 크기는 확인하지 않음. 그림이 커졌으니 눈에 보이는 크기와 맞는지 볼 것.
+- 뒤 겹을 넣는 칸이 생기기 전에는 기둥을 설치하지 말 것(`summon_pillar_fx`에 `demon_pillar`를 넣으면 플레이어를 가림).
+- 기둥 예고(`boss_pillar_warning`, 바꾸지 않음)는 캐릭터·불보다 앞에 그려져 합성에서 지금과 같은 크기로 보임. 다만 한 줄 소환에서 옆 기둥이 먼저 솟으면 그 불빛과 겹쳐 지금보다 덜 또렷함.
 - 1차의 `summon_impact_time` 0.34 등은 그대로. 경고 원(`boss_pillar_warning`)은 바꾸지 않음.
+
+## 3차: 1페이즈(12/30)
+2페이즈와 차이 나게: 색은 검붉게(지금 도끼 궤적·탄과 같은 계열), 하얀 심지는 한 장, 크기는 절반쯤, 돌 파편 위주. 지금 `dk5_*` 궤적은 그대로 두고 닿는 순간만 더함.
+`dk5_*`는 다른 보스(`enemy_stats_boss.tres`)도 쓰므로 새 이름 `abyss1_*`로 만듦.
+| 영상 | 이펙트 | 넣을 칸(1페이즈) |
+|---|---|---|
+| `p1_attack.mp4` | `abyss1_attack_se` | `attack_trail_animation` |
+| `p1_sweep.mp4` | `abyss1_sweep_se` | `sweep_trail_animation` |
+| `p1_leap.mp4` | `abyss1_leap_impact` | `jump_smash_impact_fx`(위치 그대로) |
+| `p1_charge.mp4` | `abyss1_charge_drag`, `abyss1_charge_stop` | `charge_aura_fx`, `charge_stop_fx` |
+| `p1_cast.mp4` | `abyss1_cast_se` | `ranged_body_fx`(탄은 지금 그대로) |
+| `p1_summon.mp4` | `abyss1_summon_impact`, `abyss1_pillar` + `abyss1_pillar_front` | `summon_impact_fx`, 기둥은 2페이즈와 같은 두 칸 |
+
+- 1페이즈 칸에 넣은 것은 `phase2_overrides`에 같은 칸이 없으면 2페이즈로 이어짐 → 1·2페이즈를 함께 설치할 것.
+- 넘어짐 먼지·소환 손 불빛·돌진 준비는 지금 그대로.
+
+## 판정 폭과 그림 폭
+발에서 앞쪽으로 잰 그림 px(음수 = 뒤쪽). 게임 px은 2페이즈 x3, 1페이즈 x3.5. 판정은 스탯과 코드에서 계산. 그림은 밝은 세 색이 세로로 8칸 이상 이어진 곳(`src/widths.py`), 판정이 있는 때만 잼. 아래에서 "맞춤"이라 적은 것은 판정 밖을 식은 색·금·불씨만 남김.
+| 공격 | 판정 | 밝은 그림 | |
+|---|---|---|---|
+| 2 도끼 | 8 ~ 62 | 8 ~ 63 | 맞춤 |
+| 2 내려치기(뒤 겹 / 앞 겹) | 22 ~ 102 | 22 ~ 103 / 36 ~ 88 | 맞춤. 따로 나가는 지면파는 별도 판정 |
+| 2 돌진 | -13 ~ 38 | -140 ~ 52 | 앞머리는 도끼 끝에 맞춤(총괄 확인), 뒤는 꼬리 불 |
+| 2 기둥(중심 기준) | -23 ~ 23 | -24 ~ 24 | 맞춤 |
+| 2 탄(중심 기준) | -3 ~ 3 | -21 ~ 13 | 판정이 그림보다 훨씬 작음, 아래 참고 |
+| 1 공격 | 19 ~ 65 | 27 ~ 59 | 판정 안 |
+| 1 휩쓸기 | 11 ~ 80 | 66 ~ 86 | 날 끝 불꽃이 6px 앞. 지금 궤적은 두께가 8칸보다 얇은 때가 많아 거의 안 잡힘 |
+| 1 도약 | 1 ~ 47 | 1 ~ 48 | 맞춤 |
+| 1 돌진 | -11 ~ 32 | 없음 | 밝은 큰 면 없음(뒤 꼬리만) |
+| 1 기둥(중심 기준) | -20 ~ 20 | -11 ~ 11 | 판정 안 |
+
+**탄 판정**: 심연 스탯에 `projectile_radius`가 없어 기본 상자(게임 16x16px)를 씀. 새 불덩이는 지름이 105px쯤이라 불에 닿아도 안 맞는 일이 생김(지금 탄도 상자보다 큼). 키울지는 난이도 문제라 총괄·개발이 정할 것. 키운다면 반지름 30px쯤부터 시험.
 
 ## 공격별 표(지금 → 바라는 것)
 흔들림·멈춤·소리는 개발·아트 몫이고, 아래는 이펙트 쪽에서 바라는 정도.
@@ -55,4 +87,4 @@
 | 2 | 탄·명중 | 1페이즈와 같음 | 색·크기 | 불덩이 탄 + 큰 명중 | 2차 |
 | 1 | 공격·휩쓸기·도약·돌진·소환·원거리 | `dk5_*` 한 벌 | 닿는 순간이 약함 | 심지와 파편만 한 단계 더(2페이즈보다 약하게) | 3차 |
 
-만든 코드 `src/power.py`(1차, 이름을 주고 돌릴 것: 그냥 돌리면 2차의 `demon_cast`·`demon_charge_stop`을 옛 그림으로 덮음), `src/power2.py`(2차), `src/film.py`(영상). 전체 보기 `sheet.png`(1차, 원거리·돌진 멈춤은 옛 그림)·`sheet2.png`(2차).
+만든 코드 `src/power.py`(1차, 이름을 주고 돌릴 것: 그냥 돌리면 2차의 `demon_cast`·`demon_charge_stop`을 옛 그림으로 덮음), `src/power2.py`(2차), `src/film.py`(영상). 전체 보기 `sheet.png`(1차, 원거리·돌진 멈춤은 옛 그림)·`sheet2.png`(2차)·`sheet3.png`(3차). 3차 그림 = `src/power3.py`.

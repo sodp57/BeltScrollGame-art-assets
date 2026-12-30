@@ -27,6 +27,7 @@ def slabs(c, x, y, i, n, W, seed):                                              
         C2.disc(c.rk, px + t * h - 1, y - h + .5, w * .35, 3)
 def floorglow(c, x, y, rx, lv, i):                                                             # 발밑 붉은 빛: 납작한 얼룩(몸을 안 가리게 발 아래쪽만)
     d = np.hypot((c.X - x) / rx, (c.Y - y - 8) / 8) + .04 * np.sin(c.X * .5 + i); q = (d < 1) & (c.Y >= y); c.g[q] = np.maximum(c.g[q], lv)
+def cool(c, xa, xb): m = (c.X < xa) | (c.X > xb); c.g[m] = np.minimum(c.g[m], 3)                 # 실제 판정 밖은 식은 색까지만
 def below(c, y): c.g[:int(y)] = 0
 def cast2(i):                                                                                  # 원거리: 불덩이가 도끼날보다 크게 자라고 바닥이 갈라짐 → 0.70초에 앞뒤로 터짐
     c = C2(330, 220); x, y = 196, 154; fx_, fy = 150, 199; R = np.random.default_rng(4); fl = min(1, (i + 1) / 9)
@@ -87,22 +88,24 @@ def axe(i):                                                                     
     if i < 13: cracks(c, x, y, 82, max(1, 5 - i // 3), 14, 10, min(1, (i + 1) / 3), max(0, i - 6) / 7, 2.5); below(c, y - 6)
     if i < 9:
         hot = (6, 6, 5, 5, 4, 4, 3, 3, 2)[i]; H = (40, 80, 98, 90, 72, 52, 34, 19, 8)[i]
-        wall(c, x + 1, x + 34, y + 2, H, hot, i * .8, .34, .3, .3, None, 4); wall(c, x - 30, x + 3, y + 3, H * .5, hot, i * .8 + 2, -.4, .3, .3, None, 4)            # 앞쪽이 큼(판정 앞끝 62px 안), 뒤는 낮게
-    if i < 2: flash(c, x + 3, y - 8, (20, 24)[i], i)
-    debris(c, x, y, i, 30, 17, 11, 22, 150, 2.4, .5, 12); return c.out()
+        wall(c, x - 14, x + 17, y + 2, H, hot, i * .8, .05, .3, .3, None, 4); wall(c, x - 38, x - 2, y + 3, H * .55, hot, i * .8 + 2, -.3, .3, .3, None, 4)            # 앞쪽이 큼(판정 앞끝 62px 안), 뒤는 낮게
+    if i < 2: flash(c, x - 4, y - 8, (19, 22)[i], i)
+    debris(c, x, y, i, 30, 17, 11, 22, 150, 2.4, .5, 12); cool(c, x - 38, x + 17); return c.out()
 def axe_frames(): o = [pad(OLD[k], 340, 230, 22, 16) for k in range(9)]; arc = {0: 4, 1: 4, 2: 5}; z = np.zeros((230, 340, 4), np.uint8); return [z] + [over(o[arc[i]], axe(i)) if i in arc else axe(i) for i in range(14)] + [z]
 def slam(i):                                                                                   # 내려치기 바닥(몸 뒤): 넓은 불 고리와 솟는 용암 벽, 금이 화면 폭으로
     c = C2(400, 230); x, y = 200, 198
     if i < 20: cracks(c, x, y, 176, max(1, 5 - max(0, i - 4) // 4), 17, 13, min(1, (i + 1) / 4), max(0, i - 10) / 9, 3.4)
+    m0 = x + 20                                                                                # 판정 가운데
     if i < 11:
-        q = 1 - (1 - min(1, (i + 1) / 7)) ** 2; hot = (6, 6, 5, 5, 5, 4, 4, 3, 3, 2, 2)[i]; rx = 30 + 74 * q
-        ring(c, x, y, rx, rx * .17, (26, 40, 44, 40, 34, 27, 20, 14, 9, 5, 3)[i], (7, 7.5, 7, 6, 5, 4.4, 3.6, 3, 2.2, 1.6, 1.2)[i], hot, i, 26, gap=0 if i < 6 else .4)
-        for sg in (-1, 1): [wall(c, x + min(sg * a, sg * b), x + max(sg * a, sg * b), y, (56, 116, 142, 136, 116, 92, 68, 44, 26, 13, 5)[i] * m, max(1, hot - o), i * .75 + sg * 1.3 + a, sg * (.12 + .03 * i), .19, .4, lambda s: 1.15, 4) for a, b, m, o in ((8, 74, .62, 1), (-4, 44, 1, 0))]
-    if i < 2: flash(c, x, y - 14, (34, 42)[i], i)
-    slabs(c, x, y + 3, i, 9, 62, 12); debris(c, x, y - 4, i, 42, 22, 7, 25, 155, 2.6, .6, 15); motes(c, i - 4, 24, 5, 90, 310, 150, 200, 5, 12, 4); return c.out()
+        q = 1 - (1 - min(1, (i + 1) / 6)) ** 2; hot = (6, 6, 5, 5, 5, 4, 4, 3, 3, 2, 2)[i]; rx = 16 + 21 * q
+        ring(c, m0, y + 1, rx, rx * .3, (20, 30, 32, 30, 26, 21, 16, 12, 8, 5, 3)[i], (6, 6.4, 6, 5.4, 4.6, 4, 3.4, 3, 2.2, 1.6, 1.2)[i], hot, i, 14, gap=0 if i < 6 else .4)
+        H_ = (60, 124, 156, 150, 128, 100, 72, 48, 28, 14, 5)[i]; wall(c, m0 - 42, m0 + 4, y, H_ * .72, max(1, hot - 1), i * .75 + 2, .04 + .01 * i, .19, .4, lambda s: 1.15, 4); wall(c, m0 - 14, m0 + 40, y, H_, hot, i * .75, .04 + .015 * i, .19, .4, lambda s: 1.2, 4)
+        if i > 1: rr = 46 + 66 * min(1, (i - 1) / 6); [c.disc(x + 10 + cos(a) * rr * (1 + .1 * sin(a * 7)), y + 2 + sin(a) * rr * .2, 1.6 - .1 * i + .5 * sin(a * 5), 2 if i < 7 else 1) for a in np.arange(0, 2 * pi, .23) if sin(a * 3.7 + i * .4) > -.3]                # 판정 밖: 식은 불씨만 퍼짐
+    if i < 2: flash(c, m0, y - 14, (30, 36)[i], i)
+    slabs(c, m0, y + 3, i, 9, 56, 12); debris(c, x, y - 4, i, 42, 22, 7, 25, 155, 2.6, .6, 15); motes(c, i - 4, 24, 5, 90, 310, 150, 200, 5, 12, 4); cool(c, x - 20, x + 61); return c.out()
 def slam_front(i):                                                                             # 내려치기 앞 겹(몸 앞, 궤적 장에 얹음): 발 앞쪽으로만 낮게
     c = C2(400, 230); x, y = 200, 206
-    if i < 7: wall(c, x - 66, x + 68, y - 3 + 8 * np.sqrt(np.clip(1 - ((c.X - x) / 68) ** 2, 0, 1)), (16, 27, 29, 24, 17, 10, 5)[i], (6, 5, 5, 4, 4, 3, 2)[i], i * .9, 0, .3, .5, None, 2)      # 밑선이 앞으로 둥긂
+    if i < 7: wall(c, x - 22, x + 62, y - 3 + 8 * np.sqrt(np.clip(1 - ((c.X - x - 20) / 43) ** 2, 0, 1)), (16, 27, 29, 24, 17, 10, 5)[i], (6, 5, 5, 4, 4, 3, 2)[i], i * .9, 0, .3, .5, None, 2)      # 밑선이 앞으로 둥긂
     debris(c, x, y, i, 14, 12, 23, 30, 150, 2.2, .7, 10); return c.out()
 def charge(i, n=8):                                                                            # 돌진(몸 뒤 반복): 앞을 밀어내는 불 앞머리 + 뒤로 끌리는 두꺼운 불
     c = C2(380, 230); o = 250 - 128; oy = 206 - 188; p = 2 * pi * i / n
@@ -114,6 +117,10 @@ def track2(i):                                                                  
     c = C2(110, 74); H = (20, 40, 46, 42, 36, 30, 24, 18, 12, 7, 3, 0, 0)[min(i, 12)]
     for s in np.arange(-44, 44, .7): e = 1 - abs(s) / 46; c.disc(55 + s, 60 + .8 * sin(s * .5), 2.6 * e + .5, max(1, 5 - i // 3), 1.3 * e + .4)
     H and wall(c, 12, 98, 62, H, max(1, 5 - i // 3), i * .7, -.18, .21, .3, None, 3); return c.out()
+def pillar_front(i):                                                                           # 앞 겹(캐릭터 앞): 발밑 낮은 불과 파편만, 폭은 판정 안
+    c = C2(120, 90); x, y = 60, 72
+    if i < 11: wall(c, x - 23, x + 23, y - 2 + 6 * np.sqrt(np.clip(1 - ((c.X - x) / 24) ** 2, 0, 1)), (8, 15, 17, 16, 15, 14, 13, 11, 8, 5, 3)[i], (6, 5, 5, 5, 4, 4, 4, 4, 3, 3, 2)[i], i * .9, 0, .34, .45, None, 2)
+    debris(c, x, y, i, 12, 9, 24, 25, 155, 1.8, .6, 10); return c.out()
 def pillar(i):                                                                                 # 소환 기둥: 판정 0.08~0.38초 = 장 2~7, 가운데 기둥 폭 = 판정 46px
     c = C2(190, 236); x, y = 95, 218
     if i < 17: cracks(c, x, y, 82, max(1, 5 - i // 4), 27, 10, min(1, (i + 1) / 3), max(0, i - 9) / 8, 2.6)
@@ -122,9 +129,9 @@ def pillar(i):                                                                  
         lo = (0, 0, 0, 0, 0, 0, 0, 0, 40, 84, 120, 150, 172)[i]; H = H or 196; top = H - 26 * (1 - cusp((c.X - x) * .16 + i * .8) ** 1.3); s = np.clip(v / 200, 0, 1)
         hw = W_ * (1.12 - .34 * s + .3 * np.exp(-np.maximum(v, 0) / 12)) + 3.4 * cusp(v * .07 - i * 1.1 + np.sign(c.X - x)) ** 1.4 - 1.5; m = (v > -3) & (v < top) & (v > lo + 12 * cusp(c.X * .2 + i) * (lo > 0) - 3) & (np.abs(c.X - cx) < hw)
         e = (1 - np.abs(c.X - cx) / np.maximum(hw, .5)) * np.clip((top - v) / 30, .15, 1) + .12 * np.sin(v * .13 - i * 2.2 + (c.X - x) * .12); paint(c, m, e, hot, (-9, .16, .36, .62))
-        if i < 11: K = (30, 56, 60, 54, 46, 40, 34, 27, 19, 11, 5)[i]; wall(c, x - 52, x - 8, y + 3, K, max(1, hot - 1), i * .8, -.34, .25, .3, None, 4); wall(c, x + 8, x + 52, y + 3, K, max(1, hot - 1), i * .8 + 2, .34, .25, .3, None, 4)
+        if i < 11: K = (30, 56, 60, 54, 46, 40, 34, 27, 19, 11, 5)[i]; wall(c, x - 37, x - 6, y + 3, K * .8, max(1, hot - 2), i * .8, -.2, .25, .3, None, 4); wall(c, x + 6, x + 37, y + 3, K * .8, max(1, hot - 2), i * .8 + 2, .2, .25, .3, None, 4)
     if i < 2: flash(c, x, y - 8, (22, 26)[i], i)
-    slabs(c, x, y + 4, i, 6, 40, 3); debris(c, x, y - 6, i, 30, 21, 4, 48, 132, 2.3, .5, 15); motes(c, i - 3, 18, 6, 60, 130, 60, 210, 7, 11, 4); return c.out()
+    slabs(c, x, y + 4, i, 6, 40, 3); debris(c, x, y - 6, i, 30, 21, 4, 48, 132, 2.3, .5, 15); motes(c, i - 3, 18, 6, 60, 130, 60, 210, 7, 11, 4); cool(c, x - 24, x + 24); return c.out()
 def run(f, n): return [f(i) for i in range(n)] + [np.zeros_like(f(0))]
 SLAM_MS = [100, 50, 50]
 def slam_trail():                                                                              # 지금 궤적(몸 여섯 장) + 앞 겹: 0.20초에 닿음 → 제 시계
@@ -133,12 +140,12 @@ def slam_trail():                                                               
 SP = {'demon_cast': (lambda: run(cast2, 27), 50, (150, 198), False), 'demon_charge_stop': (lambda: run(charge_stop2, 17), 50, (130, 214), False),
       'demon_bolt': (lambda: [bolt(i) for i in range(8)], 50, (104, 32), True), 'demon_bolt_hit': (lambda: run(bolt_hit, 13), 40, (100, 80), False), 'demon_bolt_wall': (lambda: run(bolt_wall, 13), 40, (106, 80), False), 'demon_bolt_floor': (lambda: run(bolt_floor, 15), 40, (110, 105), False), 'demon_bolt_fizzle': (lambda: run(bolt_fizzle, 9), 40, (44, 32), False),
       'demon_awake_axe_se': (axe_frames, [700] + [50] * 14 + [67], (150, 204), False), 'demon_awake_slam_se': (slam_trail, [200] + [50] * 10 + [50], (158, 204), False), 'demon_axe_impact': (lambda: run(slam, 20), 50, (200, 198), False),
-      'demon_charge_fire': (lambda: [charge(i) for i in range(8)], 50, (250, 206), True), 'fire_track': (lambda: run(track2, 13), 50, (55, 60), False), 'demon_pillar': (lambda: run(pillar, 17), 50, (95, 218), False)}
+      'demon_charge_fire': (lambda: [charge(i) for i in range(8)], 50, (250, 206), True), 'fire_track': (lambda: run(track2, 13), 50, (55, 60), False), 'demon_pillar': (lambda: run(pillar, 17), 50, (95, 218), False), 'demon_pillar_front': (lambda: run(pillar_front, 14), 50, (60, 72), False)}
 if __name__ == '__main__':
     W = sys.argv[1:] or list(SP)
     for n in W: f, ms, o, lp = SP[n]; F = f(); save(n, F, ms if isinstance(ms, list) else [ms] * len(F), o, lp, note=n)
     im = lambda p: Image.open(p).convert('RGBA'); E_ = E
-    B = {'demon_cast': ('ranged/f07', (6, 12, 14, 16, 19), 1), 'demon_charge_stop': ('idle/f00', (0, 2, 4, 6, 9), 0), 'demon_bolt': (None, (0, 2, 4, 6, 7), 1), 'demon_bolt_hit': (None, (0, 1, 3, 5, 8), 1), 'demon_bolt_wall': (None, (0, 1, 3, 5, 8), 1), 'demon_bolt_floor': (None, (0, 1, 3, 5, 9), 1), 'demon_bolt_fizzle': (None, (0, 1, 3, 5, 7), 1), 'demon_awake_axe_se': ('attack/f05', (1, 2, 3, 5, 8), 1), 'demon_awake_slam_se': ('slam/f04', (1, 2, 3, 5, 7), 1), 'demon_axe_impact': ('slam/f04', (0, 1, 3, 6, 10), 0), 'demon_charge_fire': ('charge/f02', (0, 2, 4, 6, 7), 0), 'fire_track': (None, (0, 2, 5, 8, 10), 1), 'demon_pillar': (None, (0, 2, 5, 8, 11), 1)}
+    B = {'demon_cast': ('ranged/f07', (6, 12, 14, 16, 19), 1), 'demon_charge_stop': ('idle/f00', (0, 2, 4, 6, 9), 0), 'demon_bolt': (None, (0, 2, 4, 6, 7), 1), 'demon_bolt_hit': (None, (0, 1, 3, 5, 8), 1), 'demon_bolt_wall': (None, (0, 1, 3, 5, 8), 1), 'demon_bolt_floor': (None, (0, 1, 3, 5, 9), 1), 'demon_bolt_fizzle': (None, (0, 1, 3, 5, 7), 1), 'demon_awake_axe_se': ('attack/f05', (1, 2, 3, 5, 8), 1), 'demon_awake_slam_se': ('slam/f04', (1, 2, 3, 5, 7), 1), 'demon_axe_impact': ('slam/f04', (0, 1, 3, 6, 10), 0), 'demon_charge_fire': ('charge/f02', (0, 2, 4, 6, 7), 0), 'fire_track': (None, (0, 2, 5, 8, 10), 1), 'demon_pillar': (None, (0, 2, 5, 8, 11), 1), 'demon_pillar_front': (None, (0, 2, 5, 8, 11), 1)}
     CW, CH = 400, 240; S = Image.new('RGB', (5 * (CW + 2), len(W) * (CH + 2)))
     for r, n in enumerate(W):
         b, K, front = B[n]; o = SP[n][2]; ox = 42 if n == 'demon_axe_impact' else 0
