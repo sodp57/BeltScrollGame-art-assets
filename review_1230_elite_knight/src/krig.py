@@ -86,19 +86,27 @@ KedKSTTSTTTTKdK
 KfeKSSRSSTRRKeK
 KgeKTRRSSRRSKdK
 KfdKTRRSSRRSKcK
-.KK.KSRRSRRSKK.
-....KTRRSSRRK..
-....KTRRSSRRK..
-....KUSRRSRSK..
-....KTSRRSRRK..
-....KTRRSRRSK..
-....KSRRSRSSK..
-.....KSRRSRSK..
-.....KTRRKRSK..
-.....KURSKKRK..
-......KRTK.KK..
-......KSK......
-.......K.......''',100,115))
+.KK.KKKKKKKKKK.''',100,115))
+# 앞자락: 무릎까지, 다리를 따라 흔들림
+add('e_skirt',art('''
+KSTTSTTTTUTK
+KSSRSSTRRTUK
+KTRRSSRRSTUK
+KTRRSSRRSSTK
+KSRRSRRRSSTK
+KTRRSSRRRSTK
+KTRRSSRRRSUK
+KTSRRSRRRSTK
+KTSRRSRRSSTK
+KTTRRSSRRSUK
+KTTRRRSRRSTK
+KUSRRRSRRSUK
+KUSRRRSRSSTK
+.KTRRRSKSRTK
+.KTSRRK.KRSK
+.KUSRSK.KTSK
+..KSRK...KK.
+...KK.......''',102,116))
 # ── 허리 뒤 천
 add('e_cape',art('''
 .KKKKKK.
@@ -228,16 +236,17 @@ def pose(**q):
     cp=at('cape','hip',Hp,q['pa'])
     B.append(limb('e_cape',(94,115),90,cp,90+q['c']))
     fe=fp(fsh,q['fu'],B1); B+=[limb('e_fup',(119,101),90,fsh,q['fu']),limb('e_ffa',(119,109),90,fe,q['ff'])]
-    fh=at('fh','hip',Hp,q['pa']); q['fr']=reach(fh,q['fr'],F1+F2-.4); a1,k,a2=ik(fh,q['fr'],F1,F2,q['fk'])
+    fh=at('fh','hip',Hp,q['pa']); q['fr']=reach(fh,q['fr'],F1+F2-.4); a1,k,a2=ik(fh,q['fr'],F1,F2,q['fk']); af=a1
     B+=[limb('e_ffo',(116,137),0,q['fr'],q['fa']),limb('e_fsh',(116.5,127),90,k,a2),limb('e_fth',(112.5,117),90,fh,a1)]
-    nh=at('nh','hip',Hp,q['pa']); q['n']=reach(nh,q['n'],N1+N2-.3); a1,k,a2=ik(nh,q['n'],N1,N2,q['nk'])
+    nh=at('nh','hip',Hp,q['pa']); q['n']=reach(nh,q['n'],N1+N2-.3); a1,k,a2=ik(nh,q['n'],N1,N2,q['nk']); an=a1
     B+=[limb('e_nfo',(95,143),0,q['n'],q['na']),limb('e_nth',(100.5,118),90,nh,a1),limb('e_nsh',(96.5,130),90,k,a2)]
-    B.append(limb('e_fpa',(118.5,98.5),0,fsh,t+(q['fu']-52)*.3)); B.append(limb('e_hip',(107,116),0,Hp,q['pa']+q['k'])); B.append(limb('e_torso',J['waist'],0,Wt,t))
+    B.append(limb('e_fpa',(118.5,98.5),0,fsh,t+(q['fu']-52)*.3)); B.append(limb('e_hip',(107,116),0,Hp,q['pa']+q['k'])); sw=max(-34,min(34,q['k']+.45*((an-90+180)%360-180+(af-90+180)%360-180)/2)); B.append(limb('e_skirt',(107.5,117),0,at('waist','hip',Hp,q['pa']) if 0 else (Hp[0]+.5,Hp[1]+1),q['pa']*.6+sw)); B.append(limb('e_torso',J['waist'],0,Wt,t))
     e=fp(sh,q['u'],A1); h=fp(e,q['f'],A2)
     m=math.degrees(math.asin(max(-1,min(1,(148-h[1])/46)))); q['s']=min(q['s'],m) if 0<q['s']<=90 else q['s']
     hx,hy=q['hp']; hh=limb(q['h'],J['neck'],0,(neck[0]+hx,neck[1]+hy),q['ha'])
     arm=[limb('e_uarm',(96,96),90,sh,q['u']),('e_sword',(h[0],h[1],q['s'])),limb('e_farm',(91,110.5),90,e,q['f'])]
-    pa=limb('e_paul',(96,94),0,sh,t+(q['u']-DEF['u']-t)*q['pr'])
+    up=(1-math.sin(math.radians(q['u'])))/2; du=((q['u']-DEF['u']-t)+180)%360-180; ang_=t+max(-75,min(75,du*(q['pr']+.15*up)))   # 팔을 들면 갑옷도 따라 올라가고 기욺
+    pa=limb('e_paul',(96,94),0,(sh[0]+5*up,sh[1]-4*up),ang_)
     B+= [hh]+arm+[pa] if not q['top'] else arm+[pa,hh]
     q['hand']=h; q['tip']=fp(h,q['s'],46); return B,q
 FLOOR=150

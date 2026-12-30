@@ -5,12 +5,12 @@ bot=lambda n,a:max(y for _,y in LO.rot(n,round(a/3)*3%360))
 HM={n:v for n,v in pose()[0]}
 ORD=[n for n,_ in pose()[0]]
 # 무더기: 중심 x, 바닥 줄, 각도 — 아래 = 다리·천, 가운데 = 흉갑, 앞 = 투구·칼
-REST=dict(e_fsh=(133,144,78),e_ffo=(141,146,10),e_fth=(76,143,-70),e_fup=(125,143,70),e_ffa=(74,149,80),e_fpa=(130,140,25),e_cape=(84,146,72),e_hip=(113,146,-82),
+REST=dict(e_fsh=(133,144,78),e_ffo=(141,146,10),e_fth=(76,143,-70),e_fup=(125,143,70),e_ffa=(74,149,80),e_fpa=(130,140,25),e_cape=(84,146,72),e_hip=(113,146,-82),e_skirt=(121,147,-70),
  e_torso=(103,143,-16),e_nth=(112,148,84),e_nsh=(90,148,-84),e_nfo=(86,151,0),e_uarm=(68,147,60),e_paul=(80,144,-24),e_head=(131,150,62),e_farm=(66,151,82),e_sword=(72,151,-3))
-PILE=['e_fth','e_fsh','e_fup','e_cape','e_uarm','e_fpa','e_hip','e_torso','e_ffo','e_ffa','e_nth','e_paul','e_nsh','e_nfo','e_sword','e_farm','e_head']
+PILE=['e_fth','e_fsh','e_fup','e_cape','e_uarm','e_fpa','e_hip','e_skirt','e_torso','e_ffo','e_ffa','e_nth','e_paul','e_nsh','e_nfo','e_sword','e_farm','e_head']
 def rest(n):
     x,b,a=REST[n]; return (x,b-bot(n,a),a)
-G=1000.; FALL=dict(e_nsh=(.13,0,3,.12),e_nfo=(.12,0,2,.10),e_nth=(.15,0,3,.12),e_ffo=(.12,0,2,.10),e_fsh=(.13,0,3,.10),e_fth=(.15,0,3,.12),e_hip=(.16,0,3,.12),e_cape=(.17,0,1,.10),
+G=1000.; FALL=dict(e_nsh=(.13,0,3,.12),e_nfo=(.12,0,2,.10),e_nth=(.15,0,3,.12),e_ffo=(.12,0,2,.10),e_fsh=(.13,0,3,.10),e_fth=(.15,0,3,.12),e_hip=(.16,0,3,.12),e_skirt=(.17,0,1,.10),e_cape=(.17,0,1,.10),
  e_torso=(.18,0,4,.16),e_paul=(.17,-15,5,.16),e_uarm=(.16,-5,4,.14),e_farm=(.17,-10,4,.14),e_fpa=(.17,-15,4,.14),e_fup=(.18,-10,4,.14),e_ffa=(.18,-10,4,.14),e_head=(.17,-15,6,.18),e_sword=(.16,-10,6,.18))
 def fall(n,t):
     x0,y0,a0=HM[n]; x1,y1,a1=rest(n); tr,v,h,db=FALL[n]; a0=(a0+180)%360-180
@@ -26,7 +26,7 @@ def collapse():
     for t,ms in((.20,50),(.25,50),(.30,50),(.35,50),(.40,50),(.45,50),(.50,60),(.56,60),(.63,70),(.71,80),(.80,90),(1.2,600)):
         F.append((draw([('e_head0' if n=='e_head' else n,fall(n,t)) for n in (ORD if t<.33 else PILE)]),ms))
     return F
-R=dict(e_nfo=(.16,.30,0),e_ffo=(.17,.31,0),e_nsh=(.20,.38,0),e_fsh=(.21,.39,0),e_nth=(.27,.45,-1),e_fth=(.27,.45,0),e_hip=(.32,.51,-2),e_cape=(.36,.56,-1),e_torso=(.38,.60,-3),
+R=dict(e_nfo=(.16,.30,0),e_ffo=(.17,.31,0),e_nsh=(.20,.38,0),e_fsh=(.21,.39,0),e_nth=(.27,.45,-1),e_fth=(.27,.45,0),e_hip=(.32,.51,-2),e_skirt=(.36,.56,-1),e_cape=(.36,.56,-1),e_torso=(.38,.60,-3),
  e_fup=(.46,.66,-3),e_ffa=(.50,.70,-3),e_fpa=(.52,.72,-4),e_uarm=(.50,.68,-3),e_farm=(.55,.74,-2),e_paul=(.58,.78,-6),e_head=(.60,.84,-8),e_sword=(.68,.90,-6))
 def rise(n,t):
     x0,y0,a0=rest(n); x1,y1,a1=HM[n]; s,e,arc=R[n]; a1=min((a1+360*k for k in(-2,-1,0,1,2)),key=lambda v:abs(v-a0)); q=random.Random(n+str(round(t*100)))
