@@ -1,0 +1,205 @@
+[
+ {
+  "id": "lava_splash",
+  "pick": "review_1230_lava_sfx/lava_splash_1",
+  "mp3": "lava_splash__ours_1.mp3",
+  "current": false,
+  "needs_code": false
+ },
+ {
+  "id": "lava_ambience",
+  "pick": "wave23-sfx-arcane-alchemy-potions/sfx-al23-boiling-vat-froth-loop",
+  "mp3": "lava_ambience__new2.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "lava_stone",
+  "pick": "wave15-sfx-mechanisms/sfx-mch-stone-slab-slide",
+  "mp3": "lava_stone__new2.mp3",
+  "current": false,
+  "needs_code": false
+ },
+ {
+  "id": "lava_raft",
+  "pick": "wave15-sfx-mechanisms/sfx-mch-boulder-release-rumble",
+  "mp3": "lava_raft__new1.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "lava_warn",
+  "pick": "now/lava_warn/plinkfx_fire-crackle-1.ogg",
+  "mp3": "lava_warn__now1.mp3",
+  "current": true,
+  "needs_code": false
+ },
+ {
+  "id": "lava_sweep",
+  "pick": "now/lava_sweep/plinkfx_flamethrower-3.ogg",
+  "mp3": "lava_sweep__now2.mp3",
+  "current": true,
+  "needs_code": false
+ },
+ {
+  "id": "lava_rescue",
+  "pick": "wave19-sfx-arcane-runes-rituals/sfx-rune-barrier-shimmer-up",
+  "mp3": "lava_rescue__new2.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "lava_rescue_end",
+  "pick": "wave15-sfx-magic-spells/sfx-spell-heal-cleanse-wave",
+  "mp3": "lava_rescue_end__new1.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "corridor_collapse",
+  "pick": "wave15-sfx-explosions/sfx-boom-building-collapse-roar",
+  "mp3": "corridor_collapse__new1.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "vent_burst",
+  "pick": "wave15-sfx-explosions/sfx-boom-gas-tank-eruption",
+  "mp3": "vent_burst__new3.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "plank_break",
+  "pick": "h7-sfx-pirate-maritime-naval/h7-nav-mast-splinter-crack",
+  "mp3": "plank_break__new1.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "sky_rift",
+  "pick": "wave17-sfx-alchemy-portals/sfx-alch-void-rift-tear",
+  "mp3": "sky_rift__new1.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "sky_thunder",
+  "pick": "wave23-sfx-weather-storms-blizzards/sfx-wb23-thunder-roll-valley",
+  "mp3": "sky_thunder__new1.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "throne_ambience",
+  "pick": "wave19-sfx-horror-gore-bones/sfx-gore-eerie-drone-loop",
+  "mp3": "throne_ambience__new2.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "ruins_wind",
+  "pick": "wave9-sfx-ambient-loops/amb-wind-alpine-howl-loop",
+  "mp3": "ruins_wind__new2.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "teleport",
+  "pick": null,
+  "mp3": null,
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "howl",
+  "pick": null,
+  "mp3": null,
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "ghost_wail",
+  "pick": "wave15-sfx-horror-stingers/sfx-hor-ghost-breath-ear",
+  "mp3": "ghost_wail__new3.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "boss_roar_undead",
+  "pick": "wave21-sfx-dragon-monsters-roars/sfx-drg-lich-wyrm-wail",
+  "mp3": "boss_roar_undead__new1.mp3",
+  "current": false,
+  "needs_code": true
+ },
+ {
+  "id": "boss_roar",
+  "pick": null,
+  "mp3": null,
+  "current": false,
+  "needs_code": false
+ },
+ {
+  "id": "big_grunt",
+  "pick": "now/big_grunt/big_grunt_b.ogg",
+  "mp3": "big_grunt__now2.mp3",
+  "current": true,
+  "needs_code": false
+ },
+ {
+  "id": "enemy_death",
+  "pick": null,
+  "mp3": null,
+  "current": false,
+  "needs_code": false
+ },
+ {
+  "id": "magic_cast",
+  "pick": "wave9-sfx-magic-arcane/sfx-fireball-cast",
+  "mp3": "magic_cast__new2.mp3",
+  "current": false,
+  "needs_code": false
+ },
+ {
+  "id": "status_freeze_on",
+  "pick": "now/status_freeze_on/status_freeze_on_1.ogg",
+  "mp3": "status_freeze_on__now1.mp3",
+  "current": true,
+  "needs_code": false
+ },
+ {
+  "id": "status_freeze_off",
+  "pick": "now/status_freeze_off/status_freeze_off_1.ogg",
+  "mp3": "status_freeze_off__now1.mp3",
+  "current": true,
+  "needs_code": false
+ },
+ {
+  "id": "status_slow_on",
+  "pick": "wave15-sfx-magic-spells/sfx-spell-arcane-time-slow",
+  "mp3": "status_slow_on__new2.mp3",
+  "current": false,
+  "needs_code": false
+ },
+ {
+  "id": "spell_meteor_strike",
+  "pick": "now/spell_meteor_strike/plinkfx_explosion-big-3.ogg",
+  "mp3": "spell_meteor_strike__now1.mp3",
+  "current": true,
+  "needs_code": false
+ },
+ {
+  "id": "spell_thunder_strike",
+  "pick": null,
+  "mp3": null,
+  "current": false,
+  "needs_code": false
+ },
+ {
+  "id": "level_up",
+  "pick": null,
+  "mp3": null,
+  "current": false,
+  "needs_code": false
+ }
+]
