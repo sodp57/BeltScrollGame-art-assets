@@ -1,0 +1,49 @@
+{
+ "animation": "save_form_back",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 700,
+ "frame_size": [
+  144,
+  132
+ ],
+ "origin_in_frame": [
+  66,
+  99
+ ],
+ "opaque_px": [
+  0,
+  0,
+  0,
+  0,
+  795,
+  919,
+  1073,
+  1211,
+  1329,
+  1377,
+  1364,
+  1356,
+  1350,
+  1354
+ ],
+ "scale": 3,
+ "recipe": "art-assets review_1230_lava_rescue/src/shield.py"
+}

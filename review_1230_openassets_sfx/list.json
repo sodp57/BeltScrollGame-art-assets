@@ -1,0 +1,2383 @@
+[
+ {
+  "id": "lava_splash",
+  "name": "용암에 풍덩",
+  "when": "주인공·적·물건이 용암에 빠질 때",
+  "folder": "lava_splash",
+  "group": "용암 맵",
+  "state": "비어 있음(코드는 있음)",
+  "loop": false,
+  "recommend": "wave17-sfx-fire-steam/sfx-pyro-lava-splash-erupt",
+  "candidates": [
+   {
+    "id": "review_1230_lava_sfx/lava_splash_1",
+    "name": "앞서 만든 후보 1",
+    "mp3": "lava_splash__ours_1.mp3",
+    "current": false,
+    "source": "review_1230_lava_sfx",
+    "measure": {
+     "dur": 1.096,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -19.1,
+     "loud_db": -8.8,
+     "centroid_hz": 6138
+    }
+   },
+   {
+    "id": "review_1230_lava_sfx/lava_splash_2",
+    "name": "앞서 만든 후보 2",
+    "mp3": "lava_splash__ours_2.mp3",
+    "current": false,
+    "source": "review_1230_lava_sfx",
+    "measure": {
+     "dur": 1.1,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -20.2,
+     "loud_db": -9.8,
+     "centroid_hz": 6003
+    }
+   },
+   {
+    "id": "review_1230_lava_sfx/lava_splash_3",
+    "name": "앞서 만든 후보 3",
+    "mp3": "lava_splash__ours_3.mp3",
+    "current": false,
+    "source": "review_1230_lava_sfx",
+    "measure": {
+     "dur": 1.096,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -19.6,
+     "loud_db": -9.0,
+     "centroid_hz": 6124
+    }
+   },
+   {
+    "id": "wave17-sfx-fire-steam/sfx-pyro-lava-splash-erupt",
+    "name": "새 소리 1",
+    "title": "Pyro lava splash erupt",
+    "mp3": "lava_splash__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/fire-crackles-furnace-roars-steam-vents-lava/#sfx-pyro-lava-splash-erupt",
+    "sha256": "35faf84194360d4babd34a2699be9fd78cc24ad0de840f5ee49b7e168b47ba17",
+    "measure": {
+     "dur": 1.379,
+     "start_ms": 2.0,
+     "peak_dbtp": -4.0,
+     "rms_db": -17.0,
+     "loud_db": -10.4,
+     "centroid_hz": 638
+    }
+   },
+   {
+    "id": "wave17-sfx-water-underwater/sfx-aqua-splash-heavy-plunge",
+    "name": "새 소리 2",
+    "title": "Aqua splash heavy plunge",
+    "mp3": "lava_splash__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/water-splashes-dives-sonar-pings-bubbles/#sfx-aqua-splash-heavy-plunge",
+    "sha256": "ba5207b4cff867f443c19aded2a1884644a27479b8601c6dfcbb55c5488492a4",
+    "measure": {
+     "dur": 1.375,
+     "start_ms": 0.6,
+     "peak_dbtp": -1.0,
+     "rms_db": -19.1,
+     "loud_db": -8.9,
+     "centroid_hz": 4361
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "lava_ambience",
+  "name": "용암 끓는 배경음",
+  "when": "용암 맵에 있는 동안 되풀이",
+  "folder": "lava_ambience",
+  "group": "용암 맵",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": true,
+  "recommend": "wave10-sfx-nature-weather/sfx-nat-lava-bubbling-pool-loop",
+  "candidates": [
+   {
+    "id": "wave10-sfx-nature-weather/sfx-nat-lava-bubbling-pool-loop",
+    "name": "새 소리 1",
+    "title": "Lava bubbling pool loop",
+    "mp3": "lava_ambience__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/nature-weather-water-fire-and-wind-sfx-loops/#sfx-nat-lava-bubbling-pool-loop",
+    "sha256": "1270a1c63ff5d6b388e13f8cc67034cb4ae97f4cb652d364017a33d3a162ac8e",
+    "measure": {
+     "dur": 4.0,
+     "start_ms": 61.9,
+     "peak_dbtp": -4.8,
+     "rms_db": -23.0,
+     "loud_db": -12.7,
+     "centroid_hz": 364,
+     "seam": 0.0,
+     "seam_db": 37.4
+    }
+   },
+   {
+    "id": "wave23-sfx-arcane-alchemy-potions/sfx-al23-boiling-vat-froth-loop",
+    "name": "새 소리 2",
+    "title": "Boiling Potion Vat Froth Loop",
+    "mp3": "lava_ambience__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/arcane-alchemy-potion-pours-cork-pops-cauldrons/#sfx-al23-boiling-vat-froth-loop",
+    "sha256": "4eb0bd064f10ae0a5c41b2f711223f3c57f5780ba7f651c6d03bf2e0262453e4",
+    "measure": {
+     "dur": 4.0,
+     "start_ms": 0.0,
+     "peak_dbtp": -8.9,
+     "rms_db": -23.0,
+     "loud_db": -18.2,
+     "centroid_hz": 1016,
+     "seam": 0.39,
+     "seam_db": 1.0
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "lava_stone",
+  "name": "돌이 가라앉음·떠오름",
+  "when": "가라앉는 돌이 움직이기 시작할 때",
+  "folder": "lava_stone",
+  "group": "용암 맵",
+  "state": "비어 있음(코드는 있음)",
+  "loop": false,
+  "recommend": "wave21-sfx-dungeon-traps-chains/sfx-dng-stone-slab-grind-open",
+  "candidates": [
+   {
+    "id": "wave21-sfx-dungeon-traps-chains/sfx-dng-stone-slab-grind-open",
+    "name": "새 소리 1",
+    "title": "Secret Crypt Stone Slab Grind",
+    "mp3": "lava_stone__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dungeon-spike-traps-guillotines-iron-chains/#sfx-dng-stone-slab-grind-open",
+    "sha256": "ea4624a245683abe4157ca398d770b63a49b0936019d1fc8ad51ac6d7b095287",
+    "measure": {
+     "dur": 1.72,
+     "start_ms": 0.6,
+     "peak_dbtp": -2.5,
+     "rms_db": -17.0,
+     "loud_db": -8.7,
+     "centroid_hz": 2101
+    }
+   },
+   {
+    "id": "wave15-sfx-mechanisms/sfx-mch-stone-slab-slide",
+    "name": "새 소리 2",
+    "title": "Mechanical stone slab slide",
+    "mp3": "lava_stone__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/doors-chests-levers-traps-and-dungeon-mechanisms/#sfx-mch-stone-slab-slide",
+    "sha256": "3441197471bb866fcefe4a9464b3a2292ba14b4ce6c17d0bd423e844e4fc0929",
+    "measure": {
+     "dur": 1.68,
+     "start_ms": 8.5,
+     "peak_dbtp": -4.0,
+     "rms_db": -17.0,
+     "loud_db": -13.9,
+     "centroid_hz": 1496
+    }
+   },
+   {
+    "id": "h7-sfx-horror-crypt-forest-dread/h7-hor-sarcophagus-lid-slide",
+    "name": "새 소리 3",
+    "title": "Stone Sarcophagus Lid Grind",
+    "mp3": "lava_stone__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/crypt-haunted-manor-and-dark-forest-horror-sound/#h7-hor-sarcophagus-lid-slide",
+    "sha256": "fd9610141b6f015427db748605ea0d46ce108e166fc0f209a44f84a5900cddab",
+    "measure": {
+     "dur": 1.296,
+     "start_ms": 1.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.0,
+     "loud_db": -10.1,
+     "centroid_hz": 1489
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "lava_raft",
+  "name": "떠내려가는 바위",
+  "when": "바위 발판이 떠내려오기 시작할 때",
+  "folder": "lava_raft",
+  "group": "용암 맵",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": false,
+  "recommend": "wave15-sfx-mechanisms/sfx-mch-boulder-release-rumble",
+  "candidates": [
+   {
+    "id": "wave15-sfx-mechanisms/sfx-mch-boulder-release-rumble",
+    "name": "새 소리 1",
+    "title": "Mechanical boulder release rumble",
+    "mp3": "lava_raft__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/doors-chests-levers-traps-and-dungeon-mechanisms/#sfx-mch-boulder-release-rumble",
+    "sha256": "79767759bb900f35d5f741447115a49a4ee5da716df56ee6fe1b902ac283d83d",
+    "measure": {
+     "dur": 1.578,
+     "start_ms": 2.5,
+     "peak_dbtp": -2.0,
+     "rms_db": -17.0,
+     "loud_db": -12.0,
+     "centroid_hz": 2417
+    }
+   },
+   {
+    "id": "wave10-sfx-nature-weather/sfx-nat-rock-avalanche",
+    "name": "새 소리 2",
+    "title": "Rock avalanche",
+    "mp3": "lava_raft__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/nature-weather-water-fire-and-wind-sfx-loops/#sfx-nat-rock-avalanche",
+    "sha256": "fe68cd758cc9e49ffc0aad68f9afd29f74eb28e5e8b3a5ad4a1c315c330e8b38",
+    "measure": {
+     "dur": 1.885,
+     "start_ms": 0.4,
+     "peak_dbtp": -4.3,
+     "rms_db": -19.8,
+     "loud_db": -8.0,
+     "centroid_hz": 1469
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "lava_warn",
+  "name": "용암 파도 예고",
+  "when": "파도가 오기 직전 경고",
+  "folder": "lava_warn",
+  "group": "용암 맵",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "now/lava_warn/plinkfx_fire-crackle-1.ogg",
+  "candidates": [
+   {
+    "id": "now/lava_warn/plinkfx_fire-crackle-1.ogg",
+    "name": "지금 소리 1",
+    "mp3": "lava_warn__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.933,
+     "start_ms": 4.8,
+     "peak_dbtp": -2.3,
+     "rms_db": -17.0,
+     "loud_db": -13.7,
+     "centroid_hz": 3725
+    }
+   },
+   {
+    "id": "now/lava_warn/plinkfx_fire-crackle-2.ogg",
+    "name": "지금 소리 2",
+    "mp3": "lava_warn__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.942,
+     "start_ms": 5.6,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.9,
+     "loud_db": -14.7,
+     "centroid_hz": 3822
+    }
+   },
+   {
+    "id": "wave21-sfx-dragon-monsters-roars/sfx-drg-throat-rumble-warn",
+    "name": "새 소리 1",
+    "title": "Low Dragon Throat Warning Growl",
+    "mp3": "lava_warn__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dragon-roars-flame-breaths-wingbeats-monster/#sfx-drg-throat-rumble-warn",
+    "sha256": "de3a266fe1d3b2211270b8d1ab91a709bf84e19723d7539966df6c3ea1c36af0",
+    "measure": {
+     "dur": 1.419,
+     "start_ms": 8.3,
+     "peak_dbtp": -5.2,
+     "rms_db": -17.0,
+     "loud_db": -13.7,
+     "centroid_hz": 583
+    }
+   },
+   {
+    "id": "wave15-sfx-explosions/sfx-boom-distant-rumble-echo",
+    "name": "새 소리 2",
+    "title": "Boom distant rumble echo",
+    "mp3": "lava_warn__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/military-fiery-energy-and-structural-explosions/#sfx-boom-distant-rumble-echo",
+    "sha256": "8bc7a2deacd3164f85f1db9abc7fb7d472419c7d8b64c191026700721da0e39b",
+    "measure": {
+     "dur": 2.38,
+     "start_ms": 0.8,
+     "peak_dbtp": -3.6,
+     "rms_db": -19.7,
+     "loud_db": -8.0,
+     "centroid_hz": 245
+    }
+   },
+   {
+    "id": "wave21-sfx-dungeon-traps-chains/sfx-dng-crushing-wall-rumble",
+    "name": "새 소리 3",
+    "title": "Advancing Crushing Wall Rumble",
+    "mp3": "lava_warn__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dungeon-spike-traps-guillotines-iron-chains/#sfx-dng-crushing-wall-rumble",
+    "sha256": "06ef7e247d68386bafc798b3055cbf148afe39f423bb3cf3344a75f94a8c2df1",
+    "measure": {
+     "dur": 1.76,
+     "start_ms": 0.6,
+     "peak_dbtp": -3.6,
+     "rms_db": -17.0,
+     "loud_db": -8.8,
+     "centroid_hz": 2221
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "lava_sweep",
+  "name": "용암 파도 지나감",
+  "when": "파도가 화면을 지나갈 때",
+  "folder": "lava_sweep",
+  "group": "용암 맵",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "wave21-sfx-dragon-monsters-roars/sfx-drg-flame-breath-ignite",
+  "candidates": [
+   {
+    "id": "now/lava_sweep/plinkfx_flamethrower-1.ogg",
+    "name": "지금 소리 1",
+    "mp3": "lava_sweep__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.809,
+     "start_ms": 1.2,
+     "peak_dbtp": -5.6,
+     "rms_db": -17.0,
+     "loud_db": -15.0,
+     "centroid_hz": 4979
+    }
+   },
+   {
+    "id": "now/lava_sweep/plinkfx_flamethrower-3.ogg",
+    "name": "지금 소리 2",
+    "mp3": "lava_sweep__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.817,
+     "start_ms": 1.5,
+     "peak_dbtp": -4.9,
+     "rms_db": -17.0,
+     "loud_db": -14.7,
+     "centroid_hz": 5133
+    }
+   },
+   {
+    "id": "wave21-sfx-dragon-monsters-roars/sfx-drg-flame-breath-ignite",
+    "name": "새 소리 1",
+    "title": "Dragon Fire Breath Torrent",
+    "mp3": "lava_sweep__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dragon-roars-flame-breaths-wingbeats-monster/#sfx-drg-flame-breath-ignite",
+    "sha256": "07c6b86bd7fc79956aa820108c66f9e311093c53ef57e114271289e0ef9bde90",
+    "measure": {
+     "dur": 1.847,
+     "start_ms": 0.6,
+     "peak_dbtp": -3.0,
+     "rms_db": -17.0,
+     "loud_db": -9.1,
+     "centroid_hz": 4515
+    }
+   },
+   {
+    "id": "wave15-sfx-magic-spells/sfx-spell-fire-wall-ignite",
+    "name": "새 소리 2",
+    "title": "Spell fire wall ignite",
+    "mp3": "lava_sweep__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-spells-fire-ice-lightning-arcane/#sfx-spell-fire-wall-ignite",
+    "sha256": "6cd42085c6e99f6a32c480f29185f0b59fbdd924d1276f4ec121fe05873f48c8",
+    "measure": {
+     "dur": 1.18,
+     "start_ms": 0.6,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.1,
+     "loud_db": -8.0,
+     "centroid_hz": 4702
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-water-wave-surge",
+    "name": "새 소리 3",
+    "title": "Water wave surge",
+    "mp3": "lava_sweep__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-water-wave-surge",
+    "sha256": "9df1b54233efdc0a3ead33ec2fe04598451a6ea91ee0ee799666a01ee7a1a067",
+    "measure": {
+     "dur": 1.15,
+     "start_ms": 1.1,
+     "peak_dbtp": -7.4,
+     "rms_db": -17.0,
+     "loud_db": -10.6,
+     "centroid_hz": 206
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "lava_rescue",
+  "name": "보호막이 감쌈",
+  "when": "빠진 주인공이 보호막에 싸여 떠오를 때",
+  "folder": "lava_rescue",
+  "group": "용암 맵",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": false,
+  "recommend": "wave19-sfx-arcane-runes-rituals/sfx-rune-barrier-shimmer-up",
+  "candidates": [
+   {
+    "id": "review_1230_lava_sfx/lava_rescue_1",
+    "name": "앞서 만든 후보 1",
+    "mp3": "lava_rescue__ours_1.mp3",
+    "current": false,
+    "source": "review_1230_lava_sfx",
+    "measure": {
+     "dur": 1.156,
+     "start_ms": 0.9,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.0,
+     "loud_db": -11.3,
+     "centroid_hz": 1488
+    }
+   },
+   {
+    "id": "review_1230_lava_sfx/lava_rescue_2",
+    "name": "앞서 만든 후보 2",
+    "mp3": "lava_rescue__ours_2.mp3",
+    "current": false,
+    "source": "review_1230_lava_sfx",
+    "measure": {
+     "dur": 1.236,
+     "start_ms": 0.9,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.4,
+     "loud_db": -11.1,
+     "centroid_hz": 1475
+    }
+   },
+   {
+    "id": "adventure-sounds/shield-raise",
+    "name": "새 소리 1",
+    "title": "Shield raise",
+    "mp3": "lava_rescue__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/adventure-sound-effects/#shield-raise",
+    "sha256": "3e9a4d8760dfa8e5db7b42ed3492ed647e430811883d1686c0b77be256cad7f5",
+    "measure": {
+     "dur": 0.299,
+     "start_ms": 2.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -19.9,
+     "loud_db": -12.5,
+     "centroid_hz": 1644
+    }
+   },
+   {
+    "id": "wave19-sfx-arcane-runes-rituals/sfx-rune-barrier-shimmer-up",
+    "name": "새 소리 2",
+    "title": "Arcane",
+    "mp3": "lava_rescue__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/arcane-crystal-resonance-rune-carving-dark/#sfx-rune-barrier-shimmer-up",
+    "sha256": "7b8dd4e2a54bc53213a60c2bba48eec74edd5a4cc54894637041c0b1868f379a",
+    "measure": {
+     "dur": 1.38,
+     "start_ms": 0.4,
+     "peak_dbtp": -2.3,
+     "rms_db": -17.0,
+     "loud_db": -9.5,
+     "centroid_hz": 5868
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-magic-shield-cast",
+    "name": "새 소리 3",
+    "title": "Magic shield cast",
+    "mp3": "lava_rescue__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-magic-shield-cast",
+    "sha256": "069752172ed3fdcd45036bae8854f9ee55a2b7f577440eb1c120b0238442fc77",
+    "measure": {
+     "dur": 0.95,
+     "start_ms": 0.9,
+     "peak_dbtp": -5.1,
+     "rms_db": -17.0,
+     "loud_db": -13.0,
+     "centroid_hz": 1694
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "lava_rescue_end",
+  "name": "보호막이 풀림",
+  "when": "발판에 내려선 뒤",
+  "folder": "lava_rescue_end",
+  "group": "용암 맵",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": false,
+  "recommend": "wave15-sfx-magic-spells/sfx-spell-heal-cleanse-wave",
+  "candidates": [
+   {
+    "id": "review_1230_lava_sfx/lava_rescue_end_1",
+    "name": "앞서 만든 후보 1",
+    "mp3": "lava_rescue_end__ours_1.mp3",
+    "current": false,
+    "source": "review_1230_lava_sfx",
+    "measure": {
+     "dur": 0.696,
+     "start_ms": 0.2,
+     "peak_dbtp": -2.2,
+     "rms_db": -17.0,
+     "loud_db": -10.0,
+     "centroid_hz": 6158
+    }
+   },
+   {
+    "id": "wave15-sfx-magic-spells/sfx-spell-heal-cleanse-wave",
+    "name": "새 소리 1",
+    "title": "Spell heal cleanse wave",
+    "mp3": "lava_rescue_end__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-spells-fire-ice-lightning-arcane/#sfx-spell-heal-cleanse-wave",
+    "sha256": "ea13e6c7b77924574ce8d4bff02185419087d81432eb6d41fbec8cf81423eeb3",
+    "measure": {
+     "dur": 1.14,
+     "start_ms": 3.2,
+     "peak_dbtp": -5.0,
+     "rms_db": -17.0,
+     "loud_db": -12.3,
+     "centroid_hz": 3590
+    }
+   },
+   {
+    "id": "wave15-sfx-magic-spells/sfx-spell-heal-mana-restore",
+    "name": "새 소리 2",
+    "title": "Spell heal mana restore",
+    "mp3": "lava_rescue_end__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-spells-fire-ice-lightning-arcane/#sfx-spell-heal-mana-restore",
+    "sha256": "5856933b45c4edf908ece47e82b7a45e115af252b32a9af86582032e4b079285",
+    "measure": {
+     "dur": 0.96,
+     "start_ms": 3.6,
+     "peak_dbtp": -4.3,
+     "rms_db": -17.0,
+     "loud_db": -12.2,
+     "centroid_hz": 3667
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "corridor_collapse",
+  "name": "회랑 무너짐",
+  "when": "6스테이지 회랑이 무너질 때",
+  "folder": "corridor_collapse",
+  "group": "6스테이지",
+  "state": "새 자리(개발 코드 필요, 비교용 = 바닥 무너짐 소리)",
+  "loop": false,
+  "recommend": "wave15-sfx-explosions/sfx-boom-building-collapse-roar",
+  "candidates": [
+   {
+    "id": "now/floor_crumble/floor_crumble_1.ogg",
+    "name": "지금 소리 1",
+    "mp3": "corridor_collapse__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.959,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.1,
+     "loud_db": -11.4,
+     "centroid_hz": 705
+    }
+   },
+   {
+    "id": "now/floor_crumble/floor_crumble_2.ogg",
+    "name": "지금 소리 2",
+    "mp3": "corridor_collapse__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.963,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.8,
+     "loud_db": -11.5,
+     "centroid_hz": 729
+    }
+   },
+   {
+    "id": "now/floor_crumble/floor_crumble_3.ogg",
+    "name": "지금 소리 3",
+    "mp3": "corridor_collapse__now3.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.957,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.3,
+     "rms_db": -17.0,
+     "loud_db": -10.7,
+     "centroid_hz": 700
+    }
+   },
+   {
+    "id": "wave15-sfx-explosions/sfx-boom-building-collapse-roar",
+    "name": "새 소리 1",
+    "title": "Boom building collapse roar",
+    "mp3": "corridor_collapse__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/military-fiery-energy-and-structural-explosions/#sfx-boom-building-collapse-roar",
+    "sha256": "45413a769e2117223e38efb7ad109cfd32b0605efb8b59700e6981f150dffed3",
+    "measure": {
+     "dur": 2.45,
+     "start_ms": 0.7,
+     "peak_dbtp": -2.8,
+     "rms_db": -19.0,
+     "loud_db": -8.0,
+     "centroid_hz": 2909
+    }
+   },
+   {
+    "id": "wave21-sfx-dungeon-traps-chains/sfx-dng-falling-debris-cavein",
+    "name": "새 소리 2",
+    "title": "Ceiling Loose Stones Cave-In",
+    "mp3": "corridor_collapse__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dungeon-spike-traps-guillotines-iron-chains/#sfx-dng-falling-debris-cavein",
+    "sha256": "ba73da800cc0a33141d34caeab992bfc5ed229e824d8abdaf875bbe9c4ab74ac",
+    "measure": {
+     "dur": 1.62,
+     "start_ms": 0.6,
+     "peak_dbtp": -4.2,
+     "rms_db": -17.0,
+     "loud_db": -9.0,
+     "centroid_hz": 2094
+    }
+   },
+   {
+    "id": "hr9-sfx-ancient-egyptian-tomb-desert/sfx-hr9-egy-sandstone-rubble-fall-01",
+    "name": "새 소리 3",
+    "title": "Tomb Ceiling Sandstone Block Collapse",
+    "mp3": "corridor_collapse__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/ancient-egyptian-tomb-sarcophagus-traps-bronze/#sfx-hr9-egy-sandstone-rubble-fall-01",
+    "sha256": "73baf1d093e7e13198a76783d902ef22f6907fdfa70a476fe9b14876ce0f9d56",
+    "measure": {
+     "dur": 1.618,
+     "start_ms": 0.9,
+     "peak_dbtp": -3.9,
+     "rms_db": -19.2,
+     "loud_db": -8.0,
+     "centroid_hz": 4017
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "vent_burst",
+  "name": "분출 구멍",
+  "when": "바닥 구멍에서 불길이 솟을 때",
+  "folder": "vent_burst",
+  "group": "6스테이지",
+  "state": "돌려 씀(김 소리)",
+  "loop": false,
+  "recommend": "wave10-sfx-boss-cosmic-impacts/sfx-cos-magma-eruption-blast",
+  "candidates": [
+   {
+    "id": "now/steam_burst/steam_burst_a.ogg",
+    "name": "지금 소리 1",
+    "mp3": "vent_burst__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 1.1,
+     "start_ms": 1.8,
+     "peak_dbtp": -1.1,
+     "rms_db": -17.0,
+     "loud_db": -11.2,
+     "centroid_hz": 7403
+    }
+   },
+   {
+    "id": "now/steam_burst/steam_burst_b.ogg",
+    "name": "지금 소리 2",
+    "mp3": "vent_burst__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 1.104,
+     "start_ms": 2.7,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.8,
+     "loud_db": -12.3,
+     "centroid_hz": 7186
+    }
+   },
+   {
+    "id": "wave10-sfx-boss-cosmic-impacts/sfx-cos-magma-eruption-blast",
+    "name": "새 소리 1",
+    "title": "Cos magma eruption blast",
+    "mp3": "vent_burst__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/boss-elemental-and-cosmic-impacts-and-stingers/#sfx-cos-magma-eruption-blast",
+    "sha256": "e488765409b358c7cb0239282710a2eddcaac520e9c5e2cde91fffd2f0d6bd8d",
+    "measure": {
+     "dur": 1.698,
+     "start_ms": 0.4,
+     "peak_dbtp": -3.3,
+     "rms_db": -20.1,
+     "loud_db": -8.0,
+     "centroid_hz": 2420
+    }
+   },
+   {
+    "id": "wave10-sfx-nature-weather/sfx-nat-geyser-erupt-burst",
+    "name": "새 소리 2",
+    "title": "Geyser erupt burst",
+    "mp3": "vent_burst__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/nature-weather-water-fire-and-wind-sfx-loops/#sfx-nat-geyser-erupt-burst",
+    "sha256": "3e4728359b993bc78b6d0b40800be53d00ba228db49ba08f8a67d938d2f11522",
+    "measure": {
+     "dur": 1.111,
+     "start_ms": 1.4,
+     "peak_dbtp": -1.7,
+     "rms_db": -17.0,
+     "loud_db": -12.0,
+     "centroid_hz": 1875
+    }
+   },
+   {
+    "id": "wave15-sfx-explosions/sfx-boom-gas-tank-eruption",
+    "name": "새 소리 3",
+    "title": "Boom gas tank eruption",
+    "mp3": "vent_burst__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/military-fiery-energy-and-structural-explosions/#sfx-boom-gas-tank-eruption",
+    "sha256": "02a5da023ad3e33019471fd2f9a137f72da87c682bd676c1b745180720f3ee5e",
+    "measure": {
+     "dur": 2.05,
+     "start_ms": 0.7,
+     "peak_dbtp": -2.5,
+     "rms_db": -19.0,
+     "loud_db": -8.0,
+     "centroid_hz": 3865
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "plank_break",
+  "name": "다리 판자 부서짐",
+  "when": "다리 판자가 부서질 때",
+  "folder": "plank_break",
+  "group": "6스테이지",
+  "state": "새 자리(개발 코드 필요, 비교용 = 물건 부서짐 소리)",
+  "loop": false,
+  "recommend": "h7-sfx-pirate-maritime-naval/h7-nav-mast-splinter-crack",
+  "candidates": [
+   {
+    "id": "now/object_break/impactWood_heavy_000.ogg",
+    "name": "지금 소리 1",
+    "mp3": "plank_break__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.213,
+     "start_ms": 0.1,
+     "peak_dbtp": -1.0,
+     "rms_db": -18.2,
+     "loud_db": -12.0,
+     "centroid_hz": 110
+    }
+   },
+   {
+    "id": "now/object_break/impactWood_heavy_001.ogg",
+    "name": "지금 소리 2",
+    "mp3": "plank_break__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.209,
+     "start_ms": 0.1,
+     "peak_dbtp": -1.0,
+     "rms_db": -18.5,
+     "loud_db": -12.4,
+     "centroid_hz": 121
+    }
+   },
+   {
+    "id": "now/object_break/impactWood_heavy_002.ogg",
+    "name": "지금 소리 3",
+    "mp3": "plank_break__now3.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.204,
+     "start_ms": 0.1,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.4,
+     "loud_db": -11.3,
+     "centroid_hz": 91
+    }
+   },
+   {
+    "id": "h7-sfx-pirate-maritime-naval/h7-nav-mast-splinter-crack",
+    "name": "새 소리 1",
+    "title": "Mainmast Timber Splinter",
+    "mp3": "plank_break__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/pirate-ship-maritime-and-naval-foley-and-ambient/#h7-nav-mast-splinter-crack",
+    "sha256": "913c2404ba88554935c74f1cb9ca055a0647a1c7ad628d5158e07863506c0e82",
+    "measure": {
+     "dur": 0.835,
+     "start_ms": 1.1,
+     "peak_dbtp": -3.0,
+     "rms_db": -17.0,
+     "loud_db": -10.2,
+     "centroid_hz": 3471
+    }
+   },
+   {
+    "id": "hr3-sfx-martial-arts-dojo-combat/sfx-martial42-cedar-board-hand-break-snap",
+    "name": "새 소리 2",
+    "title": "Stacked Cedar Board Hand-Break Snap",
+    "mp3": "plank_break__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/martial-arts-combat-katana-draws-bo-staff/#sfx-martial42-cedar-board-hand-break-snap",
+    "sha256": "24c1c69ed9d7f3b05e1461bd455a6ebfccf0d8f5761d17a364c4e3cf734d56fc",
+    "measure": {
+     "dur": 0.456,
+     "start_ms": 1.2,
+     "peak_dbtp": -2.6,
+     "rms_db": -17.0,
+     "loud_db": -11.1,
+     "centroid_hz": 3586
+    }
+   },
+   {
+    "id": "wave17-sfx-medieval-siege/sfx-siege-palisade-collapse",
+    "name": "새 소리 3",
+    "title": "Siege palisade collapse",
+    "mp3": "plank_break__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/medieval-siege-catapults-war-horns-bells/#sfx-siege-palisade-collapse",
+    "sha256": "33a6fd296a31fdc0403d799c3f009482d85c7c2b219dd4218744fff41af80be7",
+    "measure": {
+     "dur": 1.439,
+     "start_ms": 0.5,
+     "peak_dbtp": -2.3,
+     "rms_db": -17.8,
+     "loud_db": -8.0,
+     "centroid_hz": 3045
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "sky_rift",
+  "name": "하늘 틈",
+  "when": "보라 틈이 벌어지거나 일렁일 때",
+  "folder": "sky_rift",
+  "group": "6스테이지",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": false,
+  "recommend": "wave17-sfx-alchemy-portals/sfx-alch-void-rift-tear",
+  "candidates": [
+   {
+    "id": "wave17-sfx-alchemy-portals/sfx-alch-void-rift-tear",
+    "name": "새 소리 1",
+    "title": "Alch void rift tear",
+    "mp3": "sky_rift__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/alchemy-cauldrons-potions-warp-portals-and-rune/#sfx-alch-void-rift-tear",
+    "sha256": "2f09430f08bc310b39dbdaa0abb09461b527622ba46e2f48dbe6b7d74470f1ee",
+    "measure": {
+     "dur": 1.539,
+     "start_ms": 0.7,
+     "peak_dbtp": -3.6,
+     "rms_db": -17.0,
+     "loud_db": -11.1,
+     "centroid_hz": 3971
+    }
+   },
+   {
+    "id": "wave10-sfx-boss-cosmic-impacts/sfx-cos-dimensional-tear",
+    "name": "새 소리 2",
+    "title": "Cos dimensional tear",
+    "mp3": "sky_rift__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/boss-elemental-and-cosmic-impacts-and-stingers/#sfx-cos-dimensional-tear",
+    "sha256": "663b1dee6b56ed36636829a0e6f92918142e2ffb12c2435887ac1882cd02d196",
+    "measure": {
+     "dur": 1.55,
+     "start_ms": 82.8,
+     "peak_dbtp": -2.7,
+     "rms_db": -18.0,
+     "loud_db": -8.0,
+     "centroid_hz": 2996
+    }
+   },
+   {
+    "id": "wave10-sfx-boss-cosmic-impacts/sfx-cos-void-rift-open",
+    "name": "새 소리 3",
+    "title": "Cos void rift open",
+    "mp3": "sky_rift__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/boss-elemental-and-cosmic-impacts-and-stingers/#sfx-cos-void-rift-open",
+    "sha256": "ef16cb7dd4b3b57c079f23f98705cea0c631ebb0c262d32b8c426c9607d568f8",
+    "measure": {
+     "dur": 1.65,
+     "start_ms": 5.3,
+     "peak_dbtp": -6.7,
+     "rms_db": -17.0,
+     "loud_db": -12.4,
+     "centroid_hz": 601
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "sky_thunder",
+  "name": "먼 번개",
+  "when": "배경에서 번개가 칠 때",
+  "folder": "sky_thunder",
+  "group": "6스테이지",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": false,
+  "recommend": "wave23-sfx-weather-storms-blizzards/sfx-wb23-thunder-roll-valley",
+  "candidates": [
+   {
+    "id": "wave23-sfx-weather-storms-blizzards/sfx-wb23-thunder-roll-valley",
+    "name": "새 소리 1",
+    "title": "Rolling Valley Thunder Rumble",
+    "mp3": "sky_thunder__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/weather-lightning-cracks-rolling-thunder-arctic/#sfx-wb23-thunder-roll-valley",
+    "sha256": "90820b5f8c6f6aa655426923c47943c61789b89246d679b4f601e5aae2aee4b8",
+    "measure": {
+     "dur": 1.916,
+     "start_ms": 1.0,
+     "peak_dbtp": -3.9,
+     "rms_db": -17.3,
+     "loud_db": -8.0,
+     "centroid_hz": 316
+    }
+   },
+   {
+    "id": "wave10-sfx-nature-weather/sfx-nat-thunder-crack-close",
+    "name": "새 소리 2",
+    "title": "Thunder crack close",
+    "mp3": "sky_thunder__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/nature-weather-water-fire-and-wind-sfx-loops/#sfx-nat-thunder-crack-close",
+    "sha256": "38598ac53339d923936c98ffb2b869a96165a48db17ae7a0b803d6005d6444fd",
+    "measure": {
+     "dur": 0.603,
+     "start_ms": 0.4,
+     "peak_dbtp": -1.0,
+     "rms_db": -22.7,
+     "loud_db": -13.4,
+     "centroid_hz": 5603
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "throne_ambience",
+  "name": "옥좌 방 배경음",
+  "when": "마지막 보스 방에 있는 동안 되풀이",
+  "folder": "throne_ambience",
+  "group": "6스테이지",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": true,
+  "recommend": "procedural-ambience-sounds/amb-horror-dark-sub-drone",
+  "candidates": [
+   {
+    "id": "procedural-ambience-sounds/amb-horror-dark-sub-drone",
+    "name": "새 소리 1",
+    "title": "Horror dark sub drone",
+    "mp3": "throne_ambience__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/procedural-ambience-loops/#amb-horror-dark-sub-drone",
+    "sha256": "3efaf13985b0ded4c15f36fe037fb9d3597cca4989a68ab033b64fb55f25b48f",
+    "measure": {
+     "dur": 12.0,
+     "start_ms": 0.0,
+     "peak_dbtp": -15.0,
+     "rms_db": -23.0,
+     "loud_db": -17.7,
+     "centroid_hz": 248,
+     "seam": 0.9,
+     "seam_db": 2.1
+    }
+   },
+   {
+    "id": "wave19-sfx-horror-gore-bones/sfx-gore-eerie-drone-loop",
+    "name": "새 소리 2",
+    "title": "Subterranean Eerie Horror Drone Loop",
+    "mp3": "throne_ambience__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/horror-bone-snaps-chain-drags-rusty-gates-eerie/#sfx-gore-eerie-drone-loop",
+    "sha256": "c4b3c985144a4794a7f1a4f114f10c27ba4a13ec3506008790e1526a99a52ba0",
+    "measure": {
+     "dur": 4.6,
+     "start_ms": 0.0,
+     "peak_dbtp": -12.5,
+     "rms_db": -23.0,
+     "loud_db": -18.2,
+     "centroid_hz": 193,
+     "seam": 0.58,
+     "seam_db": 0.7
+    }
+   },
+   {
+    "id": "wave10-sfx-boss-cosmic-impacts/sfx-cos-astral-choir-loop",
+    "name": "새 소리 3",
+    "title": "Cos astral choir loop",
+    "mp3": "throne_ambience__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/boss-elemental-and-cosmic-impacts-and-stingers/#sfx-cos-astral-choir-loop",
+    "sha256": "95ad6636427b52b89679f398a9190187d7db5b54baf2b0cfcf2b547fb451b741",
+    "measure": {
+     "dur": 4.0,
+     "start_ms": 0.0,
+     "peak_dbtp": -14.5,
+     "rms_db": -23.0,
+     "loud_db": -20.5,
+     "centroid_hz": 243,
+     "seam": 0.53,
+     "seam_db": 1.4
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "ruins_wind",
+  "name": "마계 바람 배경음",
+  "when": "다리·바깥 맵에 있는 동안 되풀이",
+  "folder": "ruins_wind",
+  "group": "6스테이지",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": true,
+  "recommend": "wave15-sfx-weather-ambient/amb-wx-wind-canyon-howl-loop",
+  "candidates": [
+   {
+    "id": "wave15-sfx-weather-ambient/amb-wx-wind-canyon-howl-loop",
+    "name": "새 소리 1",
+    "title": "Wx wind canyon howl loop",
+    "mp3": "ruins_wind__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/seamless-weather-nature-cave-and-city-ambient/#amb-wx-wind-canyon-howl-loop",
+    "sha256": "e2cb4a0666361c2a639521429fe65df068da05607870a612d22365f484ca76fd",
+    "measure": {
+     "dur": 4.8,
+     "start_ms": 0.0,
+     "peak_dbtp": -13.5,
+     "rms_db": -23.0,
+     "loud_db": -21.3,
+     "centroid_hz": 1320,
+     "seam": 0.46,
+     "seam_db": -0.2
+    }
+   },
+   {
+    "id": "wave9-sfx-ambient-loops/amb-wind-alpine-howl-loop",
+    "name": "새 소리 2",
+    "title": "Wind alpine howl loop",
+    "mp3": "ruins_wind__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/seamless-environmental-weather-biome-and-sci-fi/#amb-wind-alpine-howl-loop",
+    "sha256": "df08ebfc49f6b5be5068502b246345b57a281869de85716245f2cd8f2aa9c545",
+    "measure": {
+     "dur": 6.0,
+     "start_ms": 0.0,
+     "peak_dbtp": -7.2,
+     "rms_db": -23.0,
+     "loud_db": -17.4,
+     "centroid_hz": 2270,
+     "seam": 0.17,
+     "seam_db": 3.1
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "teleport",
+  "name": "순간이동",
+  "when": "적·보스가 사라졌다 나타날 때",
+  "folder": "teleport",
+  "group": "돌려 쓰는 자리",
+  "state": "돌려 씀(마법음)",
+  "loop": false,
+  "recommend": "wave9-sfx-magic-arcane/sfx-teleport-depart",
+  "candidates": [
+   {
+    "id": "now/magic_cast/magic_cast_a.ogg",
+    "name": "지금 소리 1",
+    "mp3": "teleport__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 2.72,
+     "start_ms": 5.8,
+     "peak_dbtp": -1.2,
+     "rms_db": -17.2,
+     "loud_db": -8.0,
+     "centroid_hz": 1880
+    }
+   },
+   {
+    "id": "now/magic_cast/magic_cast_b.ogg",
+    "name": "지금 소리 2",
+    "mp3": "teleport__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.73,
+     "start_ms": 6.0,
+     "peak_dbtp": -2.1,
+     "rms_db": -17.0,
+     "loud_db": -13.1,
+     "centroid_hz": 1974
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-teleport-depart",
+    "name": "새 소리 1",
+    "title": "Teleport depart",
+    "mp3": "teleport__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-teleport-depart",
+    "sha256": "e15c4fe9edc7d064d262b0509bc43140d4d835decdf15df1f533c3f538098e96",
+    "measure": {
+     "dur": 0.78,
+     "start_ms": 4.6,
+     "peak_dbtp": -4.5,
+     "rms_db": -17.0,
+     "loud_db": -11.2,
+     "centroid_hz": 812
+    }
+   },
+   {
+    "id": "wave19-sfx-arcane-runes-rituals/sfx-rune-rift-teleport-whoosh",
+    "name": "새 소리 2",
+    "title": "Dimensional Rift Teleport Whoosh",
+    "mp3": "teleport__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/arcane-crystal-resonance-rune-carving-dark/#sfx-rune-rift-teleport-whoosh",
+    "sha256": "e7f3dfccae202dde29ce5359a60fe779923a90f6d5d8cc846b171302df6b6307",
+    "measure": {
+     "dur": 1.408,
+     "start_ms": 27.1,
+     "peak_dbtp": -3.7,
+     "rms_db": -17.0,
+     "loud_db": -10.2,
+     "centroid_hz": 5866
+    }
+   },
+   {
+    "id": "wave17-sfx-alchemy-portals/sfx-alch-teleport-blink-snap",
+    "name": "새 소리 3",
+    "title": "Alch teleport blink snap",
+    "mp3": "teleport__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/alchemy-cauldrons-potions-warp-portals-and-rune/#sfx-alch-teleport-blink-snap",
+    "sha256": "4b5d68ff8747694508267fdc8ec8ed750ba463bcd4713af98e0466d0c37bf58b",
+    "measure": {
+     "dur": 0.759,
+     "start_ms": 1.0,
+     "peak_dbtp": -3.9,
+     "rms_db": -17.0,
+     "loud_db": -11.0,
+     "centroid_hz": 4917
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "howl",
+  "name": "울부짖기",
+  "when": "부하를 부추기며 울부짖을 때",
+  "folder": "howl",
+  "group": "돌려 쓰는 자리",
+  "state": "돌려 씀(보스 포효)",
+  "loop": false,
+  "recommend": "wave15-sfx-monsters/sfx-mon-werewolf-howl-feral",
+  "candidates": [
+   {
+    "id": "now/boss_roar/boss_roar_a.ogg",
+    "name": "지금 소리 1",
+    "mp3": "howl__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.485,
+     "start_ms": 3.1,
+     "peak_dbtp": -3.0,
+     "rms_db": -17.0,
+     "loud_db": -11.8,
+     "centroid_hz": 1106
+    }
+   },
+   {
+    "id": "now/boss_roar/boss_roar_b.ogg",
+    "name": "지금 소리 2",
+    "mp3": "howl__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.445,
+     "start_ms": 6.8,
+     "peak_dbtp": -1.8,
+     "rms_db": -17.0,
+     "loud_db": -11.6,
+     "centroid_hz": 1432
+    }
+   },
+   {
+    "id": "wave15-sfx-monsters/sfx-mon-werewolf-howl-feral",
+    "name": "새 소리 1",
+    "title": "Mon werewolf howl feral",
+    "mp3": "howl__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/monster-and-creature-roars-growls-shrieks/#sfx-mon-werewolf-howl-feral",
+    "sha256": "577f93cc756877f2c5f7a4badeb12bb1017ed233f08c1751f16f3303e7d02f27",
+    "measure": {
+     "dur": 2.049,
+     "start_ms": 4.9,
+     "peak_dbtp": -3.9,
+     "rms_db": -17.0,
+     "loud_db": -11.8,
+     "centroid_hz": 1052
+    }
+   },
+   {
+    "id": "wave21-sfx-dragon-monsters-roars/sfx-drg-werewolf-howl-snarl",
+    "name": "새 소리 2",
+    "title": "Lycanthrope Blood Moon Howl",
+    "mp3": "howl__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dragon-roars-flame-breaths-wingbeats-monster/#sfx-drg-werewolf-howl-snarl",
+    "sha256": "042eeec857689bcebe5dadc5f6e700a93c2bc8524d1368b8d09c83fe2c24d31d",
+    "measure": {
+     "dur": 1.76,
+     "start_ms": 5.0,
+     "peak_dbtp": -5.5,
+     "rms_db": -17.0,
+     "loud_db": -13.2,
+     "centroid_hz": 888
+    }
+   },
+   {
+    "id": "wave15-sfx-monsters/sfx-mon-hellhound-bark-growl",
+    "name": "새 소리 3",
+    "title": "Mon hellhound bark growl",
+    "mp3": "howl__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/monster-and-creature-roars-growls-shrieks/#sfx-mon-hellhound-bark-growl",
+    "sha256": "dc0afed6002ef7dda8aeaabda0884ee1f735b3cfb8cb91c95e7725a0f75205ae",
+    "measure": {
+     "dur": 0.851,
+     "start_ms": 1.2,
+     "peak_dbtp": -4.0,
+     "rms_db": -17.0,
+     "loud_db": -10.4,
+     "centroid_hz": 690
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "ghost_wail",
+  "name": "유령 나타남",
+  "when": "유령이 숨었다 덮칠 때",
+  "folder": "ghost_wail",
+  "group": "돌려 쓰는 자리",
+  "state": "새 자리(개발 코드 필요)",
+  "loop": false,
+  "recommend": "wave9-sfx-horror-suspense/sfx-psy-ghost-wail-distant",
+  "candidates": [
+   {
+    "id": "wave9-sfx-horror-suspense/sfx-psy-ghost-wail-distant",
+    "name": "새 소리 1",
+    "title": "Psy ghost wail distant",
+    "mp3": "ghost_wail__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/horror-foley-whispers-heartbeats-glitches/#sfx-psy-ghost-wail-distant",
+    "sha256": "49f5b59d2e357ffa9d45933429b7be5425264fd73847aafd26c84f5924dd113b",
+    "measure": {
+     "dur": 2.099,
+     "start_ms": 10.6,
+     "peak_dbtp": -6.2,
+     "rms_db": -17.0,
+     "loud_db": -11.9,
+     "centroid_hz": 1093
+    }
+   },
+   {
+    "id": "wave15-sfx-monsters/sfx-mon-banshee-wail-pierce",
+    "name": "새 소리 2",
+    "title": "Mon banshee wail pierce",
+    "mp3": "ghost_wail__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/monster-and-creature-roars-growls-shrieks/#sfx-mon-banshee-wail-pierce",
+    "sha256": "6c22e2349d843716d4b1fffc4ed9c7ed41848ac3b08f156f7476afadedffc164",
+    "measure": {
+     "dur": 1.92,
+     "start_ms": 2.5,
+     "peak_dbtp": -3.2,
+     "rms_db": -17.0,
+     "loud_db": -12.2,
+     "centroid_hz": 2008
+    }
+   },
+   {
+    "id": "wave15-sfx-horror-stingers/sfx-hor-ghost-breath-ear",
+    "name": "새 소리 3",
+    "title": "Hor ghost breath ear",
+    "mp3": "ghost_wail__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/horror-suspense-stingers-eerie-whispers/#sfx-hor-ghost-breath-ear",
+    "sha256": "c511dfb2f5ca2adcb57169e8f303756d011160a0a344a27067bee9d20c1ffc5b",
+    "measure": {
+     "dur": 1.36,
+     "start_ms": 1.8,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.6,
+     "loud_db": -9.7,
+     "centroid_hz": 2545
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "boss_roar_undead",
+  "name": "언데드 보스 포효",
+  "when": "리치 같은 언데드 보스가 울 때",
+  "folder": "boss_roar_undead",
+  "group": "돌려 쓰는 자리",
+  "state": "돌려 씀(보스 포효)",
+  "loop": false,
+  "recommend": "wave21-sfx-dragon-monsters-roars/sfx-drg-lich-wyrm-wail",
+  "candidates": [
+   {
+    "id": "now/boss_roar/boss_roar_a.ogg",
+    "name": "지금 소리 1",
+    "mp3": "boss_roar_undead__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.485,
+     "start_ms": 3.1,
+     "peak_dbtp": -3.0,
+     "rms_db": -17.0,
+     "loud_db": -11.8,
+     "centroid_hz": 1106
+    }
+   },
+   {
+    "id": "now/boss_roar/boss_roar_b.ogg",
+    "name": "지금 소리 2",
+    "mp3": "boss_roar_undead__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.445,
+     "start_ms": 6.8,
+     "peak_dbtp": -1.8,
+     "rms_db": -17.0,
+     "loud_db": -11.6,
+     "centroid_hz": 1432
+    }
+   },
+   {
+    "id": "wave21-sfx-dragon-monsters-roars/sfx-drg-lich-wyrm-wail",
+    "name": "새 소리 1",
+    "title": "Undead Bone Dragon Hollow Wail",
+    "mp3": "boss_roar_undead__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dragon-roars-flame-breaths-wingbeats-monster/#sfx-drg-lich-wyrm-wail",
+    "sha256": "0fffad21a3707f9a21f29d5154082a6d2bb00df43d9d6c641cd5568e278e1567",
+    "measure": {
+     "dur": 1.818,
+     "start_ms": 8.2,
+     "peak_dbtp": -6.9,
+     "rms_db": -17.0,
+     "loud_db": -13.5,
+     "centroid_hz": 303
+    }
+   },
+   {
+    "id": "wave19-sfx-horror-gore-bones/sfx-gore-distant-crypt-wail",
+    "name": "새 소리 2",
+    "title": "Distant Haunted Corridor Wail",
+    "mp3": "boss_roar_undead__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/horror-bone-snaps-chain-drags-rusty-gates-eerie/#sfx-gore-distant-crypt-wail",
+    "sha256": "beafb81e2fe43c976604981cf4a1ad6414def45374571957f1c1dc4e01c50629",
+    "measure": {
+     "dur": 1.839,
+     "start_ms": 56.8,
+     "peak_dbtp": -4.7,
+     "rms_db": -17.0,
+     "loud_db": -10.2,
+     "centroid_hz": 1062
+    }
+   }
+  ],
+  "needs_code": true
+ },
+ {
+  "id": "boss_roar",
+  "name": "보스 포효",
+  "when": "보스 등장·분노",
+  "folder": "boss_roar",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "wave15-sfx-monsters/sfx-mon-demon-abyss-roar",
+  "candidates": [
+   {
+    "id": "now/boss_roar/boss_roar_a.ogg",
+    "name": "지금 소리 1",
+    "mp3": "boss_roar__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.485,
+     "start_ms": 3.1,
+     "peak_dbtp": -3.0,
+     "rms_db": -17.0,
+     "loud_db": -11.8,
+     "centroid_hz": 1106
+    }
+   },
+   {
+    "id": "now/boss_roar/boss_roar_b.ogg",
+    "name": "지금 소리 2",
+    "mp3": "boss_roar__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.445,
+     "start_ms": 6.8,
+     "peak_dbtp": -1.8,
+     "rms_db": -17.0,
+     "loud_db": -11.6,
+     "centroid_hz": 1432
+    }
+   },
+   {
+    "id": "wave15-sfx-monsters/sfx-mon-demon-abyss-roar",
+    "name": "새 소리 1",
+    "title": "Mon demon abyss roar",
+    "mp3": "boss_roar__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/monster-and-creature-roars-growls-shrieks/#sfx-mon-demon-abyss-roar",
+    "sha256": "041c9678c2603b9aa516aed9c0f047970bb5b46d6ea4a3f0f5f11383ee1bd583",
+    "measure": {
+     "dur": 2.02,
+     "start_ms": 0.9,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.1,
+     "loud_db": -9.7,
+     "centroid_hz": 502
+    }
+   },
+   {
+    "id": "wave10-sfx-boss-cosmic-impacts/sfx-cos-colossus-roar-deep",
+    "name": "새 소리 2",
+    "title": "Cos colossus roar deep",
+    "mp3": "boss_roar__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/boss-elemental-and-cosmic-impacts-and-stingers/#sfx-cos-colossus-roar-deep",
+    "sha256": "da1666a1f1da424f9841cdea25795ae667a4151bf795396e6a188ee6d4c82d62",
+    "measure": {
+     "dur": 2.149,
+     "start_ms": 8.6,
+     "peak_dbtp": -2.6,
+     "rms_db": -17.0,
+     "loud_db": -10.5,
+     "centroid_hz": 404
+    }
+   },
+   {
+    "id": "wave21-sfx-dragon-monsters-roars/sfx-drg-ogre-club-bellow",
+    "name": "새 소리 3",
+    "title": "Ogre Berserker Rage Bellow",
+    "mp3": "boss_roar__new3.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dragon-roars-flame-breaths-wingbeats-monster/#sfx-drg-ogre-club-bellow",
+    "sha256": "1eaac98763210678c9744b8ea10e549cddaf848bb843ac5791d9206f20c005da",
+    "measure": {
+     "dur": 1.35,
+     "start_ms": 0.8,
+     "peak_dbtp": -4.8,
+     "rms_db": -17.0,
+     "loud_db": -11.5,
+     "centroid_hz": 1280
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "big_grunt",
+  "name": "큰 적 기합",
+  "when": "골리앗·트롤이 힘을 줄 때",
+  "folder": "big_grunt",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "wave21-sfx-dragon-monsters-roars/sfx-drg-troll-brute-grunt",
+  "candidates": [
+   {
+    "id": "now/big_grunt/big_grunt_a.ogg",
+    "name": "지금 소리 1",
+    "mp3": "big_grunt__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.355,
+     "start_ms": 8.0,
+     "peak_dbtp": -1.6,
+     "rms_db": -17.0,
+     "loud_db": -12.2,
+     "centroid_hz": 1402
+    }
+   },
+   {
+    "id": "now/big_grunt/big_grunt_b.ogg",
+    "name": "지금 소리 2",
+    "mp3": "big_grunt__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.486,
+     "start_ms": 3.9,
+     "peak_dbtp": -3.8,
+     "rms_db": -17.0,
+     "loud_db": -13.8,
+     "centroid_hz": 1463
+    }
+   },
+   {
+    "id": "wave21-sfx-dragon-monsters-roars/sfx-drg-troll-brute-grunt",
+    "name": "새 소리 1",
+    "title": "Cave Troll Brute War Grunt",
+    "mp3": "big_grunt__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/dragon-roars-flame-breaths-wingbeats-monster/#sfx-drg-troll-brute-grunt",
+    "sha256": "809115360217b85ad382db6bd90125389c65f39a0ccf04b3fd1165e8e9c06486",
+    "measure": {
+     "dur": 0.98,
+     "start_ms": 5.7,
+     "peak_dbtp": -5.7,
+     "rms_db": -17.0,
+     "loud_db": -13.9,
+     "centroid_hz": 563
+    }
+   },
+   {
+    "id": "wave15-sfx-monsters/sfx-mon-ogre-battle-grunt",
+    "name": "새 소리 2",
+    "title": "Mon ogre battle grunt",
+    "mp3": "big_grunt__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/monster-and-creature-roars-growls-shrieks/#sfx-mon-ogre-battle-grunt",
+    "sha256": "aec6ab4eadc58b08666301a5d2e38d10f1ebbf13a2e43b481f9709f535e17d31",
+    "measure": {
+     "dur": 0.92,
+     "start_ms": 1.4,
+     "peak_dbtp": -3.0,
+     "rms_db": -17.0,
+     "loud_db": -11.6,
+     "centroid_hz": 488
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "enemy_death",
+  "name": "적 쓰러짐",
+  "when": "보통 적이 죽을 때",
+  "folder": "enemy_death",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "now/enemy_death/impactSoft_heavy_003.ogg",
+  "candidates": [
+   {
+    "id": "now/enemy_death/impactSoft_heavy_003.ogg",
+    "name": "지금 소리 1",
+    "mp3": "enemy_death__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.459,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.4,
+     "rms_db": -17.0,
+     "loud_db": -8.6,
+     "centroid_hz": 72
+    }
+   },
+   {
+    "id": "now/enemy_death/impactSoft_heavy_004.ogg",
+    "name": "지금 소리 2",
+    "mp3": "enemy_death__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.411,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.2,
+     "rms_db": -17.0,
+     "loud_db": -8.8,
+     "centroid_hz": 88
+    }
+   },
+   {
+    "id": "medieval-goblin-battle-sfx/sfx-goblin-death-groan",
+    "name": "새 소리 1",
+    "title": "Goblin death groan",
+    "mp3": "enemy_death__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/medieval-goblin-battle-sfx/#sfx-goblin-death-groan",
+    "sha256": "e7538cab637e3073e7e92969714531da98a238477893a2b7173f91434b13f51a",
+    "measure": {
+     "dur": 0.807,
+     "start_ms": 1.5,
+     "peak_dbtp": -1.8,
+     "rms_db": -17.0,
+     "loud_db": -10.9,
+     "centroid_hz": 905
+    }
+   },
+   {
+    "id": "wave15-sfx-monsters/sfx-mon-beast-death-collapse",
+    "name": "새 소리 2",
+    "title": "Mon beast death collapse",
+    "mp3": "enemy_death__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/monster-and-creature-roars-growls-shrieks/#sfx-mon-beast-death-collapse",
+    "sha256": "3543ee7d366a1fd1a423f862efcefe4e797be333977c50be902b72892422d3e7",
+    "measure": {
+     "dur": 1.778,
+     "start_ms": 2.3,
+     "peak_dbtp": -3.6,
+     "rms_db": -17.0,
+     "loud_db": -8.3,
+     "centroid_hz": 500
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "magic_cast",
+  "name": "적 마법 발사",
+  "when": "마도서·해골 마법사의 마법탄",
+  "folder": "magic_cast",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "now/magic_cast/magic_cast_a.ogg",
+  "candidates": [
+   {
+    "id": "now/magic_cast/magic_cast_a.ogg",
+    "name": "지금 소리 1",
+    "mp3": "magic_cast__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 2.72,
+     "start_ms": 5.8,
+     "peak_dbtp": -1.2,
+     "rms_db": -17.2,
+     "loud_db": -8.0,
+     "centroid_hz": 1880
+    }
+   },
+   {
+    "id": "now/magic_cast/magic_cast_b.ogg",
+    "name": "지금 소리 2",
+    "mp3": "magic_cast__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.73,
+     "start_ms": 6.0,
+     "peak_dbtp": -2.1,
+     "rms_db": -17.0,
+     "loud_db": -13.1,
+     "centroid_hz": 1974
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-debuff-curse-hex",
+    "name": "새 소리 1",
+    "title": "Debuff curse hex",
+    "mp3": "magic_cast__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-debuff-curse-hex",
+    "sha256": "9a13aecd21ae1faae6bb127c35db2a6ab897ac70a220e58be2f3844b632f6498",
+    "measure": {
+     "dur": 1.05,
+     "start_ms": 0.9,
+     "peak_dbtp": -4.4,
+     "rms_db": -17.0,
+     "loud_db": -11.2,
+     "centroid_hz": 462
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-fireball-cast",
+    "name": "새 소리 2",
+    "title": "Fireball",
+    "mp3": "magic_cast__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-fireball-cast",
+    "sha256": "12f08568ac1d7c4d41685d5e3530390b068ca74e178cc2f91ded76852f84425c",
+    "measure": {
+     "dur": 0.95,
+     "start_ms": 1.1,
+     "peak_dbtp": -3.6,
+     "rms_db": -17.0,
+     "loud_db": -11.0,
+     "centroid_hz": 5653
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "status_freeze_on",
+  "name": "얼어붙음",
+  "when": "빙결에 걸릴 때",
+  "folder": "status_freeze_on",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "now/status_freeze_on/status_freeze_on_1.ogg",
+  "candidates": [
+   {
+    "id": "now/status_freeze_on/status_freeze_on_1.ogg",
+    "name": "지금 소리 1",
+    "mp3": "status_freeze_on__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.668,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.4,
+     "rms_db": -17.0,
+     "loud_db": -10.2,
+     "centroid_hz": 7347
+    }
+   },
+   {
+    "id": "now/status_freeze_on/status_freeze_on_2.ogg",
+    "name": "지금 소리 2",
+    "mp3": "status_freeze_on__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.685,
+     "start_ms": 0.2,
+     "peak_dbtp": -2.5,
+     "rms_db": -17.0,
+     "loud_db": -10.5,
+     "centroid_hz": 6545
+    }
+   },
+   {
+    "id": "now/status_freeze_on/status_freeze_on_3.ogg",
+    "name": "지금 소리 3",
+    "mp3": "status_freeze_on__now3.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.61,
+     "start_ms": 0.2,
+     "peak_dbtp": -2.4,
+     "rms_db": -17.0,
+     "loud_db": -10.4,
+     "centroid_hz": 6990
+    }
+   },
+   {
+    "id": "wave19-sfx-ice-snow-winter/sfx-frost-spell-instant-freeze",
+    "name": "새 소리 1",
+    "title": "Arcane Frost Instant Freeze Snap",
+    "mp3": "status_freeze_on__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/winter-snow-crunches-icicle-shatters-blizzards/#sfx-frost-spell-instant-freeze",
+    "sha256": "fe0c357372fc5fb975b02f335ca7b5c9c296ead8a2a3158024dae2ca89636701",
+    "measure": {
+     "dur": 1.159,
+     "start_ms": 19.3,
+     "peak_dbtp": -2.5,
+     "rms_db": -17.0,
+     "loud_db": -14.4,
+     "centroid_hz": 7727
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-ice-freeze-crystallize",
+    "name": "새 소리 2",
+    "title": "Ice freeze crystallize",
+    "mp3": "status_freeze_on__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-ice-freeze-crystallize",
+    "sha256": "7d3dff349b2f4b27f75a5369ec90e1064d238008ef31bedf76d79b3c496907e2",
+    "measure": {
+     "dur": 1.031,
+     "start_ms": 2.2,
+     "peak_dbtp": -2.2,
+     "rms_db": -17.0,
+     "loud_db": -12.0,
+     "centroid_hz": 6602
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "status_freeze_off",
+  "name": "얼음 깨짐",
+  "when": "빙결이 풀릴 때",
+  "folder": "status_freeze_off",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "wave9-sfx-magic-arcane/sfx-ice-shatter-burst",
+  "candidates": [
+   {
+    "id": "now/status_freeze_off/status_freeze_off_1.ogg",
+    "name": "지금 소리 1",
+    "mp3": "status_freeze_off__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.244,
+     "start_ms": 0.1,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.9,
+     "loud_db": -11.6,
+     "centroid_hz": 1985
+    }
+   },
+   {
+    "id": "now/status_freeze_off/status_freeze_off_2.ogg",
+    "name": "지금 소리 2",
+    "mp3": "status_freeze_off__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.096,
+     "start_ms": 0.1,
+     "peak_dbtp": -1.3,
+     "rms_db": -17.0,
+     "loud_db": -14.2,
+     "centroid_hz": 1899
+    }
+   },
+   {
+    "id": "now/status_freeze_off/status_freeze_off_3.ogg",
+    "name": "지금 소리 3",
+    "mp3": "status_freeze_off__now3.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.089,
+     "start_ms": 1.4,
+     "peak_dbtp": -4.1,
+     "rms_db": -17.0,
+     "loud_db": -14.5,
+     "centroid_hz": 2075
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-ice-shatter-burst",
+    "name": "새 소리 1",
+    "title": "Ice shatter burst",
+    "mp3": "status_freeze_off__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-ice-shatter-burst",
+    "sha256": "7b25e9b0c273b1ad3186db66ac3d1c1d7487f3e4c329d931d54c68a8d7d18824",
+    "measure": {
+     "dur": 0.945,
+     "start_ms": 1.9,
+     "peak_dbtp": -1.8,
+     "rms_db": -17.0,
+     "loud_db": -13.3,
+     "centroid_hz": 7022
+    }
+   },
+   {
+    "id": "wave15-sfx-magic-spells/sfx-spell-ice-crystal-shatter",
+    "name": "새 소리 2",
+    "title": "Spell ice crystal shatter",
+    "mp3": "status_freeze_off__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-spells-fire-ice-lightning-arcane/#sfx-spell-ice-crystal-shatter",
+    "sha256": "03c765eb1d0d73ac3452334d5d9a167b472f6db13bd8df8dd26e7b4c38dcf365",
+    "measure": {
+     "dur": 0.94,
+     "start_ms": 0.8,
+     "peak_dbtp": -3.2,
+     "rms_db": -17.0,
+     "loud_db": -13.2,
+     "centroid_hz": 6398
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "status_slow_on",
+  "name": "느려짐",
+  "when": "둔화에 걸릴 때",
+  "folder": "status_slow_on",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "now/status_slow_on/status_slow_on_1.ogg",
+  "candidates": [
+   {
+    "id": "now/status_slow_on/status_slow_on_1.ogg",
+    "name": "지금 소리 1",
+    "mp3": "status_slow_on__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.695,
+     "start_ms": 8.9,
+     "peak_dbtp": -1.8,
+     "rms_db": -17.0,
+     "loud_db": -14.2,
+     "centroid_hz": 1497
+    }
+   },
+   {
+    "id": "now/status_slow_on/status_slow_on_2.ogg",
+    "name": "지금 소리 2",
+    "mp3": "status_slow_on__now2.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.695,
+     "start_ms": 8.9,
+     "peak_dbtp": -3.6,
+     "rms_db": -17.0,
+     "loud_db": -14.3,
+     "centroid_hz": 1439
+    }
+   },
+   {
+    "id": "now/status_slow_on/status_slow_on_3.ogg",
+    "name": "지금 소리 3",
+    "mp3": "status_slow_on__now3.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.695,
+     "start_ms": 7.7,
+     "peak_dbtp": -2.2,
+     "rms_db": -17.0,
+     "loud_db": -13.3,
+     "centroid_hz": 1469
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-time-slow-warp",
+    "name": "새 소리 1",
+    "title": "Time slow warp",
+    "mp3": "status_slow_on__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-time-slow-warp",
+    "sha256": "e1842f9afe2601149c250087227f307214eb4b379a631527764537c806520abb",
+    "measure": {
+     "dur": 1.35,
+     "start_ms": 1.7,
+     "peak_dbtp": -4.4,
+     "rms_db": -17.0,
+     "loud_db": -11.5,
+     "centroid_hz": 539
+    }
+   },
+   {
+    "id": "wave15-sfx-magic-spells/sfx-spell-arcane-time-slow",
+    "name": "새 소리 2",
+    "title": "Spell arcane time slow",
+    "mp3": "status_slow_on__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-spells-fire-ice-lightning-arcane/#sfx-spell-arcane-time-slow",
+    "sha256": "bd8660b530fb9d7fb02521e97a2350800d56ebaf01da4d1c76da3bf8ffd33edd",
+    "measure": {
+     "dur": 1.38,
+     "start_ms": 2.4,
+     "peak_dbtp": -5.7,
+     "rms_db": -17.0,
+     "loud_db": -13.7,
+     "centroid_hz": 353
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "spell_meteor_strike",
+  "name": "운석 떨어짐",
+  "when": "운석 주문이 바닥에 닿을 때",
+  "folder": "spell_meteor_strike",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "now/spell_meteor_strike/plinkfx_explosion-big-3.ogg",
+  "candidates": [
+   {
+    "id": "now/spell_meteor_strike/plinkfx_explosion-big-3.ogg",
+    "name": "지금 소리 1",
+    "mp3": "spell_meteor_strike__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 2.111,
+     "start_ms": 0.3,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.1,
+     "loud_db": -9.7,
+     "centroid_hz": 515
+    }
+   },
+   {
+    "id": "wave10-sfx-boss-cosmic-impacts/sfx-cos-meteor-impact-boom",
+    "name": "새 소리 1",
+    "title": "Cos meteor impact boom",
+    "mp3": "spell_meteor_strike__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/boss-elemental-and-cosmic-impacts-and-stingers/#sfx-cos-meteor-impact-boom",
+    "sha256": "b91b110bdf4a671f0b22ac859d2480faff71cb71246971e7531eab7a5e0b56a0",
+    "measure": {
+     "dur": 1.943,
+     "start_ms": 0.4,
+     "peak_dbtp": -4.2,
+     "rms_db": -20.8,
+     "loud_db": -8.0,
+     "centroid_hz": 2349
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "spell_thunder_strike",
+  "name": "번개 주문",
+  "when": "번개가 내리칠 때",
+  "folder": "spell_thunder_strike",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "now/spell_thunder_strike/plinkfx_lightning-3.ogg",
+  "candidates": [
+   {
+    "id": "now/spell_thunder_strike/plinkfx_lightning-3.ogg",
+    "name": "지금 소리 1",
+    "mp3": "spell_thunder_strike__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 1.528,
+     "start_ms": 0.2,
+     "peak_dbtp": -1.0,
+     "rms_db": -18.3,
+     "loud_db": -11.1,
+     "centroid_hz": 1849
+    }
+   },
+   {
+    "id": "wave15-sfx-magic-spells/sfx-spell-bolt-sky-strike",
+    "name": "새 소리 1",
+    "title": "Spell bolt sky strike",
+    "mp3": "spell_thunder_strike__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-spells-fire-ice-lightning-arcane/#sfx-spell-bolt-sky-strike",
+    "sha256": "717bc3f6aa25ee34b1959a310aa9b986df137c59717fcddf20a45c0b82188cf2",
+    "measure": {
+     "dur": 1.449,
+     "start_ms": 0.4,
+     "peak_dbtp": -2.4,
+     "rms_db": -17.0,
+     "loud_db": -11.7,
+     "centroid_hz": 3410
+    }
+   },
+   {
+    "id": "wave9-sfx-magic-arcane/sfx-lightning-bolt-strike",
+    "name": "새 소리 2",
+    "title": "Lightning bolt strike",
+    "mp3": "spell_thunder_strike__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/elemental-magic-healing-portals-and-sci-fi/#sfx-lightning-bolt-strike",
+    "sha256": "a2fbb11d89539170ab26bc4992efe7da4cd7e455eacb8226052fe53e1cc11a08",
+    "measure": {
+     "dur": 0.381,
+     "start_ms": 0.3,
+     "peak_dbtp": -1.0,
+     "rms_db": -20.7,
+     "loud_db": -12.6,
+     "centroid_hz": 6274
+    }
+   }
+  ],
+  "needs_code": false
+ },
+ {
+  "id": "level_up",
+  "name": "레벨 업",
+  "when": "레벨이 오를 때",
+  "folder": "level_up",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "recommend": "wave15-sfx-ui-feedback/sfx-uifx-levelup-fanfare-bright",
+  "candidates": [
+   {
+    "id": "now/level_up/confirmation_004.ogg",
+    "name": "지금 소리 1",
+    "mp3": "level_up__now1.mp3",
+    "current": true,
+    "source": "game",
+    "measure": {
+     "dur": 0.489,
+     "start_ms": 4.1,
+     "peak_dbtp": -6.1,
+     "rms_db": -17.0,
+     "loud_db": -10.1,
+     "centroid_hz": 1533
+    }
+   },
+   {
+    "id": "wave15-sfx-ui-feedback/sfx-uifx-levelup-fanfare-bright",
+    "name": "새 소리 1",
+    "title": "Level-up fanfare bright",
+    "mp3": "level_up__new1.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/game-ui-clicks-hovers-confirm-error-and-level-up/#sfx-uifx-levelup-fanfare-bright",
+    "sha256": "253950b3bc421e9b87b4db975b0c6c8f13e82ec79c67f55b2f73422eef65d6cc",
+    "measure": {
+     "dur": 1.38,
+     "start_ms": 0.7,
+     "peak_dbtp": -4.7,
+     "rms_db": -17.0,
+     "loud_db": -14.0,
+     "centroid_hz": 1097
+    }
+   },
+   {
+    "id": "wave17-sfx-musical-stingers/sfx-sting-rank-up-fanfare",
+    "name": "새 소리 2",
+    "title": "Sting rank up fanfare",
+    "mp3": "level_up__new2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/victory-fanfares-quest-chimes-boss-stingers/#sfx-sting-rank-up-fanfare",
+    "sha256": "396b7a6dace156b31363d743d0cf638449084c7f775b51e59ce2a00ec0057760",
+    "measure": {
+     "dur": 1.641,
+     "start_ms": 3.0,
+     "peak_dbtp": -5.0,
+     "rms_db": -17.0,
+     "loud_db": -12.5,
+     "centroid_hz": 1430
+    }
+   }
+  ],
+  "needs_code": false
+ }
+]

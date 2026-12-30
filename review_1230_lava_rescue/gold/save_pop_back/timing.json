@@ -1,0 +1,41 @@
+{
+ "animation": "save_pop_back",
+ "fps": 22,
+ "speed_fps": 22.222,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 450,
+ "frame_size": [
+  144,
+  132
+ ],
+ "origin_in_frame": [
+  66,
+  99
+ ],
+ "opaque_px": [
+  1405,
+  0,
+  63,
+  119,
+  150,
+  80,
+  39,
+  13,
+  4,
+  0
+ ],
+ "scale": 3,
+ "recipe": "art-assets review_1230_lava_rescue/src/shield.py"
+}
