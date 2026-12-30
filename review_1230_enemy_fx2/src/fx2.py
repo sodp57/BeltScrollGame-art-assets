@@ -137,8 +137,8 @@ def blade(c, P, th, t0, t1, cols, lead=.93, inner=0):
             e = s / max(w, .8); k = 0 if e < .3 else 1 if e < .66 else 2; k = max(k, 2 if q < .22 else 1 if q < .5 else 0); xi, yi = int(round(x + nx * s)), int(round(y + ny * s))
             if 0 <= xi < c.w and 0 <= yi < c.h: c.g[yi, xi] = max(c.g[yi, xi], cols[k])
 def ell(u): a = math.radians(112 * (1 - u)); return 108 + 82 * math.cos(a), 115 + 14 * math.sin(a) ** .8, -.25 * u, -1
-def up(u): a = math.radians(4 - 80 * u); r = 66 - 1.5 * u; return 122 + r * math.cos(a), 118 + r * math.sin(a), -math.cos(a), -math.sin(a)
-def back(u): p0, p1, p2 = (154, 92), (150, 146), (80, 138); x = (1 - u) ** 2 * p0[0] + 2 * u * (1 - u) * p1[0] + u * u * p2[0]; y = (1 - u) ** 2 * p0[1] + 2 * u * (1 - u) * p1[1] + u * u * p2[1]; n = math.hypot(110 - x, 112 - y); return x, y, (110 - x) / n, (112 - y) / n
+def up(u): a = math.radians(3 - 43 * u); r = 67 + 11 * u; return 122 + r * math.cos(a), 118 + r * math.sin(a), -math.cos(a), -math.sin(a)
+def back(u): p0, p1, p2 = (157, 88), (163, 122), (143, 137); x = (1 - u) ** 2 * p0[0] + 2 * u * (1 - u) * p1[0] + u * u * p2[0]; y = (1 - u) ** 2 * p0[1] + 2 * u * (1 - u) * p1[1] + u * u * p2[1]; n = math.hypot(110 - x, 112 - y); return x, y, (110 - x) / n, (112 - y) / n
 def commander():
     W, H = 192, 176; F, ms = [], []
     def add(t, *q):
@@ -146,7 +146,7 @@ def commander():
     B, M, D = (4, 3, 2), (3, 3, 2), (2, 2, 1)
     add(100); add(67, (back, 3.2, 0, 1, D)); add(433)
     add(50, (ell, 12, 0, 1, B)); add(50, (ell, 11, .1, 1, B)); add(50, (ell, 7, .35, 1, M)); add(50, (ell, 3.5, .62, 1, D)); add(50)
-    add(58, (up, 17, 0, 1, M, .74)); add(59, (up, 9, .35, 1, D, .74)); add(117 + 99); return F, ms
+    add(58, (up, 13, 0, 1, M, .95)); add(59, (up, 6, .45, 1, D, .95)); add(117 + 99); return F, ms
 # ---------- 아말감: 입에 고임 → 0.5초에 왈칵 → 턱에서 늘어져 떨어짐
 def spit(i):
     c = Cv(192, 160); t = i * 50; mx, my = 126, 101; R = np.random.default_rng(11)

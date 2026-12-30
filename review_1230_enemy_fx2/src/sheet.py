@@ -2,7 +2,9 @@
 import sys; sys.dont_write_bytecode = True
 from fx2 import *
 E = 'C:/GameDev/BeltScrollGame/art_preview/enemy_v2/'
-def im(p): return Image.open(p).convert('RGBA')
+def im(p):
+    q = p.replace(E, 'C:/GameDev/BeltScrollGame-art-assets/review_1230_enemy_fix0/frames/'); p = q if os.path.exists(q) else p      # 아트가 고친 장이 있으면 그것으로
+    return Image.open(p).convert('RGBA')
 def row(name, body, ms, picks, box, feet, behind=False):
     t = json.load(open(f'{HERE}/fx/{name}/timing.json')); d = np.cumsum([x / .06 for x in t['durations']]); o = t['origin_in_frame']; o = (o[0] - 42, o[1] - 2) if name == 'demon_axe_impact' else o; B = np.cumsum(ms); out = []
     for p in picks:  # 9ms = 틱 반올림 여유

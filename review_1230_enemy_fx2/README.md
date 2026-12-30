@@ -8,7 +8,7 @@
 | `abyss_slam.mp4` | `demon_axe_impact` | 2페이즈 `slam_fx` (`slam_impact_offset` 그대로) | 촛불 모양 불꽃 → 옆으로 갈라지는 용암 덩어리 |
 | `abyss_charge.mp4` | `demon_charge_fire`, `fire_track` | 2페이즈 `charge_aura_fx`, `charge_dust_fx` | 앞쪽 초승달 → 날개에서 뒤로 끌리는 불길 + 발밑 불길 |
 | `hound_charge.mp4` | `hound_charge_fire`, `fire_track` | `charge_aura_fx`, `charge_dust_fx` | 지금은 달리는 동안 몸에 붙는 불이 없음 → 등·꼬리·발에 붙어 뒤로 찢어지는 불길 |
-| `commander_sweep.mp4` | `commander_sweep_se` | `alt_attack_trail_animation` | 지금은 궤적이 없음 → 뒤에서 앞으로 넓은 칼자국(0.60초), f1은 가는 자국, 칼이 사라지는 f5는 위로 되돌리는 자국 |
+| `commander_sweep.mp4` | `commander_sweep_se` | `alt_attack_trail_animation` | 지금은 궤적이 없음 → 뒤에서 앞으로 넓은 칼자국(0.60초), f1·f5는 칼끝을 따라가는 짧은 자국 |
 | `amalgam_spit.mp4` | `amalgam_spit_se` | `ranged_body_fx` | 입가에 고임 → 0.50초에 왈칵 → 턱에서 떨어짐 |
 
 ## 이미 충분하거나 안 만든 것
@@ -17,7 +17,7 @@
 
 ## 같이 고칠 것 (아트)
 - 아말감 탄이 이마 위에서 나옴: `projectile_origin` (40, -70) → **(38, -46)**(영상 새것에 반영). 탄 높이가 72px 낮아지니 맞는지 게임에서 확인.
-- 심연 몸 그림의 검은 튐은 아직 남은 그림으로 합성함. 지운 그림이 오면 다시 봐야 함.
+- 지휘관 칼자국은 `review_1230_enemy_fix0`의 고친 f01·f05 칼끝에 맞춤 → **그 두 장과 같이 설치**(옛 장이면 칼끝이 안 맞음). 심연 충격도 검은 튐을 지운 장에서 확인함.
 
 ## 수치 (발에서 px, 앞이 +)
 - 심연 공격: 판정 앞끝 186, 새 튐은 대부분 230 안, 작은 조각 252까지(지금 칼자국 앞끝 195).

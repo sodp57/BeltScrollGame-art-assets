@@ -6,6 +6,7 @@ B = 'C:/GameDev/BeltScrollGame/art_preview/'; E = B + 'enemy_v2/'; ft = ImageFon
 hero = Image.open('C:/GameDev/BeltScrollGame/art_preview/hero_v2/combat_idle_se/f00.png').convert('RGBA')
 IM = {}
 def im(p):
+    q = p.replace(E, 'C:/GameDev/BeltScrollGame-art-assets/review_1230_enemy_fix0/frames/'); p = q if os.path.exists(q) else p      # 아트가 고친 장이 있으면 그것으로
     if p not in IM: IM[p] = Image.open(p).convert('RGBA')
     return IM[p]
 class Fx:
