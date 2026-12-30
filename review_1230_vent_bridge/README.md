@@ -1,4 +1,4 @@
-# QA 52 준비: 분출구 연기 + 다리 밑 용암 (12/30, 생성 0, BSG 미설치)
+# QA 52 준비: 분출구 연기 + 다리 밑 용암 (12/30, 생성 0, vent_burst는 QA 51에서 BSG 설치 끝)
 
 ## 1. 분출구 `vent_burst` 다시 그림 — `game/vfx/vent_burst/`
 - 볼 것: `vent_compare.mp4`(왼쪽 지금 / 오른쪽 새것, 게임의 FloorVent로 촬영), `vent_compare.png`, `vent_frames.png`(위 지금 / 아래 새것, f07~f18)
@@ -20,4 +20,4 @@
 - 같은 이유로 MapBridge `stage_max.y` 870과 바닥선(708~870)도 새 그림에 맞춰야 한다.
 
 ## 안 한 것
-- 실제 배치에서의 확인과 프레임 시간. 새 연기는 MapDen 배경 위에서는 안 봄.
+- 실제 배치에서의 확인과 프레임 시간. 새 연기는 설치 뒤 MapDen에서 확인(`installed_den.png`).
