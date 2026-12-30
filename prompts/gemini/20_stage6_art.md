@@ -6,16 +6,17 @@
 - **반드시 "원본 크기로 다운로드"로 받아 주세요.** 화면에 보이는 그림을 그대로 저장하면 작은 판이 저장됩니다(5스테이지 때 폭 1493으로 받은 적이 있습니다).
 - 하늘 자리를 초록(#00FF00)으로 받는 이유: 하늘과 구름을 따로 움직이고, 찢어진 하늘은 이미 있는 움직이는 이펙트를 넣기 위해서입니다.
 - 용암 맵은 점프로 건너는 맵이 될 예정이라 배경 판과 발판을 따로 받습니다. 발판 자리는 게임에서 정하므로 나중에 바꿀 수 있습니다.
+- **3·4·6번은 다시 받습니다(12/30, 발판이 너무 반듯해서).** 쓰던 대화에서 3번을 보낼 때 **새로 고친 `refs/stage6_platform_guide.png`를 같이 붙여 주세요.** 대화에 든 예전 그림을 또 따라 하면, 새 대화에 받은 그림 `01_bridge.png`(화풍용)와 새 안내 그림을 붙이고 3 → 4 → 6번 순서로 보내 주세요(3번에 규칙이 들어 있어 첫 메시지는 필요 없습니다). 파일 이름은 그대로입니다.
 - 용암 빛·불씨·연기·파도·분출·낙석은 게임 이펙트로 덧그리니 그림에 없어야 합니다. 적·보스도 이 문서에서 만들지 않습니다.
 
 | 순서 | 파일 이름 | 내용 |
 |---|---|---|
 | 1 | `01_bridge.png` | 부서진 다리 |
 | 2 | `02_lava_back.png` | 용암 맵 배경 판(발판 없음) |
-| 3 | `03_platforms_big.png` | 큰 발판 2개 |
-| 4 | `04_platforms_mid.png` | 중간 발판 4개 |
+| 3 | `03_platforms_big.png` | 큰 용암 바위 2개(다시 받기) |
+| 4 | `04_platforms_mid.png` | 중간 용암 바위 4개(다시 받기) |
 | 5 | `05_stones_sink.png` | 가라앉는 돌 6개 |
-| 6 | `06_rocks_drift.png` | 떠내려가는 바위 2개 |
+| 6 | `06_rocks_drift.png` | 떠내려가는 바위 2개(다시 받기) |
 | 7 | `07_den.png` | 샛길 헬 하운드 굴 |
 | 8 | `08_under.png` | 다리 밑 숨겨진 길 |
 | 9 | `09_corridor.png` | 무너지는 회랑 |
@@ -79,19 +80,35 @@ separate images, so this plate has NO walkable floor at all: no platforms, no st
   platform can be placed at any spot. The shore line at 70% is straight and horizontal.
 ```
 ```
-Image 3 - "Large platforms" (16:9, for example 1920x1080, follow the platform guide): same rules. TWO separate large platforms of cooled basalt
-on a perfectly flat, solid pure green #00FF00 background, one above the other, with wide green space around each. They never touch each other
-or the image border. No lava is drawn around them.
-Each platform: about 55% of the image width and about 35% of the image height. A wide, flat, plain walkable TOP seen from a slight high angle takes
-the upper two thirds of its height; below it is a vertical dark rock FRONT FACE, the lower third. The top is one level surface, with straight
-horizontal back and front edges and slightly broken left and right ends. The bottom edge of the front face is a straight horizontal line,
-because it stands in lava. Both platforms have the same height and the same top depth, but different cracks and ends.
+Image 3 - "Large lava rocks" (16:9, for example 1920x1080, follow the NEW platform guide attached to this message, not any older one):
+pieces for a 2D pixel art beat 'em up set in a hellish lava land, drawn as separate cut-out images.
+Rules: true pixel art with HARD EDGES, every pixel a crisp square block of the same size, about 384 blocks across the image; flat color clusters,
+no blur, no soft gradients, no noise; no glow, no fire, no smoke, no characters, no text, no labels, no border; never green inside the art.
+Forget every earlier platform picture in this conversation: do NOT copy its straight outline or its brick pattern.
+TWO separate large masses of COOLED LAVA ROCK on a perfectly flat, solid pure green #00FF00 background, one above the other, with wide green space
+around each. They never touch each other or the image border. No lava is drawn around them.
+They are natural rock, NOT built by people: no bricks, no tiles, no paving, no blocks in rows, no mortar lines, no regular grid.
+- Size: each is about 65% of the image width and about 35% of the image height.
+- Outline: ragged and irregular on ALL sides - back, front, left and right - with bays, corners and broken-off bits of different sizes.
+  No long straight edge anywhere, not symmetric.
+- TOP: about two thirds of the height, seen from a slight high angle. One single LEVEL surface of solidified lava, plain and evenly lit, medium
+  brightness, with only a few thin irregular cracks and very faint ropy lava folds. No bumps, no slopes, no steps, no loose stones on it.
+  A thin lighter rim along the front makes it obvious where the walkable top ends.
+- FRONT: much darker broken rock below that rim, chunks of different width and height, so the bottom edge is ragged too.
+The two rocks must have clearly different outlines: the first is widest on the left with a deep bay in its front edge, the second is widest on the
+right with a broken corner at the back. The walkable middle stays wide and unbroken in both.
 ```
 ```
-Image 4 - "Medium platforms" (16:9): same rules, same flat green background, same rock, same viewing angle and same construction as the large
-platforms (plain level top, dark vertical front face, straight bottom edge). FOUR separate medium platforms, 2 columns and 2 rows, each centered
-in its cell with wide green space around it. Each is about 28% of the image width and about 30% of the image height. All four have the same height
-and the same top depth, but different cracks and ends. No lava, no shadow.
+Image 4 - "Medium lava rocks" (16:9): same rules, same flat green background, same natural cooled lava rock, same viewing angle and same colors as
+the two rocks in the new image 3. Do NOT copy the older brick platforms. FOUR separate medium rocks, 2 columns and 2 rows, each centered in its cell
+with wide green space around it. Each is about 38% of the image width and about 24% of the image height. Level, plain, evenly lit top with a few thin
+irregular cracks, thin lighter rim along the front, dark broken front with a ragged bottom edge. No bricks, no tiles, no straight edges, no symmetry.
+All four have a DIFFERENT silhouette, easy to tell apart even as black shapes:
+- Top left: a long, uneven slab, thicker on the left.
+- Top right: a compact, almost round mass with a chipped front.
+- Bottom left: a wedge, wide on the right and narrow on the left.
+- Bottom right: a crooked, kidney-like shape with a bay in its back edge.
+No lava, no shadow.
 ```
 ```
 Image 5 - "Sinking stones" (16:9): same rules, same flat green background, same viewing angle. SIX separate small stepping stones, 3 columns and
@@ -101,10 +118,13 @@ somebody stands on them: rounder outline, thinner, a slightly redder brown, with
 No lava, no shadow.
 ```
 ```
-Image 6 - "Drifting rocks" (16:9): same rules, same flat green background, same viewing angle. TWO separate long rocks that drift down the lava
-river like rafts, side by side with wide green space between them. Each is about 38% of the image width and about 30% of the image height, wide
-enough for a fight. Flat plain level top, low front face, straight bottom edge, and both ends taper like a blunt boat, so they read as floating
-and not as solid ground. Different cracks on each. No lava, no shadow, no chains, no wood.
+Image 6 - "Drifting lava rocks" (16:9): same rules, same flat green background, same natural cooled lava rock, same viewing angle and same colors as
+the new images 3 and 4. Do NOT copy the older brick rafts. TWO separate long rocks that drift down the lava river, side by side with wide green space
+between them. Each is about 40% of the image width and about 27% of the image height, wide enough for a fight. They look like broken-off pieces of
+crust that float: thinner than the platforms, a low dark front, both ends narrowing unevenly into blunt, broken tips. Level, plain, evenly lit top with a
+few thin irregular cracks and a thin lighter rim along the front. Ragged outline and ragged bottom edge. No bricks, no tiles, no straight edges, not
+symmetric. The two have clearly different outlines: one long and slim with a bent tip, the other shorter and broader. No green shadow under them,
+no lava, no chains, no wood.
 ```
 ```
 Image 7 - "Hound's Den" (ROOM 16:9, at least 1920x1080, follow the ROOM guide: floor in the bottom 38%): same rules. A closed volcanic cave arena
@@ -161,5 +181,7 @@ each centered in its cell with wide green space around it, no overlap, no shadow
 - 바닥이 너무 어두우면: `Same image, but make the walkable surfaces two steps brighter and evenly lit.`
 - 용암 배경 판에 발판이나 길이 있으면: `Same image, but remove all platforms, stones and paths. The lava river must be empty across the full width.`
 - 발판끼리 닿거나 잘렸으면: `Same image, but move the pieces apart, complete, with wide green space around every piece.`
-- 발판 윗면이 기울었으면: `Same image, but every top is one level surface with straight horizontal back and front edges.`
+- 발판 윗면이 기울거나 울퉁불퉁하면: `Same image, but every top is one level, plain surface. Keep the ragged outlines.`
+- 발판이 또 벽돌 단처럼 반듯하면: `Same image, but as natural cooled lava rock: ragged irregular outlines, no bricks, no tiles, no rows of blocks, no straight edges.`
+- 발판끼리 모양이 비슷하면: `Same image, but give every rock a clearly different outline, different even as a black shape.`
 - 안내 그림의 글자나 선이 따라 나오면: `Same image, but remove all labels, text and guide lines.`
