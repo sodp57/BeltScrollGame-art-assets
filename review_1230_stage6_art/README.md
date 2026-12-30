@@ -32,3 +32,6 @@
 | vent · plank · hole | 59x24 · 44x23 · 44x24 | QA 51 |
 
 용암 뒤집은 쪽 놓는 법: 배경에서 그 네모(x 640~768, y 40~206)를 빼고(region 셋) seam_patch를 뒤집어 넣는다. 원래 산이 뒤에 남으면 안 된다. 물가(y 207~)는 안 바뀜.
+
+## 게임에 넣은 것 (QA 50 ③, 12/30) = `installed/` 실제 게임 화면
+용암 맵만. 배치 값은 게임 저장소 `art_preview/maps/stage6/tools/lava_layout.json` + `make_stage6.py`. 확인 스크립트 `tools/inst.gd`.

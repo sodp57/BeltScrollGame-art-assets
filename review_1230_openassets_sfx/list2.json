@@ -1,0 +1,721 @@
+[
+ {
+  "id": "teleport",
+  "name": "순간이동",
+  "when": "적·보스가 사라졌다 나타날 때",
+  "folder": "teleport",
+  "group": "돌려 쓰는 자리",
+  "state": "돌려 씀(마법음)",
+  "loop": false,
+  "needs_code": true,
+  "round": 2,
+  "recommend": "oga/teleport-spell/teleport.wav",
+  "candidates": [
+   {
+    "id": "oga/teleport-spell/teleport.wav",
+    "name": "새 소리 1 · 순간이동 주문(부풀었다 사라짐)",
+    "title": "teleport.wav",
+    "mp3": "teleport__r2_1.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/teleport-spell",
+    "url": "https://opengameart.org/sites/default/files/teleport.wav",
+    "sha256": "23fe938e7e82931227196bf6b2978ad9154f627af26623acf52958d12125f3b8",
+    "measure": {
+     "dur": 1.468,
+     "start_ms": 13.7,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.2,
+     "loud_db": -10.0,
+     "centroid_hz": 2242
+    }
+   },
+   {
+    "id": "wave23-sfx-arcane-alchemy-potions/sfx-al23-smoke-flask-poof",
+    "name": "새 소리 2 · 연기처럼 펑",
+    "title": "Alchemist Smoke Bomb Poof",
+    "mp3": "teleport__r2_2.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/arcane-alchemy-potion-pours-cork-pops-cauldrons/#sfx-al23-smoke-flask-poof",
+    "url": "https://openvfx.ai/assets/files/wave23-sfx-arcane-alchemy-potions/sfx-al23-smoke-flask-poof.wav",
+    "sha256": "8a0043f5c8d877324186b1c229dae408fc211e679cc44103f30ac8f41aa35aa4",
+    "measure": {
+     "dur": 0.936,
+     "start_ms": 1.0,
+     "peak_dbtp": -1.8,
+     "rms_db": -17.0,
+     "loud_db": -9.0,
+     "centroid_hz": 3195
+    }
+   },
+   {
+    "id": "oga/magic-spell-sfx/magical_3.ogg",
+    "name": "새 소리 3 · 반짝이며 흩어짐",
+    "title": "magical_3.ogg",
+    "mp3": "teleport__r2_3.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/magic-spell-sfx",
+    "url": "https://opengameart.org/sites/default/files/magical_3.ogg",
+    "sha256": "9fac648a1de869cf9ca2f4b3f1cd47f1766a3ee9d2fdec45831234401d7b2392",
+    "measure": {
+     "dur": 1.812,
+     "start_ms": 1.0,
+     "peak_dbtp": -4.8,
+     "rms_db": -17.0,
+     "loud_db": -12.2,
+     "centroid_hz": 3914
+    }
+   },
+   {
+    "id": "oga/80-cc0-rpg-sfx/spell_01.ogg",
+    "name": "새 소리 4 · 짧은 주문",
+    "title": "spell_01.ogg",
+    "mp3": "teleport__r2_4.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "url": "https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip",
+    "sha256": "09821a53c418c5eeeac4fa25bada9d245e822fed302eeeae9ae4151522a45ae5",
+    "measure": {
+     "dur": 0.566,
+     "start_ms": 0.7,
+     "peak_dbtp": -1.0,
+     "rms_db": -19.0,
+     "loud_db": -11.5,
+     "centroid_hz": 4473
+    }
+   },
+   {
+    "id": "oga/magic-spell-sfx/magical_1_0.ogg",
+    "name": "새 소리 5 · 낮게 울리는 마법",
+    "title": "magical_1_0.ogg",
+    "mp3": "teleport__r2_5.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/magic-spell-sfx",
+    "url": "https://opengameart.org/sites/default/files/magical_1_0.ogg",
+    "sha256": "119f9061a566c72c1c58444b03f8685b833079ef268dda02fe742eb34d3bc68f",
+    "measure": {
+     "dur": 1.59,
+     "start_ms": 1.0,
+     "peak_dbtp": -3.0,
+     "rms_db": -17.0,
+     "loud_db": -11.9,
+     "centroid_hz": 1572
+    }
+   }
+  ]
+ },
+ {
+  "id": "howl",
+  "name": "울부짖기",
+  "when": "부하를 부추기며 울부짖을 때",
+  "folder": "howl",
+  "group": "돌려 쓰는 자리",
+  "state": "돌려 씀(보스 포효)",
+  "loop": false,
+  "needs_code": true,
+  "round": 2,
+  "recommend": "oga/wolf-monster-sound/wolf_monster_6.mp3",
+  "candidates": [
+   {
+    "id": "oga/wolf-monster-sound/wolf_monster_6.mp3",
+    "name": "새 소리 1 · 늑대 괴물",
+    "title": "wolf_monster_6.mp3",
+    "mp3": "howl__r2_1.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/wolf-monster-sound",
+    "url": "https://opengameart.org/sites/default/files/wolf_monster_6.mp3",
+    "sha256": "ae5fe120c3e6e39f77af6f340e0ca2a93b27eb62884959e47eae9357c3556252",
+    "measure": {
+     "dur": 1.493,
+     "start_ms": 2.5,
+     "peak_dbtp": -1.7,
+     "rms_db": -17.0,
+     "loud_db": -9.1,
+     "centroid_hz": 698
+    }
+   },
+   {
+    "id": "oga/big-scary-troll-sounds/troll-roars_0.ogg#7.08",
+    "name": "새 소리 2 · 사람이 낸 트롤 고함",
+    "title": "troll-roars_0.ogg",
+    "mp3": "howl__r2_2.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/big-scary-troll-sounds",
+    "url": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+    "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7",
+    "measure": {
+     "dur": 1.67,
+     "start_ms": 0.4,
+     "peak_dbtp": -5.8,
+     "rms_db": -17.0,
+     "loud_db": -12.6,
+     "centroid_hz": 1301
+    },
+    "clip": {
+     "start": 7.08,
+     "end": 8.75,
+     "fade_out_ms": 60
+    }
+   },
+   {
+    "id": "oga/gorilla-sounds/gorilla_roar.flac",
+    "name": "새 소리 3 · 고릴라 고함",
+    "title": "gorilla_roar.flac",
+    "mp3": "howl__r2_3.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/gorilla-sounds",
+    "url": "https://opengameart.org/sites/default/files/gorilla.zip",
+    "sha256": "e9f3fabbc845327989d83a0b7212eb7a3213c7b0fe48059c8d642b0eae21adc4",
+    "measure": {
+     "dur": 1.498,
+     "start_ms": 28.3,
+     "peak_dbtp": -1.6,
+     "rms_db": -17.0,
+     "loud_db": -8.0,
+     "centroid_hz": 1870
+    }
+   },
+   {
+    "id": "oga/80-cc0-creature-sfx/howl.ogg",
+    "name": "새 소리 4 · 짧은 울부짖음",
+    "title": "howl.ogg",
+    "mp3": "howl__r2_4.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "url": "https://opengameart.org/sites/default/files/80-CC0-creature-SFX_0.zip",
+    "sha256": "e63e29a219dfbe64724525600f36db7aab6017145650ffbc92763f87181c7825",
+    "measure": {
+     "dur": 0.533,
+     "start_ms": 3.9,
+     "peak_dbtp": -4.7,
+     "rms_db": -17.0,
+     "loud_db": -9.3,
+     "centroid_hz": 1594
+    }
+   },
+   {
+    "id": "wave23-sfx-medieval-siege-battlefield/sfx-sg23-war-horn-charge",
+    "name": "새 소리 5 · 목소리 대신 돌격 뿔나팔",
+    "title": "Brass War Horn Charge Call",
+    "mp3": "howl__r2_5.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/medieval-siege-trebuchets-catapults-war-horns/#sfx-sg23-war-horn-charge",
+    "url": "https://openvfx.ai/assets/files/wave23-sfx-medieval-siege-battlefield/sfx-sg23-war-horn-charge.wav",
+    "sha256": "f99953de9b2afc61c723566860c59d00d74c7d64edbe2f0c0d24b8fda003027a",
+    "measure": {
+     "dur": 1.746,
+     "start_ms": 4.5,
+     "peak_dbtp": -3.9,
+     "rms_db": -17.0,
+     "loud_db": -12.2,
+     "centroid_hz": 928
+    }
+   }
+  ]
+ },
+ {
+  "id": "boss_roar",
+  "name": "보스 포효",
+  "when": "보스 등장·분노",
+  "folder": "boss_roar",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "needs_code": false,
+  "round": 2,
+  "recommend": "oga/cc0-deep-monster-roar/monster_roar.wav#0.12",
+  "candidates": [
+   {
+    "id": "oga/cc0-deep-monster-roar/monster_roar.wav#0.12",
+    "name": "새 소리 1 · 깊고 긴 괴물 포효",
+    "title": "monster_roar.wav",
+    "mp3": "boss_roar__r2_1.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/cc0-deep-monster-roar",
+    "url": "https://opengameart.org/sites/default/files/monster_roar.wav",
+    "sha256": "040d2841619c732098c30a638731317d13d7647e5ce1a75a3246219ce4b162ff",
+    "measure": {
+     "dur": 2.88,
+     "start_ms": 6.5,
+     "peak_dbtp": -4.4,
+     "rms_db": -17.0,
+     "loud_db": -12.6,
+     "centroid_hz": 389
+    },
+    "clip": {
+     "start": 0.12,
+     "end": 3.0,
+     "fade_out_ms": 700
+    }
+   },
+   {
+    "id": "oga/big-scary-troll-sounds/troll-roars_0.ogg#0",
+    "name": "새 소리 2 · 사람이 낸 거친 고함",
+    "title": "troll-roars_0.ogg",
+    "mp3": "boss_roar__r2_2.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/big-scary-troll-sounds",
+    "url": "https://opengameart.org/sites/default/files/troll-roars_0.ogg",
+    "sha256": "7dc09cc3c3e424b66ac564ac83ac89ee91885c964780694d13f2c4957ac813c7",
+    "measure": {
+     "dur": 1.1,
+     "start_ms": 0.2,
+     "peak_dbtp": -7.1,
+     "rms_db": -17.0,
+     "loud_db": -10.3,
+     "centroid_hz": 1444
+    },
+    "clip": {
+     "start": 0,
+     "end": 1.1,
+     "fade_out_ms": 40
+    }
+   },
+   {
+    "id": "oga/80-cc0-creture-sfx-2/roar_05.ogg",
+    "name": "새 소리 3 · 부풀어 오르는 포효",
+    "title": "roar_05.ogg",
+    "mp3": "boss_roar__r2_3.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/80-cc0-creture-sfx-2",
+    "url": "https://opengameart.org/sites/default/files/80-CC0-creature-sfx-2.zip",
+    "sha256": "26614607c1683d8bbb82993f285a0d11b6e5ca1ebd5176e6ea552c3e833479f1",
+    "measure": {
+     "dur": 0.985,
+     "start_ms": 17.9,
+     "peak_dbtp": -1.0,
+     "rms_db": -19.2,
+     "loud_db": -12.2,
+     "centroid_hz": 810
+    }
+   },
+   {
+    "id": "oga/80-cc0-rpg-sfx/creature_roar_03.ogg",
+    "name": "새 소리 4 · 짧고 센 포효",
+    "title": "creature_roar_03.ogg",
+    "mp3": "boss_roar__r2_4.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "url": "https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip",
+    "sha256": "3571f6372012fdebb2a38ef89e18a6137b3f17d519f1259aafeb166dbdd94195",
+    "measure": {
+     "dur": 0.883,
+     "start_ms": 22.8,
+     "peak_dbtp": -2.6,
+     "rms_db": -17.0,
+     "loud_db": -9.7,
+     "centroid_hz": 884
+    }
+   },
+   {
+    "id": "wave21-sfx-orchestral-braams-hits/sfx-orc-whoosh-braam-impact",
+    "name": "새 소리 5 · 목소리 대신 영화식 울림",
+    "title": "Trailer Whoosh Into Brass Boom",
+    "mp3": "boss_roar__r2_5.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/orchestral-trailer-braams-taiko-booms-gongs/#sfx-orc-whoosh-braam-impact",
+    "url": "https://openvfx.ai/assets/files/wave21-sfx-orchestral-braams-hits/sfx-orc-whoosh-braam-impact.wav",
+    "sha256": "6d47f49646d42f77b6f06f830d2bfad7a5ff73391200500097688377a838b0cc",
+    "measure": {
+     "dur": 2.146,
+     "start_ms": 110.1,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.4,
+     "loud_db": -8.2,
+     "centroid_hz": 2489
+    }
+   }
+  ]
+ },
+ {
+  "id": "enemy_death",
+  "name": "적 쓰러짐",
+  "when": "보통 적이 죽을 때",
+  "folder": "enemy_death",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "needs_code": false,
+  "round": 2,
+  "recommend": "oga/80-cc0-rpg-sfx/creature_die_01.ogg",
+  "candidates": [
+   {
+    "id": "oga/80-cc0-rpg-sfx/creature_die_01.ogg",
+    "name": "새 소리 1 · 낮은 괴물 신음",
+    "title": "creature_die_01.ogg",
+    "mp3": "enemy_death__r2_1.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "url": "https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip",
+    "sha256": "b34a816a401c5d80c77a61dabbedef7d1918a01320bbb67286c70f22db4acd43",
+    "measure": {
+     "dur": 0.721,
+     "start_ms": 1.0,
+     "peak_dbtp": -4.9,
+     "rms_db": -17.0,
+     "loud_db": -9.7,
+     "centroid_hz": 283
+    }
+   },
+   {
+    "id": "oga/80-cc0-creture-sfx-2/die_03.ogg",
+    "name": "새 소리 2 · 짧은 괴물 비명",
+    "title": "die_03.ogg",
+    "mp3": "enemy_death__r2_2.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/80-cc0-creture-sfx-2",
+    "url": "https://opengameart.org/sites/default/files/80-CC0-creature-sfx-2.zip",
+    "sha256": "59f9188919b50d40da3c9dd94e00c2d1c0db915ecc5b2eddfbf574743651c836",
+    "measure": {
+     "dur": 0.553,
+     "start_ms": 16.8,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.2,
+     "loud_db": -12.0,
+     "centroid_hz": 1593
+    }
+   },
+   {
+    "id": "oga/grunts-male-death-and-pain/death_pain_grunts.wav#27.57",
+    "name": "새 소리 3 · 사람 신음",
+    "title": "death_pain_grunts.wav",
+    "mp3": "enemy_death__r2_3.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/grunts-male-death-and-pain",
+    "url": "https://opengameart.org/sites/default/files/death%20pain%20grunts.wav",
+    "sha256": "3f00fba827f20ff9ccea1bc07d2c21ab8d3a36e81b48a6005cf8459f02779586",
+    "measure": {
+     "dur": 0.896,
+     "start_ms": 6.4,
+     "peak_dbtp": -3.6,
+     "rms_db": -17.0,
+     "loud_db": -12.7,
+     "centroid_hz": 2661
+    },
+    "clip": {
+     "start": 27.57,
+     "end": 28.47,
+     "fade_out_ms": 40
+    }
+   },
+   {
+    "id": "wave23-sfx-medieval-siege-battlefield/sfx-sg23-knight-armor-collapse",
+    "name": "새 소리 4 · 갑옷째 무너짐",
+    "title": "Plate Armor Knight Fall",
+    "mp3": "enemy_death__r2_4.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/medieval-siege-trebuchets-catapults-war-horns/#sfx-sg23-knight-armor-collapse",
+    "url": "https://openvfx.ai/assets/files/wave23-sfx-medieval-siege-battlefield/sfx-sg23-knight-armor-collapse.wav",
+    "sha256": "ce9380861b3dbbc4ee0c9ba31ea7bb1dd2138ec53717dc6108b4cfa7e385ddfc",
+    "measure": {
+     "dur": 1.015,
+     "start_ms": 0.9,
+     "peak_dbtp": -4.1,
+     "rms_db": -17.0,
+     "loud_db": -9.9,
+     "centroid_hz": 1216
+    }
+   },
+   {
+    "id": "wave17-sfx-fire-steam/sfx-pyro-ash-collapse-crunch",
+    "name": "새 소리 5 · 재처럼 바스러짐",
+    "title": "Pyro ash collapse crunch",
+    "mp3": "enemy_death__r2_5.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/fire-crackles-furnace-roars-steam-vents-lava/#sfx-pyro-ash-collapse-crunch",
+    "url": "https://openvfx.ai/assets/files/wave17-sfx-fire-steam/sfx-pyro-ash-collapse-crunch.wav",
+    "sha256": "e6e1384eef0cbd19e62b6740246af9d1b1478892deccf1acede438b5ba7f1dda",
+    "measure": {
+     "dur": 0.765,
+     "start_ms": 0.5,
+     "peak_dbtp": -1.0,
+     "rms_db": -21.7,
+     "loud_db": -11.6,
+     "centroid_hz": 8125
+    }
+   }
+  ]
+ },
+ {
+  "id": "spell_thunder_strike",
+  "name": "번개 주문",
+  "when": "번개가 내리칠 때",
+  "folder": "spell_thunder_strike",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "needs_code": false,
+  "round": 2,
+  "recommend": "oga/100-cc0-sfx-2/sfx100v2_thunder_01.ogg#0.71",
+  "candidates": [
+   {
+    "id": "oga/100-cc0-sfx-2/sfx100v2_thunder_01.ogg#0.71",
+    "name": "새 소리 1 · 낮게 울리는 천둥",
+    "title": "sfx100v2_thunder_01.ogg",
+    "mp3": "spell_thunder_strike__r2_1.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/100-cc0-sfx-2",
+    "url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+    "sha256": "8a4f1dee999546b363f989eff92174375eeae7c241dc9beaa0892fb131ef12a9",
+    "measure": {
+     "dur": 1.89,
+     "start_ms": 1.9,
+     "peak_dbtp": -1.0,
+     "rms_db": -20.4,
+     "loud_db": -10.7,
+     "centroid_hz": 422
+    },
+    "clip": {
+     "start": 0.71,
+     "end": 2.6,
+     "fade_out_ms": 300
+    }
+   },
+   {
+    "id": "oga/electricity-game-sound-pack/killconfirmed.wav",
+    "name": "새 소리 2 · 전기 폭발",
+    "title": "killconfirmed.wav",
+    "mp3": "spell_thunder_strike__r2_2.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/electricity-game-sound-pack",
+    "url": "https://opengameart.org/sites/default/files/killconfirmed.wav",
+    "sha256": "d445a13e03d500b52c49be508955be2c0c97633d7b3ce8cdad53dff24513164f",
+    "measure": {
+     "dur": 1.99,
+     "start_ms": 21.9,
+     "peak_dbtp": -1.0,
+     "rms_db": -26.8,
+     "loud_db": -11.6,
+     "centroid_hz": 3555
+    }
+   },
+   {
+    "id": "oga/electricity-game-sound-pack/deathboom.wav#0.14",
+    "name": "새 소리 3 · 묵직한 쿵",
+    "title": "deathboom.wav",
+    "mp3": "spell_thunder_strike__r2_3.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/electricity-game-sound-pack",
+    "url": "https://opengameart.org/sites/default/files/deathboom.wav",
+    "sha256": "fa7943c117f367b205bf808486d249c22e894f19e5641608a1a25c25d6d7ad39",
+    "measure": {
+     "dur": 2.16,
+     "start_ms": 14.1,
+     "peak_dbtp": -1.3,
+     "rms_db": -18.7,
+     "loud_db": -8.0,
+     "centroid_hz": 417
+    },
+    "clip": {
+     "start": 0.14,
+     "end": 2.3,
+     "fade_out_ms": 700
+    }
+   },
+   {
+    "id": "wave21-sfx-laser-plasma-impacts/sfx-pls-tesla-coil-discharge",
+    "name": "새 소리 4 · 지지직 방전",
+    "title": "Tesla Defense Tower Arc Strike",
+    "mp3": "spell_thunder_strike__r2_4.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/laser-blasters-plasma-cannons-railguns-beam/#sfx-pls-tesla-coil-discharge",
+    "url": "https://openvfx.ai/assets/files/wave21-sfx-laser-plasma-impacts/sfx-pls-tesla-coil-discharge.wav",
+    "sha256": "251db5a73c878bf32fb3f82e9d45e713d1675b6e0191f1543d3c8d2f7e3d1e77",
+    "measure": {
+     "dur": 0.877,
+     "start_ms": 0.6,
+     "peak_dbtp": -1.0,
+     "rms_db": -17.2,
+     "loud_db": -10.8,
+     "centroid_hz": 7249
+    }
+   },
+   {
+    "id": "wave21-sfx-weather-storms-rain/sfx-stm-lightning-bolt-close",
+    "name": "새 소리 5 · 가까운 벼락",
+    "title": "Close Lightning Bolt Crack Boom",
+    "mp3": "spell_thunder_strike__r2_5.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/thunderstorms-lightning-cracks-heavy-rain-hail/#sfx-stm-lightning-bolt-close",
+    "url": "https://openvfx.ai/assets/files/wave21-sfx-weather-storms-rain/sfx-stm-lightning-bolt-close.wav",
+    "sha256": "e1eee3bb9ddd566158f14c4ffc34f6b494464a9c3aabcebca7014416e15de84a",
+    "measure": {
+     "dur": 2.14,
+     "start_ms": 0.7,
+     "peak_dbtp": -1.5,
+     "rms_db": -18.2,
+     "loud_db": -8.0,
+     "centroid_hz": 3243
+    }
+   }
+  ]
+ },
+ {
+  "id": "level_up",
+  "name": "레벨 업",
+  "when": "레벨이 오를 때",
+  "folder": "level_up",
+  "group": "더 나은 소리",
+  "state": "지금 소리 있음",
+  "loop": false,
+  "needs_code": false,
+  "round": 2,
+  "recommend": "oga/7-assorted-sound-effects-menu-level-up/Level_Up.mp3#0",
+  "candidates": [
+   {
+    "id": "oga/7-assorted-sound-effects-menu-level-up/Level_Up.mp3#0",
+    "name": "새 소리 1 · 게임 레벨 업 소리",
+    "title": "Level_Up.mp3",
+    "mp3": "level_up__r2_1.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/7-assorted-sound-effects-menu-level-up",
+    "url": "https://opengameart.org/sites/default/files/UISoundEffects.zip",
+    "sha256": "e4cb8e02fd932b50a331ba1451c554db4fbe474462b6ecb54a3f6096be1865d6",
+    "measure": {
+     "dur": 2.577,
+     "start_ms": 1.1,
+     "peak_dbtp": -1.0,
+     "rms_db": -18.5,
+     "loud_db": -9.8,
+     "centroid_hz": 1154
+    },
+    "clip": {
+     "start": 0,
+     "end": 2.6,
+     "fade_out_ms": 500
+    }
+   },
+   {
+    "id": "oga/85-short-music-jingles/jingles_STEEL07.ogg",
+    "name": "새 소리 2 · 맑은 타악기 가락",
+    "title": "jingles_STEEL07.ogg",
+    "mp3": "level_up__r2_2.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/85-short-music-jingles",
+    "url": "https://opengameart.org/sites/default/files/jingleSounds_Kenney.zip",
+    "sha256": "206b5cb18870c1faa393047cb857eda28441b9682380c9eb5910119ea04c2ece",
+    "measure": {
+     "dur": 1.555,
+     "start_ms": 0.2,
+     "peak_dbtp": -2.3,
+     "rms_db": -17.0,
+     "loud_db": -10.7,
+     "centroid_hz": 1043
+    }
+   },
+   {
+    "id": "oga/win-jingle/WinFantasia.wav",
+    "name": "새 소리 3 · 환상풍 가락",
+    "title": "WinFantasia.wav",
+    "mp3": "level_up__r2_3.mp3",
+    "current": false,
+    "source": "opengameart.org",
+    "license": "CC0-1.0",
+    "page": "https://opengameart.org/content/win-jingle",
+    "url": "https://opengameart.org/sites/default/files/winjingle.zip",
+    "sha256": "82b37edf577a920982d6654bad7654fc9282445f4e75bf2ec235de823d4b2473",
+    "measure": {
+     "dur": 3.626,
+     "start_ms": 0.5,
+     "peak_dbtp": -2.7,
+     "rms_db": -17.0,
+     "loud_db": -12.6,
+     "centroid_hz": 1338
+    }
+   },
+   {
+    "id": "wave19-sfx-musical-instruments/sfx-mus-harp-glissando-up",
+    "name": "새 소리 4 · 하프가 쓸려 올라감",
+    "title": "Concert Harp Major Glissando Up",
+    "mp3": "level_up__r2_4.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/musical-harp-glissandos-lute-plucks-taiko-drums/#sfx-mus-harp-glissando-up",
+    "url": "https://openvfx.ai/assets/files/wave19-sfx-musical-instruments/sfx-mus-harp-glissando-up.wav",
+    "sha256": "743c022f1c6cbca7fc2cec4e34983d599dd7f97b326a20e8b0aa745b2ed53b46",
+    "measure": {
+     "dur": 1.619,
+     "start_ms": 1.1,
+     "peak_dbtp": -3.1,
+     "rms_db": -17.0,
+     "loud_db": -13.1,
+     "centroid_hz": 1064
+    }
+   },
+   {
+    "id": "wave17-sfx-musical-stingers/sfx-sting-magic-blessing-choir",
+    "name": "새 소리 5 · 축복의 합창",
+    "title": "Sting magic blessing choir",
+    "mp3": "level_up__r2_5.mp3",
+    "current": false,
+    "source": "openvfx.ai",
+    "license": "CC0-1.0",
+    "page": "https://openvfx.ai/assets/victory-fanfares-quest-chimes-boss-stingers/#sfx-sting-magic-blessing-choir",
+    "url": "https://openvfx.ai/assets/files/wave17-sfx-musical-stingers/sfx-sting-magic-blessing-choir.wav",
+    "sha256": "667c273bc8bd7425596d2196415a17662c56f6aaca2410f9e8a25d06980c86db",
+    "measure": {
+     "dur": 1.94,
+     "start_ms": 6.6,
+     "peak_dbtp": -3.7,
+     "rms_db": -17.0,
+     "loud_db": -12.4,
+     "centroid_hz": 629
+    }
+   }
+  ]
+ }
+]

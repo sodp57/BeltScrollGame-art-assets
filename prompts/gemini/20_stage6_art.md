@@ -1,4 +1,4 @@
-# 20. 스테이지 6 "마계의 문" 그림 — 배경 6장 · 용암 발판 4장 · 하늘 2장 · 소품 1장
+# 20. 스테이지 6 "마계의 문" 그림 — 배경 6장 · 용암 발판 4장 · 하늘 2장 · 소품 1장 · 용암 맵 오른쪽 끝 1장
 
 - 설계: 가로로 밀고 나가며 **땅(용암·붕괴)이 위협하는** 마지막 스테이지(게임 저장소 `art/story/stage6_design.md`).
 - **새 대화 하나**에서 아래 순서대로 한 장씩 보내 주세요. 첨부 넷: `refs/stage1_maps_ref.png`(화풍), `refs/stage_bg_layout_guide.png`(방 배치), `refs/stage6_wide_guide.png`(넓은 맵 배치), `refs/stage6_platform_guide.png`(발판 모양).
@@ -7,6 +7,7 @@
 - 하늘 자리를 초록(#00FF00)으로 받는 이유: 하늘과 구름을 따로 움직이고, 찢어진 하늘은 이미 있는 움직이는 이펙트를 넣기 위해서입니다.
 - 용암 맵은 점프로 건너는 맵이 될 예정이라 배경 판과 발판을 따로 받습니다. 발판 자리는 게임에서 정하므로 나중에 바꿀 수 있습니다.
 - **3·4·6번은 다시 받습니다(12/30, 발판이 너무 반듯해서).** 쓰던 대화에서 3번을 보낼 때 **새로 고친 `refs/stage6_platform_guide.png`를 같이 붙여 주세요.** 대화에 든 예전 그림을 또 따라 하면, 새 대화에 받은 그림 `01_bridge.png`(화풍용)와 새 안내 그림을 붙이고 3 → 4 → 6번 순서로 보내 주세요(3번에 규칙이 들어 있어 첫 메시지는 필요 없습니다). 파일 이름은 그대로입니다.
+- **지금 받을 것은 14번 하나입니다(12/30, 혼자 떠 있는 바위 문 대신 절벽에 파인 동굴로).** 규칙이 다 들어 있으니 **새 대화**에서 14번만 보내면 됩니다. 첨부 둘: `refs/stage6_end_now.png`(지금 화면), `refs/stage6_end_guide.png`(자리 안내).
 - 용암 빛·불씨·연기·파도·분출·낙석은 게임 이펙트로 덧그리니 그림에 없어야 합니다. 적·보스도 이 문서에서 만들지 않습니다.
 
 | 순서 | 파일 이름 | 내용 |
@@ -24,6 +25,7 @@
 | 11 | `11_sky.png` | 붉은 하늘(네 맵이 같이 씀) |
 | 12 | `12_clouds.png` | 구름 띠(네 맵이 같이 씀) |
 | 13 | `13_props.png` | 소품 4개(바위 문 · 분출 구멍 · 판자 · 부서진 구멍) |
+| 14 | `14_lava_end.png` | 용암 맵 오른쪽 끝(절벽·동굴 입구·땅이 한 덩어리, 나머지 초록) |
 
 받을 크기(화면 1.2배에도 바깥이 안 보이는 최소, 더 큰 것은 괜찮습니다):
 
@@ -31,6 +33,7 @@
 |---|---|---|
 | 1 · 2 · 9 · 11 · 12 (넓은 맵, 하늘) | 21:9 | 2304x978 |
 | 7 · 8 (방) | 16:9 | 1382x778 |
+| 14 (용암 맵 오른쪽 끝) | 16:9 | 1383x777 (권장 1920x1080 이상) |
 | 10 (보스방) | 4:3 | 1382x1037 |
 | 3 · 4 · 5 · 6 · 13 (조각) | 16:9 | 1920x1080 권장 |
 
@@ -173,6 +176,34 @@ each centered in its cell with wide green space around it, no overlap, no shadow
 - Bottom right: the same patch after it was smashed: the same outline and size, broken plank ends around a black hole.
 ```
 
+### 14번 (새 대화에서, 첨부 둘)
+```
+Image 14 - "Lava map, right end" (16:9, for example 1920x1080): one cut-out piece of scenery for a 2D pixel art beat 'em up, set in a hellish land
+of black rock and lava.
+Attached: (1) the current game screen of this spot, WITHOUT the new piece: match its pixel size, rock style, colors and viewing angle;
+(2) the position guide: follow its shapes and positions, but never copy its labels, white line, flat colors or straight polygon edges.
+
+Draw ONE single connected mass of rock, nothing else: a cliff, a cave mouth in its wall, and the ground in front of it. Percentages are of the image.
+- CLIFF: a tall natural rock wall. Its top starts near the upper right corner and comes down in uneven rocky steps to the ground at about 40% from the
+  left. It fills everything to the right edge. Same kind of rock as the big spire and boulders at the upper right of attachment 1: the same dark grey-brown
+  tones, the same size of rock shapes, the same light direction. Not blacker, not coarser. It is NOT a separate arch, gate, hut or pile of stones.
+- CAVE MOUTH: a dark, irregular natural hole worn INTO the cliff wall, centered at about 64% from the left, from about 44% down to about 69%, about 13%
+  wide. The wall around it is the same continuous cliff, only a little recessed. Inside is plain near-black. No door, no frame, no carving.
+- FOOT OF THE CLIFF, at about 69% from the top: the wall flows into the ground with an UNEVEN line: small fallen stones, rough steps and cracks lie close
+  against the wall. Never one straight horizontal line. In front of the cave mouth the way in is open, with no stones.
+- GROUND: seen from the same slight high angle as the platforms in attachment 1, with the same medium grey-brown cooled lava surface and a few thin cracks.
+  It starts as a rounded ragged tip at about 35% from the left, runs to the RIGHT EDGE and continues beyond it at full depth. Its top surface reaches from
+  the foot of the cliff down to about 89%. One level, evenly lit, plain and EMPTY: no rubble, rocks, bones or holes on it.
+- FRONT: below the ground a low face of broken natural rock with a ragged, uneven bottom edge, ending at about 96%. A strip of green stays below it.
+
+EVERYTHING ELSE is one single flat pure green #00FF00 with no shading and a hard pixel edge against the rock: the sky, the far hills, the castle, the other
+platform on the left and all the lava, also below the rock. The game adds them behind this piece. Do NOT draw any lava, sky or castle.
+
+Rules: true pixel art with HARD EDGES, every pixel a crisp square block of the same size on one grid, about 460 blocks across the image; flat color clusters,
+no anti-aliasing, no blur, no soft gradients, no noise, about 40 colors. Natural rock only: no bricks, no tiles, no straight edges.
+No glow, no orange light on the rock, no fire, no smoke, no characters, no text, no labels, no UI, no border. Never green inside the rock.
+```
+
 ### 다시 생성이 필요한 경우
 - 초록에 무늬·그림자가 있으면: `Same image, but every green area must be one single flat color, pure green #00FF00, with no shadow and no gradient.`
 - 초록 가장자리가 흐리거나 그림에 초록빛이 묻으면: `Same image, but with hard pixel edges against the green, and no green tint or green reflection on the art.`
@@ -185,3 +216,6 @@ each centered in its cell with wide green space around it, no overlap, no shadow
 - 발판이 또 벽돌 단처럼 반듯하면: `Same image, but as natural cooled lava rock: ragged irregular outlines, no bricks, no tiles, no rows of blocks, no straight edges.`
 - 발판끼리 모양이 비슷하면: `Same image, but give every rock a clearly different outline, different even as a black shape.`
 - 안내 그림의 글자나 선이 따라 나오면: `Same image, but remove all labels, text and guide lines.`
+- 14번 동굴이 또 따로 선 문처럼 보이면: `Same image, but the cave mouth must be a hole worn into the big cliff wall. The same rock wall continues without a break above it and on both sides, down to the ground. No arch, no separate stones around the hole.`
+- 14번 절벽 밑이 반듯한 선이면: `Same image, but break up the line where the cliff meets the ground: uneven, with small fallen stones and rough steps against the wall. Keep the walkable ground itself empty.`
+- 14번에 용암·하늘·성이 그려졌으면: `Same image, but replace the lava, the sky, the castle and everything else that is not the cliff or its ground with one flat pure green #00FF00.`
