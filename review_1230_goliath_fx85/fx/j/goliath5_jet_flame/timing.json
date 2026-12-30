@@ -1,0 +1,60 @@
+{
+ "animation": "goliath5_jet_flame",
+ "fps": 33.333333333333336,
+ "speed_fps": 33.333333333333336,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 510,
+ "frame_size": [
+  58,
+  94
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  36,
+  11
+ ],
+ "biggest_frame": 2,
+ "opaque_px": [
+  816,
+  1142,
+  1167,
+  911,
+  703,
+  732,
+  697,
+  733,
+  639,
+  693,
+  646,
+  656,
+  625,
+  674,
+  605,
+  597,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h",
+ "layer": "behind",
+ "recipe": "tools/goliath_jet_fx.py",
+ "note": "with dive f00, BEHIND the body and MOVING with it (same y as enemy.sprite), 480 ms + one empty frame. Nozzles switch with the body at 120 ms"
+}

@@ -1,0 +1,56 @@
+{
+ "animation": "goliath5_roar_wave",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 650.0,
+ "frame_size": [
+  292,
+  226
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  146,
+  180
+ ],
+ "frame_centre_from_origin_east": [
+  0.0,
+  -67.0
+ ],
+ "biggest_frame": 5,
+ "opaque_px": [
+  297,
+  587,
+  609,
+  1133,
+  1358,
+  1762,
+  1452,
+  1557,
+  982,
+  1067,
+  614,
+  602,
+  0
+ ],
+ "scale": 3,
+ "facing": "east (flip_h + negate x offsets for west)",
+ "layer": "front",
+ "recipe": "tools/goliath_v5_body_fx.py",
+ "note": "roar_fx once at the FEET at the shout (roar f04 = 560 ms). Rings centred 94 up (new mouth), floor ring to the stun radius 140 native. Symmetric, not flipped | body scale 0.85: body-relative numbers in this note are x0.85"
+}

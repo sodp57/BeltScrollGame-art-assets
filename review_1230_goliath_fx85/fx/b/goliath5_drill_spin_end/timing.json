@@ -1,0 +1,36 @@
+{
+ "animation": "goliath5_drill_spin_end",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 250,
+ "frame_size": [
+  44,
+  48
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  -6,
+  63
+ ],
+ "biggest_frame": 0,
+ "opaque_px": [
+  83,
+  64,
+  40,
+  22,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h",
+ "layer": "behind",
+ "recipe": "tools/goliath_v5_body_fx.py",
+ "note": "once when the charge stops, 200 ms + one empty frame, BEHIND the body at the stop position, replaces deleting charge_aura_fx | body scale 0.85: body-relative numbers in this note are x0.85"
+}

@@ -1,0 +1,44 @@
+{
+ "animation": "goliath5_jet_ready",
+ "fps": 26.666666666666668,
+ "speed_fps": 26.666666666666668,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 338,
+ "frame_size": [
+  72,
+  26
+ ],
+ "origin": "floor",
+ "origin_in_frame": [
+  57,
+  16
+ ],
+ "biggest_frame": 5,
+ "opaque_px": [
+  156,
+  292,
+  328,
+  322,
+  391,
+  404,
+  315,
+  227,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h",
+ "layer": "behind",
+ "recipe": "tools/goliath_jet_fx.py",
+ "note": "with dive_ready f00, BEHIND the body, 300 ms + one empty frame. Steam, then embers gather at the opened boot nozzles from 112 ms (dive_ready f01 = 130 ms)"
+}
