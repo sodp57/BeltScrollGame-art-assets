@@ -1,0 +1,62 @@
+{
+ "animation": "vent_burst",
+ "fps": 30,
+ "speed_fps": 30.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 666.7,
+ "frame_size": [
+  112,
+  124
+ ],
+ "origin_in_frame": [
+  56,
+  112
+ ],
+ "opaque_px": [
+  249,
+  1256,
+  1600,
+  1969,
+  2470,
+  2830,
+  2779,
+  2864,
+  3287,
+  3473,
+  3273,
+  3140,
+  3082,
+  2899,
+  2801,
+  2082,
+  1402,
+  675,
+  253,
+  0
+ ],
+ "scale": 3,
+ "recipe": "art-assets review_1230_vent_pillar/src/pillar.py",
+ "note": "FloorVent eruption; origin = vent centre on the floor; hit ~f02-f12"
+}
