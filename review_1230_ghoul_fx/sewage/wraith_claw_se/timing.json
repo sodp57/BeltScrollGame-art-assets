@@ -1,0 +1,56 @@
+{
+ "animation": "wraith_claw_se",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  3,
+  3,
+  3,
+  5,
+  5,
+  5,
+  3,
+  3,
+  4,
+  4,
+  4,
+  5,
+  5
+ ],
+ "duration_ms": 866.7,
+ "frame_size": [
+  192,
+  160
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  96,
+  148
+ ],
+ "frame_centre_from_origin_east": [
+  0.0,
+  -68.0
+ ],
+ "biggest_frame": 7,
+ "opaque_px": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  572,
+  538,
+  303,
+  169,
+  119,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "layer": "front",
+ "recipe": "tools/ghoul_v2_fx.py",
+ "note": "SYNCED to the new wraith attack (13 frames)"
+}
