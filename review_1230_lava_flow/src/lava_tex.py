@@ -5,7 +5,9 @@ import numpy as np, json
 from PIL import Image
 from scipy.ndimage import label
 O='C:/temp/lavafx/tex/'; N='C:/GameDev/BeltScrollGame-art-assets/review_1230_stage6_art/native/'
-Y0,Y1,HZ,NEAR=213,329,100,2000
+import sys
+WIDE='wide' in sys.argv      # 768칸보다 넓은 맵: 지평선을 멀리 → 양 끝 껍질이 덜 누움
+Y0,Y1,HZ,NEAR=213,329,(0 if WIDE else 100),2000
 PAL=['1c1010','311411','3f1813','4e1c14','552319','622215','752313','8d2610','a1280d','b22f0d','c3380f','cb3d10','d54311','db4512','e05415','e76219','f08a24','ffc04a']
 pal=np.array([[int(h[i:i+2],16) for i in(0,2,4)] for h in PAL],np.uint8)
 ys=np.arange(Y0,Y1); s=(ys-HZ)/(Y1-1-HZ); L=np.round(NEAR*s).astype(int)
@@ -18,7 +20,7 @@ def noise(X,Z,px,k):                    # X 주기 px(정수)
     return (a(0,0)*(1-f)+a(1,0)*f)*(1-g)+(a(0,1)*(1-f)+a(1,1)*f)*g
 def fbm(U,Z,px,fz,k): return sum(noise(U*px*2**o,Z*fz*2**o,px*2**o,k+o)*w for o,w in((0,.5),(1,.3),(2,.2)))
 def build():
-    W=L.max(); x=np.arange(W)[None,:].repeat(len(ys),0); U=(x+.5)/L[:,None]; S=s[:,None].repeat(W,1); Z=9.0/S; Yv=ys[:,None].repeat(W,1)
+    W=L.max(); x=np.arange(W)[None,:].repeat(len(ys),0); U=(x+.5)/L[:,None]; S=s[:,None].repeat(W,1); Z=(12.93 if WIDE else 9.0)/S; Yv=ys[:,None].repeat(W,1)
     # 녹은 용암: 가로로 긴 결 둘(속도가 달라 겹치며 일렁임)
     A=fbm(U,Yv/1.0,46,.30,1); B=fbm(U,Yv/1.0,60,.42,9)
     # 껍질: 보로노이 판 + 금
@@ -58,8 +60,8 @@ def lava_mask(n):
         lb,k=label(m); m=lb==np.argmax(np.bincount(lb.ravel())[1:])+1
     return m
 if __name__=='__main__':
-    Image.fromarray(build()).save(O+'flow.png'); Image.fromarray(pal[None]).save(O+'pal.png')
-    r=np.zeros((len(L),1,3),np.uint8); r[:,0,0]=L//256; r[:,0,1]=L%256; Image.fromarray(r).save(O+'rows.png')
+    sfx='_wide' if WIDE else ''; Image.fromarray(build()).save(O+f'flow{sfx}.png'); Image.fromarray(pal[None]).save(O+'pal.png')
+    r=np.zeros((len(L),1,3),np.uint8); r[:,0,0]=L//256; r[:,0,1]=L%256; Image.fromarray(r).save(O+f'rows{sfx}.png')
     for n in('lava','bridge'):
         m=lava_mask(n); d=np.where(m,np.clip(np.arange(329)[:,None]-m.argmax(0),0,255),0); Image.fromarray(np.stack([m*255,d,m*0],-1).astype(np.uint8)).save(O+n+'_mask.png'); w=np.where(m.any(0))[0]; print(n,m.sum(),'x',w.min(),w.max(),'top',m.argmax(0)[w].min(),m.argmax(0)[w].max())
     print('L',L.min(),L.max())

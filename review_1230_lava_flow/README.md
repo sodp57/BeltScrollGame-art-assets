@@ -16,6 +16,23 @@
 - 발판 밑선·물가: 16장 반복(1초 8장). 용암이 돌을 0~2칸 핥아 반듯한 밑선을 가림. 거품: 12장 한 번, 둥근 물결 없음.
 - 새 발판 그림이 오면 `lava_edge.py`의 `rim()`이 그림 밑선을 읽어 다시 만듦(아래 끝에서 8~10칸 안쪽 밑선에만 붙으니 모양이 크게 다르면 이 값 확인).
 
-설치할 때 필요한 것: 새 셰이더 1개(`src/lava_flow.gdshader`, 개발의 `stage_warmup.gd` 목록에 추가), `tex/`의 재료, 시간·테두리·거품을 돌리는 스크립트(지금은 미리보기 `prev_lava.gd` 안에만 있음). 가라앉는 발판은 테두리를 용암 높이에 두고 발판만 내려가게 해야 함(미확인). 게임 프레임 시간은 아직 안 쟀음.
+## 게임용 묶음 (B안 확정, QA 50) = `game/` — BSG에는 아직 없음
 
-도구: `src/lava_tex.py` → `lava_edge.py` → `shoot.sh <이름> <lL|lR|b> <속도> <장 수>`. `lava_sim.py`는 숫자 확인용.
+확인 영상 `game_check.mp4`(돌이 가라앉았다 떠오름, 바위가 떠내려감, 튐 셋), `still/wide_right.png`(1536칸 오른쪽).
+
+| 넣는 것 | BSG 자리 |
+|---|---|
+| `game/lava_flow/` (스크립트 1·셰이더 3·그림 11) | `art_preview/maps/stage6/lava_flow/` |
+| `game/vfx/lava_splash_l`(적) · `lava_splash`(플레이어) · `lava_splash_s`(떨어진 물건) | `art_preview/vfx/` (`fx_install.py`) |
+| `game/vfx/s6_sky_rift` (보라 틈만, 투명 319x99, 24장 반복) | 같음 |
+
+**씬에 놓기(아트)**: `Maps/MapLava`에서 `Bg` 바로 다음에 Node2D `LavaFlow`, 스크립트 `lava_flow.gd`. 배경이 판 둘이면 `more_bg_paths = [../Bg2]`(둘째 판은 `flip_h`), 1536칸 한 장이면 비움. 폭은 저절로 잼. 물가 가림판만 거울이고 흐름은 맵 전체에서 왼쪽 한 방향.
+**발판**: Sprite2D를 그룹 `lava_platform`에 넣으면 끝. 그림 알파에서 밑선을 읽으므로 그림이 바뀌어도 다시 만들 것이 없음. 발판 z는 배경(-10)보다 위.
+**움직이기(개발)**: 떠내려가는 바위 = 그림을 옆으로. 가라앉는 돌 = 그림을 아래로(3px 단위) → 테두리는 용암 높이에 남고 잠긴 부분은 안 그려짐. 처음 붙을 때 높이를 떠 있는 높이로 봄(다르면 meta `lava_rest_y`). 돌 그림에 다른 material을 넣으면 잘라 내기가 빠짐.
+**튐(개발)**: `ImpactFx.spawn(부모, 용암 표면 자리, &"lava_splash_l", false, false)`. 기준점 = 용암 표면.
+**인스펙터**: `speed` 20 · `bubbles_per_10s` 5(한 번에 둘까지, 화면 안만) · `rim_enabled` · `shore_enabled`. 맵이 꺼지면 같이 멈춤(꺼진 동안 0에서 안 움직임을 확인). 게임 난수는 안 씀.
+**워밍업(개발)**: `lava_flow.gdshader` · `lava_rim.gdshader` · `lava_clip.gdshader` 셋.
+**숫자**: 프레임 시간 켬 2.71ms / 끔 2.07ms(중앙값, 같은 실행에서 60장마다 번갈아, 768칸 맵·발판 5개, 다른 세션이 돌던 PC). 넓은 맵 네 자리 모두 왼쪽으로 1초 42~48px. 1536칸에서는 원근을 약하게 한 재료(`*_wide`)를 저절로 씀.
+**아직**: 시험은 옛 사본(`C:/temp/bsg_leaf`)에서 함 → 지금 BSG와 실제 배치에서 다시 볼 것. flip_h 발판, 다리 밑(QA 51, `dim`·`row0`)은 이 스크립트로는 안 돌려 봄.
+
+도구: `src/lava_tex.py [wide]` → `pack.py`(묶음) · `splash.py`(튐) · `rift.py`(보라 틈) · `check.sh`(게임용 묶음 시험). 시안 때 것: `lava_edge.py` → `shoot.sh <이름> <lL|lR|b> <속도> <장 수>`. `lava_sim.py`는 숫자 확인용.

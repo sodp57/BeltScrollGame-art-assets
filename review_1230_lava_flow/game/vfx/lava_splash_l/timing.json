@@ -1,0 +1,50 @@
+{
+ "animation": "lava_splash_l",
+ "fps": 20,
+ "speed_fps": 20.0,
+ "loop": false,
+ "durations": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "duration_ms": 700,
+ "frame_size": [
+  104,
+  72
+ ],
+ "origin_in_frame": [
+  52,
+  60
+ ],
+ "opaque_px": [
+  191,
+  496,
+  771,
+  1007,
+  1067,
+  891,
+  695,
+  475,
+  536,
+  647,
+  333,
+  213,
+  102,
+  0
+ ],
+ "scale": 3,
+ "recipe": "art-assets review_1230_lava_flow/src/splash.py",
+ "note": "falling into lava; origin = lava surface point"
+}
