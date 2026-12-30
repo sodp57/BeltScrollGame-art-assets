@@ -1,0 +1,39 @@
+{
+ "animation": "demon_knock",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "duration_ms": 950.0,
+ "frame_size": [
+  280,
+  110
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  140,
+  88
+ ],
+ "recipe": "fx2.py",
+ "note": "demon_knock"
+}

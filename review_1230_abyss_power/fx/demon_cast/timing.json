@@ -1,0 +1,43 @@
+{
+ "animation": "demon_cast",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "duration_ms": 1150.0,
+ "frame_size": [
+  256,
+  200
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  128,
+  188
+ ],
+ "recipe": "fx2.py",
+ "note": "demon_cast"
+}
