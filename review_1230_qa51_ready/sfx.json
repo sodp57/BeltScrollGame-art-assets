@@ -1,0 +1,408 @@
+{
+ "new": [
+  {
+   "folder": "lava_splash",
+   "file": "lava_splash_1.ogg",
+   "source": "review_1230_lava_sfx/lava_splash_1",
+   "loop": false,
+   "note": "",
+   "dur": 1.003,
+   "start_ms": 0.1,
+   "peak_dbtp": -3.3,
+   "rms_db": -21.1,
+   "loud_db": -11.1,
+   "centroid_hz": 6080
+  },
+  {
+   "folder": "lava_ambience",
+   "file": "lava_ambience_1.ogg",
+   "source": "wave23-sfx-arcane-alchemy-potions/sfx-al23-boiling-vat-froth-loop",
+   "loop": true,
+   "note": "",
+   "dur": 4.0,
+   "start_ms": 0.0,
+   "peak_dbtp": -13.0,
+   "rms_db": -27.0,
+   "loud_db": -22.2,
+   "centroid_hz": 975,
+   "seam_jump_vs_p99": 0.62,
+   "seam_rms": [
+    -23.9,
+    -31.5,
+    -24.2,
+    -26.9,
+    -26.3,
+    -27.3,
+    -23.4,
+    -25.1,
+    -25.4,
+    -28.8
+   ],
+   "len_diff": 0,
+   "jump_before_ogg": 0.39,
+   "jump_db": -45.5
+  },
+  {
+   "folder": "lava_stone",
+   "file": "lava_stone_1.ogg",
+   "source": "wave15-sfx-mechanisms/sfx-mch-stone-slab-slide",
+   "loop": false,
+   "note": "",
+   "dur": 1.672,
+   "start_ms": 8.2,
+   "peak_dbtp": -4.5,
+   "rms_db": -17.1,
+   "loud_db": -14.0,
+   "centroid_hz": 1428
+  },
+  {
+   "folder": "lava_raft",
+   "file": "lava_raft_1.ogg",
+   "source": "wave15-sfx-mechanisms/sfx-mch-boulder-release-rumble",
+   "loop": false,
+   "note": "",
+   "dur": 1.573,
+   "start_ms": 2.4,
+   "peak_dbtp": -3.0,
+   "rms_db": -18.0,
+   "loud_db": -13.0,
+   "centroid_hz": 2328
+  },
+  {
+   "folder": "lava_rescue",
+   "file": "lava_rescue_1.ogg",
+   "source": "wave19-sfx-arcane-runes-rituals/sfx-rune-barrier-shimmer-up",
+   "loop": false,
+   "note": "",
+   "dur": 1.375,
+   "start_ms": 0.5,
+   "peak_dbtp": -6.7,
+   "rms_db": -21.4,
+   "loud_db": -13.9,
+   "centroid_hz": 5670
+  },
+  {
+   "folder": "lava_rescue_end",
+   "file": "lava_rescue_end_1.ogg",
+   "source": "wave15-sfx-magic-spells/sfx-spell-heal-cleanse-wave",
+   "loop": false,
+   "note": "",
+   "dur": 1.134,
+   "start_ms": 3.9,
+   "peak_dbtp": -7.7,
+   "rms_db": -19.6,
+   "loud_db": -14.9,
+   "centroid_hz": 3300
+  },
+  {
+   "folder": "corridor_collapse",
+   "file": "corridor_collapse_1.ogg",
+   "source": "wave15-sfx-explosions/sfx-boom-building-collapse-roar",
+   "loop": false,
+   "note": "",
+   "dur": 2.441,
+   "start_ms": 0.7,
+   "peak_dbtp": -3.8,
+   "rms_db": -20.0,
+   "loud_db": -8.9,
+   "centroid_hz": 2816
+  },
+  {
+   "folder": "vent_burst",
+   "file": "vent_burst_1.ogg",
+   "source": "wave15-sfx-explosions/sfx-boom-gas-tank-eruption",
+   "loop": false,
+   "note": "",
+   "dur": 2.039,
+   "start_ms": 0.7,
+   "peak_dbtp": -5.5,
+   "rms_db": -21.9,
+   "loud_db": -10.9,
+   "centroid_hz": 3789
+  },
+  {
+   "folder": "plank_break",
+   "file": "plank_break_1.ogg",
+   "source": "h7-sfx-pirate-maritime-naval/h7-nav-mast-splinter-crack",
+   "loop": false,
+   "note": "",
+   "dur": 0.823,
+   "start_ms": 1.1,
+   "peak_dbtp": -1.9,
+   "rms_db": -15.7,
+   "loud_db": -8.9,
+   "centroid_hz": 3399
+  },
+  {
+   "folder": "sky_rift",
+   "file": "sky_rift_1.ogg",
+   "source": "wave17-sfx-alchemy-portals/sfx-alch-void-rift-tear",
+   "loop": false,
+   "note": "",
+   "dur": 1.528,
+   "start_ms": 0.8,
+   "peak_dbtp": -5.5,
+   "rms_db": -18.9,
+   "loud_db": -12.9,
+   "centroid_hz": 3796
+  },
+  {
+   "folder": "sky_thunder",
+   "file": "sky_thunder_1.ogg",
+   "source": "wave23-sfx-weather-storms-blizzards/sfx-wb23-thunder-roll-valley",
+   "loop": false,
+   "note": "",
+   "dur": 1.892,
+   "start_ms": 1.1,
+   "peak_dbtp": -9.8,
+   "rms_db": -23.2,
+   "loud_db": -13.9,
+   "centroid_hz": 308
+  },
+  {
+   "folder": "throne_ambience",
+   "file": "throne_ambience_1.ogg",
+   "source": "wave19-sfx-horror-gore-bones/sfx-gore-eerie-drone-loop",
+   "loop": true,
+   "note": "",
+   "dur": 4.6,
+   "start_ms": 0.0,
+   "peak_dbtp": -16.6,
+   "rms_db": -27.0,
+   "loud_db": -22.2,
+   "centroid_hz": 185,
+   "seam_jump_vs_p99": 1.36,
+   "seam_rms": [
+    -24.6,
+    -24.8,
+    -24.7,
+    -24.8,
+    -25.6,
+    -24.6,
+    -24.3,
+    -23.9,
+    -23.3,
+    -23.8
+   ],
+   "len_diff": 0,
+   "jump_before_ogg": 0.58,
+   "jump_db": -56.0
+  },
+  {
+   "folder": "ruins_wind",
+   "file": "ruins_wind_1.ogg",
+   "source": "wave9-sfx-ambient-loops/amb-wind-alpine-howl-loop",
+   "loop": true,
+   "note": "",
+   "dur": 6.0,
+   "start_ms": 0.0,
+   "peak_dbtp": -11.0,
+   "rms_db": -27.2,
+   "loud_db": -21.6,
+   "centroid_hz": 2195,
+   "seam_jump_vs_p99": 0.03,
+   "seam_rms": [
+    -37.6,
+    -33.5,
+    -30.3,
+    -28.4,
+    -25.7,
+    -24.3,
+    -24.1,
+    -23.8,
+    -23.2,
+    -24.0
+   ],
+   "len_diff": 0,
+   "jump_before_ogg": 0.17,
+   "jump_db": -63.0
+  },
+  {
+   "folder": "ghost_wail",
+   "file": "ghost_wail_1.ogg",
+   "source": "wave15-sfx-horror-stingers/sfx-hor-ghost-breath-ear",
+   "loop": false,
+   "note": "",
+   "dur": 1.355,
+   "start_ms": 1.9,
+   "peak_dbtp": -4.8,
+   "rms_db": -21.0,
+   "loud_db": -13.2,
+   "centroid_hz": 2458
+  },
+  {
+   "folder": "boss_roar_undead",
+   "file": "boss_roar_undead_1.ogg",
+   "source": "wave21-sfx-dragon-monsters-roars/sfx-drg-lich-wyrm-wail",
+   "loop": false,
+   "note": "",
+   "dur": 1.81,
+   "start_ms": 7.7,
+   "peak_dbtp": -3.4,
+   "rms_db": -13.5,
+   "loud_db": -10.0,
+   "centroid_hz": 278
+  },
+  {
+   "folder": "magic_cast",
+   "file": "magic_cast_1.ogg",
+   "source": "wave9-sfx-magic-arcane/sfx-fireball-cast",
+   "loop": false,
+   "note": "",
+   "dur": 0.94,
+   "start_ms": 1.1,
+   "peak_dbtp": -4.8,
+   "rms_db": -17.9,
+   "loud_db": -11.9,
+   "centroid_hz": 5367
+  },
+  {
+   "folder": "status_slow_on",
+   "file": "status_slow_on_1.ogg",
+   "source": "wave15-sfx-magic-spells/sfx-spell-arcane-time-slow",
+   "loop": false,
+   "note": "",
+   "dur": 1.374,
+   "start_ms": 1.8,
+   "peak_dbtp": -7.9,
+   "rms_db": -19.2,
+   "loud_db": -15.9,
+   "centroid_hz": 349
+  },
+  {
+   "folder": "teleport",
+   "file": "teleport_1.ogg",
+   "source": "oga/teleport-spell/teleport.wav",
+   "loop": false,
+   "note": "",
+   "dur": 1.449,
+   "start_ms": 10.1,
+   "peak_dbtp": -3.1,
+   "rms_db": -19.1,
+   "loud_db": -12.0,
+   "centroid_hz": 2081
+  },
+  {
+   "folder": "howl",
+   "file": "howl_1.ogg",
+   "source": "oga/big-scary-troll-sounds/troll-roars_0.ogg#7.08",
+   "loop": false,
+   "note": "",
+   "dur": 1.648,
+   "start_ms": 0.3,
+   "peak_dbtp": -4.1,
+   "rms_db": -15.3,
+   "loud_db": -11.0,
+   "centroid_hz": 1270
+  },
+  {
+   "folder": "boss_roar",
+   "file": "boss_roar_1.ogg",
+   "source": "wave21-sfx-orchestral-braams-hits/sfx-orc-whoosh-braam-impact",
+   "loop": false,
+   "note": "",
+   "dur": 2.121,
+   "start_ms": 94.6,
+   "peak_dbtp": -1.7,
+   "rms_db": -18.1,
+   "loud_db": -9.0,
+   "centroid_hz": 2407
+  },
+  {
+   "folder": "enemy_death_human",
+   "file": "enemy_death_human_1.ogg",
+   "source": "oga/grunts-male-death-and-pain/death_pain_grunts.wav#27.57",
+   "loop": false,
+   "note": "",
+   "dur": 0.888,
+   "start_ms": 5.3,
+   "peak_dbtp": -2.0,
+   "rms_db": -15.3,
+   "loud_db": -10.9,
+   "centroid_hz": 2545
+  },
+  {
+   "folder": "enemy_death_monster",
+   "file": "enemy_death_monster_1.ogg",
+   "source": "oga/80-cc0-creture-sfx-2/die_03.ogg",
+   "loop": false,
+   "note": "피크 한도로 1.0dB 작음",
+   "dur": 0.539,
+   "start_ms": 16.7,
+   "peak_dbtp": -1.3,
+   "rms_db": -17.1,
+   "loud_db": -12.0,
+   "centroid_hz": 1577
+  },
+  {
+   "folder": "spell_thunder_strike",
+   "file": "spell_thunder_strike_1.ogg",
+   "source": "wave21-sfx-weather-storms-rain/sfx-stm-lightning-bolt-close",
+   "loop": false,
+   "note": "",
+   "dur": 2.134,
+   "start_ms": 0.7,
+   "peak_dbtp": -3.7,
+   "rms_db": -20.2,
+   "loud_db": -10.0,
+   "centroid_hz": 3130
+  },
+  {
+   "folder": "level_up",
+   "file": "level_up_1.ogg",
+   "source": "wave19-sfx-musical-instruments/sfx-mus-harp-glissando-up",
+   "loop": false,
+   "note": "피크 한도로 1.2dB 작음",
+   "dur": 1.61,
+   "start_ms": 1.1,
+   "peak_dbtp": -1.1,
+   "rms_db": -14.9,
+   "loud_db": -11.0,
+   "centroid_hz": 1057
+  }
+ ],
+ "keep": [
+  {
+   "folder": "lava_warn",
+   "file": "plinkfx_fire-crackle-1.ogg",
+   "remove": [
+    "plinkfx_fire-crackle-2.ogg"
+   ]
+  },
+  {
+   "folder": "lava_sweep",
+   "file": "plinkfx_flamethrower-3.ogg",
+   "remove": [
+    "plinkfx_flamethrower-1.ogg"
+   ]
+  },
+  {
+   "folder": "big_grunt",
+   "file": "big_grunt_b.ogg",
+   "remove": [
+    "big_grunt_a.ogg"
+   ]
+  },
+  {
+   "folder": "status_freeze_on",
+   "file": "status_freeze_on_1.ogg",
+   "remove": [
+    "status_freeze_on_2.ogg",
+    "status_freeze_on_3.ogg"
+   ]
+  },
+  {
+   "folder": "status_freeze_off",
+   "file": "status_freeze_off_1.ogg",
+   "remove": [
+    "status_freeze_off_2.ogg",
+    "status_freeze_off_3.ogg"
+   ]
+  },
+  {
+   "folder": "spell_meteor_strike",
+   "file": "plinkfx_explosion-big-3.ogg",
+   "remove": []
+  }
+ ]
+}
