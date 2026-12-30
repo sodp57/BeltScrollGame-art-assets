@@ -23,3 +23,5 @@
 1. 그림: `review_1230_stage6_art`의 `native/bridge·den384`, `native2/under·corridor·throne` → `s6_<이름>_bg.png`, `native2/plank·hole·vent` → `props/`.
 2. 생성기: 그때의 `make_stage6.py`가 지금 씬과 차이 0인지 먼저 보고(개발이 QA 51에서 씬 값을 넣었으면 생성기에 먼저 반영) `tools/patch.py`를 적용. 문장이 안 맞으면 멈추게 되어 있음.
 3. 새 배경 목록(`stage6_background_objects.tres`)도 같이 만든다.
+
+추가(12/30, 개발 ③ 뒤): `patch.py`가 QA 51 ③의 생성기에 그대로 적용됨. 옛 하늘에 붙어 있던 천둥 소리는 새 하늘 틈 12번 장(번개)으로 옮김. 이 소리 값으로 게임을 돌려 본 것은 아님.

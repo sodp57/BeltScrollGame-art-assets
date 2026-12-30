@@ -45,7 +45,7 @@ CLOUD_Y = {"MapThrone": 118}
         if name not in SKY_MAPS:
             continue
         rng = (x0, x0 + nw * S); n = (nw + 383) // 384 + 2
-        objs.append(dict(animation="s6_sky_rift", z=-12, pos=(x0 + RIFT[name][0] * S, RIFT[name][1] * S), rng=rng, offset="0.5, 0.5"))
+        objs.append(dict(animation="s6_sky_rift", z=-12, pos=(x0 + RIFT[name][0] * S, RIFT[name][1] * S), rng=rng, extra=['sfx_folder = "sky_thunder"', "sfx_frame = 12"], offset="0.5, 0.5"))
         for k in range(n):
             objs.append(dict(animation="clouds", z=-11, pos=(x0 - 1152 + 1152 * k, CLOUD_Y.get(name, 123) * S), rng=rng, frames="4", kind=1,
                              extra=["speed = 9.0", "parallax = 1.0", "wrap_min_x = %d.0" % (x0 - 1152), "wrap_max_x = %d.0" % (x0 - 1152 + 1152 * n)]))
