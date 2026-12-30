@@ -2,8 +2,8 @@
 import random
 from kmove import *
 bot=lambda n,a:max(y for _,y in LO.rot(n,round(a/3)*3%360))
-HM={n:v for n,v in pose()[0]}
-ORD=[n for n,_ in pose()[0]]
+HM={n:v for n,v in pose()[0] if n!='*'}
+ORD=[n for n,_ in pose()[0] if n!='*']
 # 무더기: 중심 x, 바닥 줄, 각도 — 아래 = 다리·천, 가운데 = 흉갑, 앞 = 투구·칼
 REST=dict(e_fsh=(133,144,78),e_ffo=(141,146,10),e_fth=(76,143,-70),e_fup=(125,143,70),e_ffa=(74,149,80),e_fpa=(130,140,25),e_cape=(84,146,72),e_hip=(113,146,-82),e_skirt=(121,147,-70),
  e_torso=(103,143,-16),e_nth=(112,148,84),e_nsh=(90,148,-84),e_nfo=(86,151,0),e_uarm=(68,147,60),e_paul=(80,144,-24),e_head=(131,150,62),e_farm=(66,151,82),e_sword=(72,151,-3))

@@ -202,7 +202,9 @@ KbcdefecK
 KabcdedbK
 .KabbccK.
 ..KKKKK..''',115,95))
-add('e_fup',art(FU,115,99)); add('e_ffa',art(FF,115,107))
+_pr=lambda x,y:(x-118)*.69+(y-102)*.72
+_fa=lambda x,y:101<=y<=118 and x>=118 and not(y<=104 and x<=118) and abs(-(x-118)*.72+(y-102)*.69)<=6.6 and (y<109 or x>=119)
+add('e_fup',px(lambda x,y:_fa(x,y) and _pr(x,y)<=11)); add('e_ffa',px(lambda x,y:_fa(x,y) and _pr(x,y)>=7.5))
 # ── 칼(눕혀 그림, 손 = (0,0))
 def sword():
     o={}
@@ -226,6 +228,26 @@ add('e_sword',sword()); C['e_sword']=(0.,0.); LL['e_sword']=sword()
 J=dict(hip=(107,116),waist=(108,113),neck=(111,100),sh=(96,95),fsh=(118,102),nh=(101,119),fh=(112,118),cape=(97,115))
 A1,A2,B1,B2=12,15,9,9; N1,N2,F1,F2=12,14,11,10.5
 DEF=dict(p=(0,0),pa=0,ta=0,ha=0,u=112,f=68,s=26,fu=52,ff=52,n=(96,143),na=0,fr=(117,137),fa=0,h='e_head',nk=1,fk=1,top=0,c=14,k=0,hp=(0,0),pr=.45)
+def cap(p0,p1,r0,r1,st='mail',far=0): return '*',(p0,p1,r0,r1,st,far)
+def paint(px_,v):
+    (x0,y0),(x1,y1),r0,r1,st,far=v; D=math.hypot(x1-x0,y1-y0) or .01; ux,uy=(x1-x0)/D,(y1-y0)/D; R=max(r0,r1)+1.5
+    for y in range(int(min(y0,y1)-R),int(max(y0,y1)+R)+1):
+        for x in range(int(min(x0,x1)-R),int(max(x0,x1)+R)+1):
+            t=(x-x0)*ux+(y-y0)*uy; k=max(0,min(D,t)); r=r0+(r1-r0)*k/D; ex,ey=x-x0-ux*k,y-y0-uy*k; d=math.hypot(ex,ey)
+            if d>r+.5: continue
+            if d>r-.55: px_[x,y]=K; continue
+            c=(x-x0)*-uy+(y-y0)*ux; lit=(-ex-ey)/max(r,1)      # 왼쪽 위에서 빛
+            if st=='bone':     # 갑옷 틈의 뼈: 가운데 뼈, 위아래로 갑옷 단
+                s_=t-D/2
+                if abs(s_)<=1.1 and abs(c)<=r-1.2: q='B' if s_<=0 and not far else 'N'
+                elif abs(s_)<=1.1: q='a'
+                else: q='f' if lit>.3 else 'e' if lit>-.4 else 'c'
+            else:              # 겹친 판: 두 줄마다 밝은 단과 그늘
+                q=('e' if lit>.35 else 'd' if lit>-.35 else 'b') if int(t+40)%3 else ('b' if lit>-.2 else 'a')
+            if far: q={'f':'d','e':'c','d':'b','c':'a','b':'a'}.get(q,q)
+            px_[x,y]=PAL[q]
+def band(o,a,r,far=0,h=2.6): return cap((o[0]-h*math.cos(math.radians(a)),o[1]-h*math.sin(math.radians(a))),(o[0]+h*math.cos(math.radians(a)),o[1]+h*math.sin(math.radians(a))),r,r,'bone',far)
+def mid(a,b): return a+((b-a+180)%360-180)/2
 def limb(n,p,a0,pt,a): 
     d=a-a0; v=R2((C[n][0]-p[0],C[n][1]-p[1]),d); return n,(pt[0]+v[0],pt[1]+v[1],d)
 def pose(**q):
@@ -235,30 +257,41 @@ def pose(**q):
     Wt=at('waist','hip',Hp,q['pa']); t=q['ta']; sh,fsh,neck,cp=(at(j,'waist',Wt,t) for j in('sh','fsh','neck','cape'))
     cp=at('cape','hip',Hp,q['pa'])
     B.append(limb('e_cape',(94,115),90,cp,90+q['c']))
-    fe=fp(fsh,q['fu'],B1); B+=[limb('e_fup',(119,101),90,fsh,q['fu']),limb('e_ffa',(119,109),90,fe,q['ff'])]
-    fh=at('fh','hip',Hp,q['pa']); q['fr']=reach(fh,q['fr'],F1+F2-.4); a1,k,a2=ik(fh,q['fr'],F1,F2,q['fk']); af=a1
-    B+=[limb('e_ffo',(116,137),0,q['fr'],q['fa']),limb('e_fsh',(116.5,127),90,k,a2),limb('e_fth',(112.5,117),90,fh,a1)]
+    fe=fp(fsh,q['fu'],B1); B+=[cap(fsh,fe,3.6,3.2,far=1),limb('e_fup',(118,102),46,fsh,q['fu']),limb('e_ffa',(124.2,108.5),46,fe,q['ff'])]
+    B.append(cap(Wt,(Hp[0]+1,Hp[1]+5),6.5,7)); fh=at('fh','hip',Hp,q['pa']); q['fr']=reach(fh,q['fr'],F1+F2-.4); a1,k,a2=ik(fh,q['fr'],F1,F2,q['fk']); af=a1
+    B+=[limb('e_ffo',(116,137),0,q['fr'],q['fa']),cap(fh,k,5,4.2,far=1),limb('e_fsh',(116.5,127),90,k,a2),limb('e_fth',(112.5,117),90,fh,a1),band(fp(k,a1,-2.5),a1,3.4,1)]
     nh=at('nh','hip',Hp,q['pa']); q['n']=reach(nh,q['n'],N1+N2-.3); a1,k,a2=ik(nh,q['n'],N1,N2,q['nk']); an=a1
-    B+=[limb('e_nfo',(95,143),0,q['n'],q['na']),limb('e_nth',(100.5,118),90,nh,a1),limb('e_nsh',(96.5,130),90,k,a2)]
-    B.append(limb('e_fpa',(118.5,98.5),0,fsh,t+(q['fu']-52)*.3)); B.append(limb('e_hip',(107,116),0,Hp,q['pa']+q['k'])); sw=max(-34,min(34,q['k']+.45*((an-90+180)%360-180+(af-90+180)%360-180)/2)); B.append(limb('e_skirt',(107.5,117),0,at('waist','hip',Hp,q['pa']) if 0 else (Hp[0]+.5,Hp[1]+1),q['pa']*.6+sw)); B.append(limb('e_torso',J['waist'],0,Wt,t))
+    B+=[limb('e_nfo',(95,143),0,q['n'],q['na']),cap(nh,k,5.4,4.4),limb('e_nth',(100.5,118),90,nh,a1),limb('e_nsh',(96.5,130),90,k,a2),band(fp(k,a1,-2.5),a1,3.6)]
+    B.append(limb('e_fpa',(118.5,98.5),0,fsh,t+(q['fu']-52)*.3)); B.append(limb('e_hip',(107,116),0,Hp,q['pa']+q['k'])); sw=max(-34,min(34,q['k']+.45*((an-90+180)%360-180+(af-90+180)%360-180)/2)); B.append(limb('e_skirt',(107.5,117),0,at('waist','hip',Hp,q['pa']) if 0 else (Hp[0]+.5,Hp[1]+1),q['pa']*.6+sw)); B.append(cap(at('sh','waist',Wt,t) if 0 else (sh[0]+5*math.cos(math.radians(t)),sh[1]+4+5*math.sin(math.radians(t))),(Wt[0]-4,Wt[1]-2),4.2,3.4)); B.append(limb('e_torso',J['waist'],0,Wt,t))
     e=fp(sh,q['u'],A1); h=fp(e,q['f'],A2)
     m=math.degrees(math.asin(max(-1,min(1,(148-h[1])/46)))); q['s']=min(q['s'],m) if 0<q['s']<=90 else q['s']
     hx,hy=q['hp']; hh=limb(q['h'],J['neck'],0,(neck[0]+hx,neck[1]+hy),q['ha'])
-    arm=[limb('e_uarm',(96,96),90,sh,q['u']),('e_sword',(h[0],h[1],q['s'])),limb('e_farm',(91,110.5),90,e,q['f'])]
+    arm=[cap(sh,e,5,4.4),limb('e_uarm',(96,96),90,sh,q['u']),('e_sword',(h[0],h[1],q['s'])),limb('e_farm',(91,110.5),90,e,q['f']),band(fp(e,mid(q['u'],q['f']),0),mid(q['u'],q['f']),3.5,h=2)]
     up=(1-math.sin(math.radians(q['u'])))/2; du=((q['u']-DEF['u']-t)+180)%360-180; ang_=t+max(-75,min(75,du*(q['pr']+.15*up)))   # 팔을 들면 갑옷도 따라 올라가고 기욺
-    pa=limb('e_paul',(96,94),0,(sh[0]+5*up,sh[1]-4*up),ang_)
+    pa=limb('e_paul',(96,94),0,(sh[0]+4*up,sh[1]-6*up),ang_)
     B+= [hh]+arm+[pa] if not q['top'] else arm+[pa,hh]
     q['hand']=h; q['tip']=fp(h,q['s'],46); return B,q
 FLOOR=150
 def draw(B):
     px_={}
-    for n,(x,y,a) in B:
+    for n,v in B:
+        if n=='*': paint(px_,v); continue
+        x,y,a=v
         X,Y=round(x),round(y); st=3
         for (dx,dy),c in LO.rot(n,round(a/st)*st%360).items(): px_[X+dx,Y+dy]=c
     up=max(0,max(y for _,y in px_)-FLOOR); im=Image.new('RGBA',(W,H)); p=im.load()   # 누운 몸은 바닥 줄에 얹음
     for (x,y),c in px_.items():
         if 0<=x<W and 0<=y-up<H: p[x,y-up]=c
-    return im
+    return holes(im)
+def holes(im,lim=25):   # 몸 안에 배경이 비치는 작은 칸을 그늘로 메움
+    import numpy as np; from scipy import ndimage as nd
+    a=np.array(im); L,n=nd.label(a[...,3]==0); z=nd.sum(a[...,3]==0,L,range(1,n+1))
+    for i,v in enumerate(z):
+        if v<=lim: m=L==i+1; a[m]=PAL['a']
+    L,n=nd.label(a[...,3]>0,np.ones((3,3))); z=nd.sum(a[...,3]>0,L,range(1,n+1))
+    for i,v in enumerate(z):
+        if v<=8: a[L==i+1]=0
+    return Image.fromarray(a)
 def frame(**q): B,r=pose(**q); return draw(B),r
 if __name__=='__main__':
     sys.path.insert(0,'C:/temp/fix0'); from grid import grid
