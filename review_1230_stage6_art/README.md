@@ -16,3 +16,7 @@
 윗면만 1.3배 밝게(평균 약 66 → 86), 앞면은 약 40% 줄임. 초록 0, 배율 3, 왼쪽 위 기준.
 `rocks.json`: 조각마다 `size` · `walk`(걷는 띠 제안 [x, 위, 아래] 9점, 그림보다 안쪽) · `back`/`lip`/`bottom`(세로줄마다 뒤 끝 / 윗면 앞 끝 / 그림 밑 끝, y). 단위는 모두 원본 px.
 `_walk_check.png` = 하늘색 선이 걷는 띠. 화면 `shots/v2_lL.png`·`v2_lR.png`(발판 자리는 임시).
+
+## 용암 맵 배치 계획 = `lava_plan.png`, `rocks_v2/plan.json` (총괄 확인 전)
+폭 1536칸(배경을 거울로 이어 두 배). `plan.json`의 `order` = [조각, x, y, kind 0 단단함·1 돌·2 바위], 원본 px, 그림 왼쪽 위. `drift` = 바위가 가는 거리(칸).
+`rocks.json`의 `walk`는 좌우 끝을 그림 끝에서 5칸 안쪽까지 넓혔고, 돌(`sink384_*`)도 들어감. `_walk_check.png`는 넓히기 전 띠.
