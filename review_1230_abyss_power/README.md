@@ -15,8 +15,28 @@
 - 판정이 있는 것은 없음(빈칸 다섯과 각성은 모두 장식). 소환의 실제 공격은 기둥이고 2차에서 함.
 - 하얀 큰 면은 0.1초(각성·소환 충격·급정거 첫 두 장). 각성·소환 충격·급정거·넘어짐은 몸 뒤에 그려 몸을 가리지 않음.
 - 설치할 때 `phase2_overrides`에 더할 값: 위 이름들, `summon_impact_time` 0.34(1페이즈 값 0.94가 그대로 쓰이면 늦음), `summon_impact_offset` (0,0). 원거리 발사 시각은 지금 0.70초라 바꿀 것 없음.
-- `demon_cast`를 넣으면 지금 기 모으기(`boss_bolt_charge`)는 코드가 끔. 날아가는 탄은 아직 1페이즈의 검붉은 탄이라 색이 다름 → 2차.
+- `demon_cast`를 넣으면 지금 기 모으기(`boss_bolt_charge`)는 코드가 끔.
 - 급정거 영상의 몸은 대기 그림으로 대신했음.
+
+## 2차: 2페이즈 공격(12/30)
+원거리와 돌진 멈춤은 1차 검수대로 다시 그림(1차의 `demon_cast`·`demon_charge_stop`을 바꿈).
+| 영상 | 이펙트(`fx/`) | 넣을 칸(`phase2_overrides`) | 모양 |
+|---|---|---|---|
+| `cast.mp4` | `demon_cast` | `ranged_body_fx` | 불덩이 1.7배, 불씨가 멀리서 감겨 들고 발밑이 붉게 갈라짐. 쏘는 순간 앞뒤로 터짐 |
+| `cast.mp4` | `demon_bolt` | `projectile_animation` | 발사 직전 불덩이와 같은 크기의 탄 |
+| `bolt_hits.mp4` | `demon_bolt_hit`·`_floor`·`_wall`·`_fizzle` | `impact_fx_prefix` = `demon_bolt` | 맞음·바닥·벽·사라짐 |
+| `charge_stop.mp4` | `demon_charge_stop` | `charge_stop_fx` | 등 뒤 불이 앞으로 쏠려 몸을 넘어 치솟음, 앞 불물결은 높이로 키움(앞으로 98px, 1차와 비슷) |
+| `attack.mp4` | `demon_awake_axe_se` | 지금 이름 | 하얀 심지 → 앞이 큰 용암 두 갈래 → 금. 불 밑동 앞끝이 판정 앞끝(발에서 62px) 근처 |
+| `slam.mp4` | `demon_axe_impact` + `demon_awake_slam_se` | `slam_fx_layers` = `["demon_axe_impact:floor"]`, 궤적은 지금 이름 | 몸 뒤 = 불 고리·용암 벽·금, 몸 앞 = 낮은 불 |
+| `charge.mp4` | `demon_charge_fire` + `fire_track` | `charge_aura_fx`, `charge_dust_fx` | 불 앞머리 + 두꺼운 꼬리, 지나간 자리의 불 |
+| `pillar.mp4` | `demon_pillar` | `summon_pillar_fx` | 용암 기둥. 솟은 뒤 0.08~0.38초(판정)에 가장 굵음, 폭은 판정(46px)과 비슷 |
+
+확인할 것(설치 때 게임에서):
+- `slam_fx`로 넣으면 몸을 가림(앞에 그려짐) → 꼭 `slam_fx_layers`의 `:floor`로.
+- 돌진의 판정 앞끝은 발에서 37px인데 몸 그림의 도끼가 이미 54px까지 나감. 불 앞머리는 도끼 끝(54px)에 맞춤 → 판정보다 17px 앞.
+- 기둥은 지금처럼 캐릭터보다 앞에 그려져 0.4초쯤 플레이어를 가림. 전보다 넓어서 더 가림.
+- 탄의 실제 판정 크기는 확인하지 않음. 그림이 커졌으니 눈에 보이는 크기와 맞는지 볼 것.
+- 1차의 `summon_impact_time` 0.34 등은 그대로. 경고 원(`boss_pillar_warning`)은 바꾸지 않음.
 
 ## 공격별 표(지금 → 바라는 것)
 흔들림·멈춤·소리는 개발·아트 몫이고, 아래는 이펙트 쪽에서 바라는 정도.
@@ -33,6 +53,6 @@
 | 2 | 돌진 | 끌리는 불(같은 시안) | 앞머리 | 앞을 밀어내는 불 앞머리, 지나간 자리의 불 | 2차 |
 | 2 | 소환 기둥 | 1페이즈와 같음 | 2페이즈 차이 | 더 굵은 용암 기둥, 판정 상자 140에 맞춤 | 2차 |
 | 2 | 탄·명중 | 1페이즈와 같음 | 색·크기 | 불덩이 탄 + 큰 명중 | 2차 |
-| 1 | 공격·휩쓸기·도약·돌진·소환·원거리 | `dk5_*` 한 벌 | 닿는 순간이 약함 | 심지와 파편만 한 단계 더(2페이즈보다 약하게) | 2차 |
+| 1 | 공격·휩쓸기·도약·돌진·소환·원거리 | `dk5_*` 한 벌 | 닿는 순간이 약함 | 심지와 파편만 한 단계 더(2페이즈보다 약하게) | 3차 |
 
-만든 코드 `src/power.py`(그림), `src/film.py`(영상). 전체 보기 `sheet.png`.
+만든 코드 `src/power.py`(1차, 이름을 주고 돌릴 것: 그냥 돌리면 2차의 `demon_cast`·`demon_charge_stop`을 옛 그림으로 덮음), `src/power2.py`(2차), `src/film.py`(영상). 전체 보기 `sheet.png`(1차, 원거리·돌진 멈춤은 옛 그림)·`sheet2.png`(2차).

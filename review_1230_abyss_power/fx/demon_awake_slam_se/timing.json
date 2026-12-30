@@ -1,0 +1,32 @@
+{
+ "animation": "demon_awake_slam_se",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  12,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "duration_ms": 750.0,
+ "frame_size": [
+  400,
+  230
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  158,
+  204
+ ],
+ "recipe": "fx2.py",
+ "note": "demon_awake_slam_se"
+}

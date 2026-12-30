@@ -23,4 +23,16 @@ def summon(): a = dict(body='demon_awake/summon', feet=D, ms=[120, 110, 110, 160
 def stop(): a = dict(body='demon_awake/idle', feet=D, ms=[167] * 3 + [99999], x0=130); go('charge_stop', 50, a, dict(a, back=[n1('demon_charge_stop')]), (3, 14))
 def knock(): a = dict(body='../../../BeltScrollGame-art-assets/review_1230_demon_awake/frames/knockdown', feet=D, ms=[90, 99999], x0=160); go('knock', 60, a, dict(a, back=[n1('demon_knock')]), (4, 16))
 def awaken(): a = dict(body='demon_awake/awaken', feet=D, ms=[150, 150, 150, 200, 300, 300, 200, 150], x0=213); go('awaken', 125, dict(a, back=[(old('demon_awaken_burst'), 0, Z, 0)]), dict(a, back=[n1('demon_awaken_burst')]), (28, 38), 426, 240, True)
-if __name__ == '__main__': [globals()[k]() for k in (sys.argv[1:] or ('cast', 'summon', 'stop', 'knock', 'awaken'))]
+# ---------- 2차. 지금 = 게임에 든 것
+def cast(): a = dict(body='demon_awake/ranged', feet=D, ms=[67, 75, 83, 75, 67, 67, 100, 99999], x0=100); go('cast', 90, dict(a, front=[(old('boss_bolt_charge'), 17, (46, -44), 0)], shot=(old('boss_dark_bolt'), 42, (46, -44))), dict(a, front=[n1('demon_cast')], shot=(new('demon_bolt'), 42, (46, -44))), (38, 44))
+def stop(): a = dict(body='demon_awake/idle', feet=D, ms=[167] * 3 + [99999], x0=130); go('charge_stop', 60, a, dict(a, back=[n1('demon_charge_stop')]), (6, 14))
+def attack(): a = dict(body='demon_awake/attack', feet=D, ms=[67, 67, 67, 500, 267, 133, 100, 100, 67], x0=130, herox=192); go('attack', 95, dict(a, front=[(old('demon_awake_axe_se'), 0, Z, 0)]), dict(a, front=[n1('demon_awake_axe_se')]), (44, 50))
+def slam(): a = dict(body='demon_awake/slam', feet=D, ms=[100, 50, 50, 300, 140, 99999], x0=130); go('slam', 75, dict(a, front=[(old('demon_awake_slam_se'), 0, Z, 0), (old('demon_slam_impact'), 12, (42, 2), 0)]), dict(a, back=[n1('demon_axe_impact', 12, (42, 2))], front=[n1('demon_awake_slam_se')]), (14, 24))
+def charge(): a = dict(body='demon_awake/charge', feet=D, ms=None, x0=70, dash=(33, 620, 50)); e = (old('demon_charge_embers'), 0, Z, 0); go('charge', 105, dict(a, back=[(old('dk_charge_aura'), 33, Z, 1), e], tracks=(old('dk_drag_scrape'), 12)), dict(a, back=[(new('demon_charge_fire'), 33, Z, 1), e], tracks=(new('fire_track'), 8)), (54, 72))
+def pillar():
+    a = dict(body='demon_awake/summon', feet=D, ms=[120, 110, 110, 160, 99999], x0=70, herox=215); w = old('boss_pillar_warning'); w.loop = False
+    go('pillar', 115, dict(a, front=[(old('boss_dark_pillar'), 48, (145, 0), 0)]), dict(a, back=[n1('demon_summon_impact', 20)], front=[n1('demon_summon_body'), n1('demon_pillar', 48, (145, 0))]), (56, 62))
+def bolt_hits():                                                                               # 탄이 맞음·바닥·벽·사라짐을 나란히
+    a = dict(body='demon_awake/idle', feet=(9999, 9999), ms=[99999], x0=0); L = (('hit', 50, -70), ('floor', 130, -2), ('wall', 225, -70), ('fizzle', 285, -70)); go('bolt_hits', 45, dict(a, front=[(old('boss_bolt_' + n), 6, (x, y), 0) for n, x, y in L]), dict(a, front=[n1('demon_bolt_' + n, 6, (x, y)) for n, x, y in L]), (10, 18))
+ALL = ('cast', 'summon', 'stop', 'knock', 'awaken', 'attack', 'slam', 'charge', 'pillar', 'bolt_hits')
+if __name__ == '__main__': [globals()[k]() for k in (sys.argv[1:] or ALL)]

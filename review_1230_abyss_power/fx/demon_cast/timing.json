@@ -26,17 +26,22 @@
   3,
   3,
   3,
+  3,
+  3,
+  3,
+  3,
+  3,
   3
  ],
- "duration_ms": 1150.0,
+ "duration_ms": 1400.0,
  "frame_size": [
-  256,
-  200
+  330,
+  220
  ],
  "origin": "feet",
  "origin_in_frame": [
-  128,
-  188
+  150,
+  198
  ],
  "recipe": "fx2.py",
  "note": "demon_cast"

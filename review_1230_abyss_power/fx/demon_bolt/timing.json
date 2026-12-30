@@ -1,0 +1,28 @@
+{
+ "animation": "demon_bolt",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": true,
+ "durations": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "duration_ms": 400.0,
+ "frame_size": [
+  140,
+  64
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  104,
+  32
+ ],
+ "recipe": "fx2.py",
+ "note": "demon_bolt"
+}
