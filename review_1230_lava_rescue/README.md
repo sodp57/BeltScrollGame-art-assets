@@ -22,3 +22,6 @@
 - 빠질 때 튐: `lava_splash`는 빠른 낙하치고 작아서 미리보기는 `lava_splash_l`을 씀 → 플레이어도 `lava_splash_l` 추천.
 
 도구: `src/shield.py`(그림·검사) → `src/preview.py <sky|gold>`.
+
+## BSG 설치 (12/30, QA 51)
+하늘빛 7종 + `lava_rise`를 `vfx_frames`에 등록(634개). 게임의 플레이어 위에 겹쳐 확인 = `installed/check.png`(`src/check_save.gd`): 생김·떠 있음·풀림 정상. 넷째 칸은 보호막만 뒤집힌 경우 → 칼이 막 밖으로 나오니 **보호막 flip은 늘 몸 그림의 flip과 같게**. 몸까지 같이 뒤집은 화면은 아직 못 봄. 연출(잠김·떠오름·이동) 코드는 개발 몫.
