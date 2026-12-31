@@ -12,8 +12,8 @@ GIF는 왼쪽부터 옛 그림(old) / 새 그림(new) / 해골 병사(skeleton).
 | 막기 | 6 | 0.9초, 칼을 몸 앞에 세움 | guard_compare.gif |
 | 피격 | 4 | 0.28초 | hurt_compare.gif |
 | 뜸·누움·일어남 | 3·3·4 | 0.5·0.6·0.35초 | down_compare.gif |
-| 사망 | 7 | 1.8초 | dead_compare.gif |
-| 무너짐·되살아남 | 14·22 | 1.42·1.1초 | collapse_revive_compare.gif |
+| 사망 | 14 | 1.37초 | scatter/dead_vs_skeleton_ronin.gif |
+| 무너짐·되살아남 | 14·18 | 1.37·0.95초 | scatter/collapse_revive_vs_skeleton.gif |
 | 도약·누운 채 | 4·1 | 도약 길이는 지금과 같음 | leap.gif · sheet.png |
 
 `sheet.png` = 모든 장, `frames/` = PNG(192x160)와 `timing.json`(장 길이 ms), `src/` = 도구 사본.
@@ -57,3 +57,10 @@ GIF는 왼쪽부터 옛 그림(old) / 새 그림(new) / 해골 병사(skeleton).
 - 대기: 팔꿈치를 조금 더 굽혀 모든 장에서 먼 손이 몸 밖에 보임. 걷기: 뒤로 흔들리는 폭을 줄여 모든 장에서 먼 손이 몸 밖에 보임.
 - 같은 부품을 쓰는 다른 동작에도 적용. 공격의 자세·타이밍은 그대로(`arm_table.md`에서 바뀐 표는 대기·걷기뿐).
 - 볼 것: `idle_move_6x.png`(모든 장 6배), `idle_compare.gif`, `move_compare.gif`.
+
+## 사망·무너짐을 조각으로(12/31, 사용자 지시 "해골 병사·검객처럼 분리, 부활은 역재생", 생성 0)
+- `dead` = `collapse`(14장, 1.37초): 맞고 뒤로 젖혀진 두 장 뒤 빈 투구, 두개골, 팔, 다리, 몸통, 무기가 따로 튀어 흩어지고 더미로 끝남. 두 동작의 그림이 같아 끝 더미도 같음.
+- `revive`(18장, 0.95초): 더미가 떨리는 3장(해골 병사와 같음) + 무너짐의 같은 그림을 거꾸로 + 대기 첫 장.
+- `dead_down`(13장, 1.32초): 누운 자세에서 흩어짐, 끝 더미는 같음. **지금 게임은 누운 채 죽어도 `dead`를 선 자세부터 틀기 때문에, 이 그림을 쓰려면 개발 훅이 필요함.** 훅이 없으면 지금처럼 `dead`가 나옴.
+- 두개골과 흩어지는 뼈는 해골 병사의 부품을 씀. 앞의 `dead` 표와 옛 되살아남 설명은 이것으로 바뀜.
+- 볼 것(`scatter/`): `dead_vs_skeleton_ronin.gif`, `collapse_revive_vs_skeleton.gif`, `dead_slow3x.gif`, `dead_down.gif`, `dead_4x.png`, `dead_down_4x.png`, `revive_4x.png`.

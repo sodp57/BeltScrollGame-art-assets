@@ -9,8 +9,8 @@
 | 시전 | 13 | 67틱, 쏘는 때 35틱(그대로) | attack_compare.gif · attack_slow3x.gif · attack_5x.png · attack_5x_bones.png |
 | 피격 | 4 | 0.28초 | hurt_compare.gif |
 | 뜸·누움·일어남 | 3·3·4 | 0.5·0.6·0.35초 | down_compare.gif |
-| 사망 | 7 | 1.83초 | dead_compare.gif |
-| 무너짐·되살아남 | 12·19 | 1.32·0.96초 | collapse_revive_compare.gif |
+| 사망 | 14 | 1.37초 | scatter/dead_vs_skeleton_ronin.gif |
+| 무너짐·되살아남 | 14·18 | 1.37·0.95초 | scatter/collapse_revive_vs_skeleton.gif |
 | 도약·누운 채 | 4·1 | | sheet.png |
 
 - 시전: 지팡이를 두 손으로 세우고 구슬에 빛을 모음(세 단계) → 발을 내딛으며 앞으로 내뻗어 쏨 → 거둠.
@@ -22,3 +22,10 @@
 - 쏘는 장의 구슬이 발에서 (65, -41). 지금 `projectile_origin`은 (42, -31) → (65, -41)로 바꿔야 마법탄이 구슬에서 나감.
 - 이펙트: 시전 빛(`skmage_*`)이 옛 구슬 자리에 맞춰져 있으면 옮겨야 함.
 - 게임 화면과 `collapse.gd`는 아직 확인하지 않음.
+
+## 사망·무너짐을 조각으로(12/31, 사용자 지시 "해골 병사·검객처럼 분리, 부활은 역재생", 생성 0)
+- `dead` = `collapse`(14장, 1.37초): 맞고 뒤로 젖혀진 두 장 뒤 빈 두건, 두개골, 팔, 다리, 몸통, 무기가 따로 튀어 흩어지고 더미로 끝남. 두 동작의 그림이 같아 끝 더미도 같음.
+- `revive`(18장, 0.95초): 더미가 떨리는 3장(해골 병사와 같음) + 무너짐의 같은 그림을 거꾸로 + 대기 첫 장.
+- `dead_down`(13장, 1.32초): 누운 자세에서 흩어짐, 끝 더미는 같음. **지금 게임은 누운 채 죽어도 `dead`를 선 자세부터 틀기 때문에, 이 그림을 쓰려면 개발 훅이 필요함.** 훅이 없으면 지금처럼 `dead`가 나옴.
+- 두개골과 흩어지는 뼈는 해골 병사의 부품을 씀. 앞의 `dead` 표와 옛 되살아남 설명은 이것으로 바뀜.
+- 볼 것(`scatter/`): `dead_vs_skeleton_ronin.gif`, `collapse_revive_vs_skeleton.gif`, `dead_slow3x.gif`, `dead_down.gif`, `dead_4x.png`, `dead_down_4x.png`, `revive_4x.png`.
