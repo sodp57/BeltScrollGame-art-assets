@@ -24,12 +24,25 @@ def walk(i):
     X=[8,5,2,-1,-4,-7,-8,-3,4,8]
     return dict(p=(0,bob),pa=1.5*c,ta=4+2*c,hp=(0,[0,1,0,0,-1][i%5]),ha=bl,u=112+10*c1,f=66+5*c1,s=22+4*bl,fu=62-22*c,ff=60-20*c1,n=(101+X[a],143+FY[a]*.8),na=FA[a]*.8,fr=(113+X[b],137.5+FY[b]*.7),fa=FA[b]*.7,c=18+7*s1,k=-3*c1)
 M['move']=[(walk(i),STEP/20*60) for i in range(10)]
-# 내려치기: 닿는 틱 42(0.70초), 전체 78 = 지금과 같음
-A=[q for q,_ in S['attack']]
-T=[5,5,5,10,14,2,1,5,9,9,7,6]
-D=[0,0,0,0,0,0,-3,-6,-6,-6,-4,0]
-XT={3:dict(h='e_head3',c=2),4:dict(h='e_head2',c=0),5:dict(c=10),6:dict(c=40,k=6),7:dict(c=62,k=10,h='e_head2'),8:dict(c=48,k=8),9:dict(c=26,k=3),10:dict(c=16),11:dict(c=14)}
-M['attack']=[(mv(q,D[i],**XT.get(i,{})),T[i]) for i,q in enumerate(A)]
+# 양손 내려베기: 닿는 틱 42(0.70초), 전체 78 = 지금과 같음. 뒷손이 자루로 감 → 머리 위 → 멈춤 → 내딛으며 내려침 → 박힘 → 뽑음
+T=[5,5,5,5,8,11,1,1,1,4,8,8,6,5,5]
+G_=dict(g=1,two=1,n=(82,144),na=12,fr=(125,142))
+M['attack']=list(zip([
+ dict(p=(0,1),ta=2,H=(105,117),s=8,FH=(114,117),tw=.2,c=14),
+ dict(p=(0,2),ta=2,H=(118,112),s=-24,two=1,tw=.5,c=14),
+ dict(p=(-2,2),pa=-2,ta=-2,ha=-2,H=(114,98),s=-64,two=1,tw=.4,su=2,fsu=2,c=10,n=(94,143)),
+ dict(p=(-4,3),pa=-4,ta=-7,ha=-4,H=(105,74),s=-104,two=1,tw=0,su=0,fsu=8,c=4,n=(92,143),h='e_head3'),
+ dict(p=(-7,5),pa=-6,ta=-12,ha=-6,H=(99,72),s=-126,two=1,tw=0,su=0,fsu=8,c=0,n=(91,143),fr=(114,138),h='e_head2'),
+ dict(p=(-8,7),pa=-7,ta=-15,ha=-7,H=(97,73),s=-134,two=1,tw=0,su=0,fsu=8,c=-2,n=(91,143),fr=(113,138),h='e_head2'),
+ dict(p=(-4,5),pa=-2,ta=-4,ha=-2,H=(108,73),s=-98,two=1,tw=0,su=0,fsu=8,c=10,n=(89,143),fr=(119,134),fa=-14,h='e_head2'),
+ dict(p=(0,5),pa=2,ta=6,ha=2,H=(124,80),s=-56,two=1,tw=.2,su=0,fsu=6,c=28,n=(87,143),na=4,fr=(122,136),fa=-8,h='e_head2'),
+ dict(p=(3,9),pa=7,ta=16,ha=6,H=(141,102),s=-12,two=1,tw=.6,su=2,fsu=2,c=48,k=6,n=(84,144),na=8,fr=(124,140),h='e_head2'),
+ dict(G_,p=(4,12),pa=10,ta=22,ha=10,H=(138,125),s=31,tw=.8,c=62,k=10,h='e_head2'),
+ dict(G_,p=(4,14),pa=10,ta=25,ha=13,H=(137,127),s=33,tw=.8,c=46,k=8,h='e_head2'),
+ dict(G_,p=(4,13),pa=9,ta=22,ha=6,H=(136,126),s=32,tw=.8,c=26,k=3),
+ dict(p=(2,8),pa=4,ta=10,ha=2,H=(130,117),s=8,two=1,tw=.7,c=16,n=(88,144),na=6,fr=(125,140)),
+ dict(p=(1,4),ta=4,ha=1,H=(117,113),s=-8,two=1,tw=.5,c=12,n=(93,143),fr=(120,138)),
+ dict(p=(0,1),ta=1,H=(103,118),s=18,FH=(118,117),tw=.2,c=14)],T))
 H_=[q for q,_ in S['hurt']]
 M['hurt']=[(cv(H_[0],c=-6,k=-6,h='e_head3'),3),(cv(H_[1],c=-10,k=-8),5),(cv(H_[2],c=20,k=4),5),(cv(H_[3],c=18),4)]
 LIE=cv(SM.LIE,c=-70,k=-6,p=(6,24))
@@ -41,12 +54,17 @@ Q=[q for q,_ in S['wake_up']]
 M['wake_up']=[(cv(Q[0],c=-40),6),(cv(Q[1],c=-10),6),(cv(Q[2],c=8),5),(cv(Q[3]),4)]
 Q=[q for q,_ in S['dead']]
 M['dead']=M['launched'][:3]+[(cv(q,c=[-8,-24,-44,-60,-76,-72,-72][i]),t) for i,(q,t) in enumerate(S['dead']) if i>2]
+# 누우면 먼 팔을 몸 위에 내려놓음
+M['knockdown'][2][0].update(fu=-8,ff=-14); M['dead'][5][0].update(fu=-28,ff=-34); M['dead'][6][0].update(fu=6,ff=2)
 # 막기: 칼을 몸 앞에 세움(판정 없음, 0.9초)
 g=dict(p=(-5,5),pa=-4,ta=1,ha=6,u=36,f=-14,s=-80,fu=70,ff=-10,n=(91,143),fr=(121,139),h='e_head2',c=18,k=2)
 M['guard']=[(dict(g,p=(-1,2),ta=1,u=92,f=36,s=-6,ff=30,fr=(118,137),h='e_head',c=16),4),(dict(g,p=(-3,4),u=64,f=8,s=-46,ff=10),4),(dict(g,p=(-5,6),u=33,f=-18,s=-88,c=26),4),(g,6),(dict(g,p=(-5,6),s=-78,c=16),10),(dict(g),26)]
 # 도약(웅크림 → 뜸 둘 → 착지), 누움
 M['leap']=[(dict(p=(-3,9),pa=4,ta=16,ha=-6,u=135,f=60,s=10,fu=100,ff=100,n=(92,143),fr=(116,138),c=26,k=4),12),(dict(p=(2,-2),pa=4,ta=8,ha=-4,u=150,f=70,s=20,fu=20,ff=-10,n=(92,138),na=30,fr=(124,128),fa=-10,c=42,k=6),15),(dict(p=(3,0),pa=0,ta=4,u=130,f=60,s=12,fu=10,ff=-20,n=(99,137),na=6,fr=(125,133),fa=-14,c=-10,k=-8),15),(dict(p=(1,10),pa=6,ta=20,ha=6,u=95,f=65,s=24,fu=90,ff=80,n=(92,143),fr=(121,138),c=-14,k=-6),21)]
-M['lying']=[(LIE,60)]
+M['lying']=[(dict(LIE,fu=-8,ff=-14),60)]
+import json,os
+if os.path.exists('C:/temp/ek2/attack_fix.json'):
+    for i,f in json.load(open('C:/temp/ek2/attack_fix.json')).items(): M['attack'][int(i)][0].update({k:tuple(v) if k=='H' else v for k,v in f.items()})
 def build(n): return [(draw(pose(**q)[0]),round(t*1000/60),pose(**q)[1]) for q,t in M[n]]
 if __name__=='__main__':
     B=(36,18,190,154); k=3; names=sys.argv[1:] or list(M); w,h=(B[2]-B[0])*k,(B[3]-B[1])*k; cols=6; rows=sum(-(-len(M[n])//cols) for n in names)
