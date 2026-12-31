@@ -1,0 +1,44 @@
+{
+ "animation": "amalgam_punch_se",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  6,
+  15,
+  9,
+  6,
+  8,
+  10,
+  6
+ ],
+ "duration_ms": 1000.0,
+ "frame_size": [
+  192,
+  160
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  96,
+  148
+ ],
+ "frame_centre_from_origin_east": [
+  0.0,
+  -68.0
+ ],
+ "biggest_frame": 3,
+ "opaque_px": [
+  0,
+  0,
+  0,
+  1014,
+  407,
+  0,
+  0
+ ],
+ "scale": 3,
+ "facing": "east; flip_h with the body",
+ "layer": "front",
+ "recipe": "review_1230_amalgam/src/punch_fx.py",
+ "note": "SYNCED enemy trail: same canvas/anchor/frames/durations as enemy_v2/amalgam/attack; play from the body's first frame"
+}
