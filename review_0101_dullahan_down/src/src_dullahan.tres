@@ -1,0 +1,155 @@
+[gd_resource type="SpriteFrames" load_steps=76 format=3]
+
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/idle/f00.png" id="t1"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/idle/f01.png" id="t2"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/idle/f02.png" id="t3"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/idle/f03.png" id="t4"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/move/f00.png" id="t5"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/move/f01.png" id="t6"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/move/f02.png" id="t7"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/move/f03.png" id="t8"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/move/f04.png" id="t9"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/move/f05.png" id="t10"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f00.png" id="t11"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f01.png" id="t12"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f02.png" id="t13"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f03.png" id="t14"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f04.png" id="t15"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f05.png" id="t16"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f06.png" id="t17"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack/f07.png" id="t18"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f00.png" id="t19"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f01.png" id="t20"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f02.png" id="t21"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f03.png" id="t22"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f04.png" id="t23"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f05.png" id="t24"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f06.png" id="t25"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack_long/f07.png" id="t26"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f00.png" id="t27"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f01.png" id="t28"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f02.png" id="t29"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f03.png" id="t30"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f04.png" id="t31"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f05.png" id="t32"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f06.png" id="t33"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f07.png" id="t34"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f08.png" id="t35"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f09.png" id="t36"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/attack2/f10.png" id="t37"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/guard/f00.png" id="t38"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/guard/f01.png" id="t39"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/guard/f02.png" id="t40"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/hurt/f00.png" id="t41"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/hurt/f01.png" id="t42"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/hurt/f02.png" id="t43"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/hurt2/f00.png" id="t44"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/hurt2/f01.png" id="t45"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/hurt2/f02.png" id="t46"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/hurt2/f03.png" id="t47"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/down/f03.png" id="t48"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/down/f01.png" id="t49"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/down/f00.png" id="t50"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/down/f00.png" id="t51"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/down/f01.png" id="t52"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/down/f02.png" id="t53"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/down/f03.png" id="t54"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f00.png" id="t55"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f01.png" id="t56"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f02.png" id="t57"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f03.png" id="t58"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f04.png" id="t59"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f05.png" id="t60"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f06.png" id="t61"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/collapse/f07.png" id="t62"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f00.png" id="t63"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f01.png" id="t64"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f02.png" id="t65"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f03.png" id="t66"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f04.png" id="t67"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f05.png" id="t68"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f06.png" id="t69"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/revive/f07.png" id="t70"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/leap/f00.png" id="leap0"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/leap/f01.png" id="leap1"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/leap/f02.png" id="leap2"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/leap/f03.png" id="leap3"]
+[ext_resource type="Texture2D" path="res://art_preview/enemy_v2/dullahan/lying/f00.png" id="lying0"]
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": ExtResource("t1")}, {"duration": 1.0, "texture": ExtResource("t2")}, {"duration": 1.0, "texture": ExtResource("t3")}, {"duration": 1.0, "texture": ExtResource("t4")}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("t5")}, {"duration": 1.0, "texture": ExtResource("t6")}, {"duration": 1.0, "texture": ExtResource("t7")}, {"duration": 1.0, "texture": ExtResource("t8")}, {"duration": 1.0, "texture": ExtResource("t9")}, {"duration": 1.0, "texture": ExtResource("t10")}],
+"loop": true,
+"name": &"move",
+"speed": 7.0
+}, {
+"frames": [{"duration": 6, "texture": ExtResource("t11")}, {"duration": 22, "texture": ExtResource("t12")}, {"duration": 3, "texture": ExtResource("t13")}, {"duration": 14, "texture": ExtResource("t14")}, {"duration": 6, "texture": ExtResource("t15")}, {"duration": 6, "texture": ExtResource("t16")}, {"duration": 6, "texture": ExtResource("t17")}, {"duration": 6, "texture": ExtResource("t18")}],
+"loop": false,
+"name": &"attack",
+"speed": 60.0
+}, {
+"frames": [{"duration": 6, "texture": ExtResource("t19")}, {"duration": 27, "texture": ExtResource("t20")}, {"duration": 3, "texture": ExtResource("t21")}, {"duration": 18, "texture": ExtResource("t22")}, {"duration": 7, "texture": ExtResource("t23")}, {"duration": 6, "texture": ExtResource("t24")}, {"duration": 6, "texture": ExtResource("t25")}, {"duration": 6, "texture": ExtResource("t26")}],
+"loop": false,
+"name": &"attack_long",
+"speed": 60.0
+}, {
+"frames": [{"duration": 4, "texture": ExtResource("t27")}, {"duration": 4, "texture": ExtResource("t28")}, {"duration": 4, "texture": ExtResource("t29")}, {"duration": 4, "texture": ExtResource("t30")}, {"duration": 20, "texture": ExtResource("t31")}, {"duration": 3, "texture": ExtResource("t32")}, {"duration": 12, "texture": ExtResource("t33")}, {"duration": 6, "texture": ExtResource("t34")}, {"duration": 6, "texture": ExtResource("t35")}, {"duration": 6, "texture": ExtResource("t36")}, {"duration": 5, "texture": ExtResource("t37")}],
+"loop": false,
+"name": &"attack2",
+"speed": 60.0
+}, {
+"frames": [{"duration": 1, "texture": ExtResource("t38")}, {"duration": 1, "texture": ExtResource("t39")}, {"duration": 4, "texture": ExtResource("t40")}],
+"loop": false,
+"name": &"guard",
+"speed": 12.0
+}, {
+"frames": [{"duration": 1, "texture": ExtResource("t41")}, {"duration": 2, "texture": ExtResource("t42")}, {"duration": 1.5, "texture": ExtResource("t43")}],
+"loop": false,
+"name": &"hurt",
+"speed": 12.0
+}, {
+"frames": [{"duration": 1, "texture": ExtResource("t44")}, {"duration": 4, "texture": ExtResource("t45")}],
+"loop": false,
+"name": &"launched",
+"speed": 10.0
+}, {
+"frames": [{"duration": 1.5, "texture": ExtResource("t46")}, {"duration": 4, "texture": ExtResource("t47")}],
+"loop": false,
+"name": &"knockdown",
+"speed": 10.0
+}, {
+"frames": [{"duration": 1, "texture": ExtResource("t48")}, {"duration": 1, "texture": ExtResource("t49")}, {"duration": 1, "texture": ExtResource("t50")}],
+"loop": false,
+"name": &"wake_up",
+"speed": 10.0
+}, {
+"frames": [{"duration": 1.5, "texture": ExtResource("t51")}, {"duration": 1.5, "texture": ExtResource("t52")}, {"duration": 1.5, "texture": ExtResource("t53")}, {"duration": 12, "texture": ExtResource("t54")}],
+"loop": false,
+"name": &"dead",
+"speed": 10.0
+}, {
+"frames": [{"duration": 1, "texture": ExtResource("t55")}, {"duration": 1, "texture": ExtResource("t56")}, {"duration": 1, "texture": ExtResource("t57")}, {"duration": 1, "texture": ExtResource("t58")}, {"duration": 1, "texture": ExtResource("t59")}, {"duration": 1, "texture": ExtResource("t60")}, {"duration": 2, "texture": ExtResource("t61")}, {"duration": 10, "texture": ExtResource("t62")}],
+"loop": false,
+"name": &"collapse",
+"speed": 10.0
+}, {
+"frames": [{"duration": 3, "texture": ExtResource("t63")}, {"duration": 1, "texture": ExtResource("t64")}, {"duration": 1, "texture": ExtResource("t65")}, {"duration": 1, "texture": ExtResource("t66")}, {"duration": 1, "texture": ExtResource("t67")}, {"duration": 1, "texture": ExtResource("t68")}, {"duration": 1, "texture": ExtResource("t69")}, {"duration": 2, "texture": ExtResource("t70")}],
+"loop": false,
+"name": &"revive",
+"speed": 10.0
+}, {
+"frames": [{"duration": 12.0, "texture": ExtResource("leap0")}, {"duration": 15.0, "texture": ExtResource("leap1")}, {"duration": 15.0, "texture": ExtResource("leap2")}, {"duration": 21.0, "texture": ExtResource("leap3")}],
+"loop": false,
+"name": &"leap",
+"speed": 60.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("lying0")}],
+"loop": false,
+"name": &"lying",
+"speed": 10.0
+}]
