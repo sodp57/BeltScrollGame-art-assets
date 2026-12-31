@@ -99,3 +99,9 @@
 | 1 | 공격·휩쓸기·도약·돌진·소환·원거리 | `dk5_*` 한 벌 | 닿는 순간이 약함 | 심지와 파편만 한 단계 더(2페이즈보다 약하게) | 3차 |
 
 만든 코드 `src/power.py`(1차, 이름을 주고 돌릴 것: 그냥 돌리면 2차의 `demon_cast`·`demon_charge_stop`을 옛 그림으로 덮음), `src/power2.py`(2차), `src/film.py`(영상). 전체 보기 `sheet.png`(1차, 원거리·돌진 멈춤은 옛 그림)·`sheet2.png`(2차)·`sheet3.png`(3차). 3차 그림 = `src/power3.py`.
+## 게임 설치(QA 56, 2027-01-01)
+화면 = `installed/`(1스테이지 맵에서 강제로 튼 것). 그림 세기는 시안 그대로, 게임에 맞추려고 바꾼 것만:
+- 공격 궤적 넷(`demon_awake_axe_se`·`demon_awake_slam_se`·`abyss1_attack_se`·`abyss1_sweep_se`)은 몸과 중심이 맞게 투명 여백 추가, `demon_bolt`도 불덩이가 캔버스 가운데에 오게 여백. 길이 0인 장은 뺌.
+- 겨눈 탄이 기울 때 도트가 깨지지 않게 `demon_bolt_d15`·`_d30`·`_d45`를 같은 코드로 새로 그림.
+- `fire_track`은 헬 하운드도 써서 심연 것은 `demon_fire_track`.
+다시 설치: `src/install_prep.py` → `fx_install.py` → `gen_vfx_frames.py` → import 2번(`install_stats.py`는 한 번만).
