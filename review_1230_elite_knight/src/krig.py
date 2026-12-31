@@ -235,6 +235,41 @@ def sword():
 add('e_sword',sword()); C['e_sword']=(0.,0.); LL['e_sword']=sword()
 add('e_swordg',{k:c for k,c in sword().items() if k[0]<38}); C['e_swordg']=(0.,0.); LL['e_swordg']={k:c for k,c in sword().items() if k[0]<38}   # 끝이 바닥에 박힌 칼
 _f=RAW['e_farm']; add('e_nfist',{k:c for k,c in _f.items() if k[1]>=119}); _g=RAW['e_ffa']; add('e_ffist',{k:c for k,c in _g.items() if _pr(*k)>=15})
+# 먼 팔(12/31 4차): 앞팔과 같은 갑옷 모양을 한 단계 어둡게, 팔꿈치에 뼈색 틈, 주먹 쥔 건틀릿
+_d1=str.maketrans('hgfedcBN','gfedcbNN')
+FUP='''
+..KKKKK..
+.KfeedcK.
+.KcddcbK.
+.KfeedcK.
+.KcddcbK.
+.KfeedcK.
+.KcddcbK.
+.KKKKKKK.
+KgfeedccK
+KhgfeddcK
+.KfeddcK.
+..KKKKK..'''
+FFA='''
+..KKKKK..
+.KNBBNaK.
+.KKKKKKK.
+.KgffedK.
+.KfggedK.
+.KegfecK.
+.KefeecK.
+.KdfedcK.
+.KKKKKKK.
+KhhggfedK
+KgffeedcK
+KccccbbbK
+KhgKgfKeK
+KgfKfeKdK
+KgfKfeKdK
+.KeKedKK.
+..KKKKK..'''
+_z=str.maketrans('B','N')
+add('e_fup',art(FUP.translate(_z),114,99)); add('e_ffa',art(FFA,120,106)); add('e_ffist',{k:c for k,c in RAW['e_ffa'].items() if k[1]>=114})
 J=dict(hip=(107,118),waist=(108,115),neck=(111,100),sh=(96,95),fsh=(118,102),nh=(101,120),fh=(112,119),cape=(97,117))
 A1,A2,B1,B2=12.5,12.5,11,11; N1,N2,F1,F2=12,14,11,10.5
 DEF=dict(p=(0,0),pa=0,ta=0,ha=0,u=112,f=68,s=26,fu=52,ff=52,n=(96,143),na=0,fr=(117,137),fa=0,h='e_head',nk=1,fk=1,top=0,c=14,k=0,hp=(0,0),pr=.45,H=None,FH=None,two=0,z=0,g=0,su=0,tw=0,fsu=0,es=-1,fs=-1)
@@ -300,7 +335,7 @@ def pose(**q):
         q['fu'],_,q['ff']=ik(fsh,ft,B1,B2,q['fs']); q['gap']=max(0,math.dist(fsh,ft)-B1-B2)
     q['ff']=fx(q['fu'],q['ff']); fup=max(0,-math.sin(math.radians(q['fu'])))
     B.append(limb('e_cape',(94,115),90,cp,90+q['c']))
-    fe=fp(fsh,q['fu'],B1); FA=[cap(fsh,fe,3.8,3.4,far=1),limb('e_fup',(118,102),46,fsh,q['fu']),limb('e_ffa',(124.2,108.5),46,fe,q['ff'])]; front=(q['two'] or q['FH']) and q['z']
+    fe=fp(fsh,q['fu'],B1); FA=[cap(fsh,fe,3.8,3.4,far=1),limb('e_fup',(118,101),90,fsh,q['fu']),limb('e_ffa',(124,107.5),90,fe,q['ff'])]; front=(q['two'] or q['FH']) and q['z']
     if not front: B+=FA
     B.append(cap(Wt,(Hp[0]+1,Hp[1]+5),6.5,7)); fh=at('fh','hip',Hp,q['pa']); q['fr']=reach(fh,q['fr'],F1+F2-.4); a1,k,a2=ik(fh,q['fr'],F1,F2,q['fk']); af=a1
     B+=[limb('e_ffo',(116,137),0,q['fr'],q['fa']),cap(fh,k,5,4.2,far=1),limb('e_fsh',(116.5,127),90,k,a2),limb('e_fth',(112.5,117),90,fh,a1),band(fp(k,a1,-2.5),a1,3.4,1)]
@@ -313,7 +348,7 @@ def pose(**q):
     pa=limb('e_paul',(96,94),0,(sh[0]+4*up,sh[1]-6*up),ang_)
     sd=arm.pop(2); sd=('e_sword',(o[0],o[1],q['s'])) if not q['g'] else ('*',('sword',(o[0],o[1],q['s'],1)))
     fr=FA if front else []; fst=[('*',('part',limb('e_nfist',(91,110.5),90,e,q['f'])))]
-    if q['two']: fst=[('*',('part',limb('e_ffist',(124.2,108.5),46,fe,q['ff'])))]+fst
+    if q['two']: fst=[('*',('part',limb('e_ffist',(124,107.5),90,fe,q['ff'])))]+fst
     seq=fr+arm+[sd]+fst+[pa]
     B+= [hh]+seq if not q['top'] else seq+[hh]
     q['sk']=dict(sh=sh,e=e,h=h,fsh=fsh,fe=fe,fh=fp(fe,q['ff'],B2),neck=neck,Wt=Wt,Hp=Hp,o=o)
