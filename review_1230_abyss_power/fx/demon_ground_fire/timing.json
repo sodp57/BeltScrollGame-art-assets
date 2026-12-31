@@ -1,0 +1,47 @@
+{
+ "animation": "demon_ground_fire",
+ "fps": 60,
+ "speed_fps": 60.0,
+ "loop": false,
+ "durations": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  2
+ ],
+ "duration_ms": 1333.3,
+ "frame_size": [
+  140,
+  84
+ ],
+ "origin": "feet",
+ "origin_in_frame": [
+  104,
+  64
+ ],
+ "recipe": "fx2.py",
+ "note": "지면파 shockwave_fx, 바닥, 80틱 한 번"
+}

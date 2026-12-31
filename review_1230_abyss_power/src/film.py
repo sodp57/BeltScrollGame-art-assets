@@ -58,6 +58,17 @@ def p1_cast(): p1('cast', 'ranged_attack', 90, 80, dict(front=[o1('dk5_cast_se')
 def p1_summon():
     w = lambda: old('boss_pillar_warning'); b0, f0 = pillars((135,), None, old('boss_dark_pillar'), w(), 55); b1, f1 = pillars((135,), new('abyss1_pillar'), new('abyss1_pillar_front'), w(), 55); L = [o1('dk5_summon_light')]
     p1('summon', 'summon', 70, 115, dict(back=[o1('dk5_summon_impact', 56, (42, 2))], front=L + f0), dict(back=[n1('abyss1_summon_impact', 56, (42, 2))] + b1, front=L + f1), (50, 64), 205)
+# ---------- 4차: 2페이즈 내려치기 지면파. 두 쪽 모두 새 내려치기, 지면파만 다름. 앞으로 하나(발에서 42), 뒤로 하나(-12.6), 420px/초, 80틱
+class Wave:
+    def __init__(s, f): s.f, s.o = f, (500, 100)
+    def at(s, t):
+        if not 0 <= t < 80: return None
+        c = Image.new('RGBA', (1000, 150)); i = s.f.at(t)
+        for x, d in ((42 + t * 7 / 3, 1), (-12.6 - t * 7 / 3, -1)): j = i if d > 0 else i.transpose(0); put(c, j, 500 + x, 100, (s.f.o[0] if d > 0 else i.width - s.f.o[0], s.f.o[1]))
+        return c
+def wave():
+    a = dict(body='demon_awake/slam', feet=D, ms=[100, 50, 50, 300, 140, 99999], x0=213, herox=325, back=[n1('demon_axe_impact', 12, (42, 2))]); L = [n1('demon_awake_slam_se')]
+    go('wave', 100, dict(a, front=L + [(Wave(old('boss_shockwave')), 12, Z, 0)]), dict(a, front=L + [(Wave(new('demon_ground_fire')), 12, Z, 0)]), (22, 48, 86), 426, 240, True)
 P1 = ('p1_attack', 'p1_sweep', 'p1_leap', 'p1_charge', 'p1_cast', 'p1_summon')
-ALL = ('cast', 'summon', 'stop', 'knock', 'awaken', 'attack', 'slam', 'charge', 'pillar', 'pillar_line', 'bolt_hits')
+ALL = ('cast', 'summon', 'stop', 'knock', 'awaken', 'attack', 'slam', 'charge', 'pillar', 'pillar_line', 'bolt_hits', 'wave')
 if __name__ == '__main__': [globals()[k]() for k in (sys.argv[1:] or ALL + P1)]
