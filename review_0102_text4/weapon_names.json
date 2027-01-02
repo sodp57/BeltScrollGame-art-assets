@@ -1,0 +1,290 @@
+{
+ "axe_a1": {
+  "ko": "용비늘 도끼",
+  "en": "Dragonscale Axe",
+  "ja": "竜鱗の斧",
+  "zh_cn": "龙鳞斧"
+ },
+ "axe_a2": {
+  "ko": "황금 나비도끼",
+  "en": "Golden Butterfly Axe",
+  "ja": "黄金の蝶斧",
+  "zh_cn": "黄金蝶斧"
+ },
+ "axe_a3": {
+  "ko": "피의 맹세 도끼",
+  "en": "Bloodoath Axe",
+  "ja": "血の誓いの斧",
+  "zh_cn": "血誓之斧"
+ },
+ "axe_b1": {
+  "ko": "푸른 강철 라브리스",
+  "en": "Bluesteel Labrys",
+  "ja": "青鋼のラブリュス",
+  "zh_cn": "蓝钢双刃斧"
+ },
+ "axe_b2": {
+  "ko": "서리 쌍날도끼",
+  "en": "Frostcleaver",
+  "ja": "霜の双刃斧",
+  "zh_cn": "寒霜双刃斧"
+ },
+ "axe_b3": {
+  "ko": "폭풍 양날도끼",
+  "en": "Stormcleaver",
+  "ja": "嵐の両刃斧",
+  "zh_cn": "风暴双刃斧"
+ },
+ "axe_c1": {
+  "ko": "강철 양날도끼",
+  "en": "Steel Double Axe",
+  "ja": "鋼の両刃斧",
+  "zh_cn": "钢制双刃斧"
+ },
+ "axe_c2": {
+  "ko": "띠쇠 양날도끼",
+  "en": "Banded Double Axe",
+  "ja": "鉄帯の両刃斧",
+  "zh_cn": "铁箍双刃斧"
+ },
+ "axe_c3": {
+  "ko": "초승달 양날도끼",
+  "en": "Crescent Double Axe",
+  "ja": "三日月の両刃斧",
+  "zh_cn": "新月双刃斧"
+ },
+ "axe_c4": {
+  "ko": "성문 파괴자",
+  "en": "Gatebreaker",
+  "ja": "城門砕き",
+  "zh_cn": "破门者"
+ },
+ "axe_d1": {
+  "ko": "나무꾼의 양날도끼",
+  "en": "Woodsman's Double Axe",
+  "ja": "木こりの両刃斧",
+  "zh_cn": "樵夫双刃斧"
+ },
+ "axe_d2": {
+  "ko": "무쇠 양날도끼",
+  "en": "Iron Double Axe",
+  "ja": "鉄の両刃斧",
+  "zh_cn": "铁制双刃斧"
+ },
+ "axe_d3": {
+  "ko": "광부의 양날도끼",
+  "en": "Miner's Double Axe",
+  "ja": "鉱夫の両刃斧",
+  "zh_cn": "矿工双刃斧"
+ },
+ "axe_d4": {
+  "ko": "병사의 양날도끼",
+  "en": "Footman's Double Axe",
+  "ja": "兵士の両刃斧",
+  "zh_cn": "士兵双刃斧"
+ },
+ "axe_s1": {
+  "ko": "펜드래곤의 분노",
+  "en": "Pendragon's Wrath",
+  "ja": "ペンドラゴンの怒り",
+  "zh_cn": "潘德拉贡之怒"
+ },
+ "axe_s2": {
+  "ko": "아발론의 쌍월",
+  "en": "Twin Moons of Avalon",
+  "ja": "アヴァロンの双月",
+  "zh_cn": "阿瓦隆双月"
+ },
+ "long_a1": {
+  "ko": "사자왕의 검",
+  "en": "Lionheart Blade",
+  "ja": "獅子王の剣",
+  "zh_cn": "狮心王之剑"
+ },
+ "long_a2": {
+  "ko": "황혼의 장검",
+  "en": "Twilight Longsword",
+  "ja": "黄昏の長剣",
+  "zh_cn": "黄昏长剑"
+ },
+ "long_a3": {
+  "ko": "원탁의 검",
+  "en": "Round Table Sword",
+  "ja": "円卓の剣",
+  "zh_cn": "圆桌之剑"
+ },
+ "long_b1": {
+  "ko": "푸른 강철 장검",
+  "en": "Bluesteel Longsword",
+  "ja": "青鋼の長剣",
+  "zh_cn": "蓝钢长剑"
+ },
+ "long_b2": {
+  "ko": "은빛 맹세검",
+  "en": "Silver Oath Blade",
+  "ja": "銀の誓いの剣",
+  "zh_cn": "银誓之剑"
+ },
+ "long_b3": {
+  "ko": "바람 가르는 검",
+  "en": "Galecutter",
+  "ja": "風切りの剣",
+  "zh_cn": "断风剑"
+ },
+ "long_c1": {
+  "ko": "강철 롱소드",
+  "en": "Steel Longsword",
+  "ja": "鋼のロングソード",
+  "zh_cn": "钢制长剑"
+ },
+ "long_c2": {
+  "ko": "기사단 롱소드",
+  "en": "Order Longsword",
+  "ja": "騎士団の長剣",
+  "zh_cn": "骑士团长剑"
+ },
+ "long_c3": {
+  "ko": "넓은날 롱소드",
+  "en": "Broadblade Longsword",
+  "ja": "幅広の長剣",
+  "zh_cn": "宽刃长剑"
+ },
+ "long_c4": {
+  "ko": "성채 수호검",
+  "en": "Keep Warden's Sword",
+  "ja": "城塞の守護剣",
+  "zh_cn": "城塞守护剑"
+ },
+ "long_d1": {
+  "ko": "낡은 롱소드",
+  "en": "Worn Longsword",
+  "ja": "古びた長剣",
+  "zh_cn": "破旧长剑"
+ },
+ "long_d2": {
+  "ko": "무쇠 롱소드",
+  "en": "Iron Longsword",
+  "ja": "鉄の長剣",
+  "zh_cn": "铁制长剑"
+ },
+ "long_d3": {
+  "ko": "병사의 롱소드",
+  "en": "Footman's Longsword",
+  "ja": "兵士の長剣",
+  "zh_cn": "士兵长剑"
+ },
+ "long_d4": {
+  "ko": "순찰대 롱소드",
+  "en": "Patrol Longsword",
+  "ja": "巡察隊の長剣",
+  "zh_cn": "巡逻队长剑"
+ },
+ "long_s1": {
+  "ko": "칼리번",
+  "en": "Caliburn",
+  "ja": "カリバーン",
+  "zh_cn": "卡利本"
+ },
+ "long_s2": {
+  "ko": "엑스칼리버",
+  "en": "Excalibur",
+  "ja": "エクスカリバー",
+  "zh_cn": "王者之剑"
+ },
+ "short_a1": {
+  "ko": "독사의 송곳니",
+  "en": "Viper's Fang",
+  "ja": "毒蛇の牙",
+  "zh_cn": "毒蛇之牙"
+ },
+ "short_a2": {
+  "ko": "핏빛 맹세",
+  "en": "Crimson Vow",
+  "ja": "紅の誓い",
+  "zh_cn": "猩红誓约"
+ },
+ "short_a3": {
+  "ko": "왕실 근위검",
+  "en": "Royal Guard Blade",
+  "ja": "王室近衛の剣",
+  "zh_cn": "王室近卫剑"
+ },
+ "short_b1": {
+  "ko": "서리 숏소드",
+  "en": "Frostbite",
+  "ja": "霜の小剣",
+  "zh_cn": "寒霜短剑"
+ },
+ "short_b2": {
+  "ko": "청동 잎날검",
+  "en": "Bronze Leafblade",
+  "ja": "青銅の葉剣",
+  "zh_cn": "青铜叶刃剑"
+ },
+ "short_b3": {
+  "ko": "은빛 송곳검",
+  "en": "Silver Stinger",
+  "ja": "銀の突剣",
+  "zh_cn": "银刺剑"
+ },
+ "short_c1": {
+  "ko": "강철 숏소드",
+  "en": "Steel Shortsword",
+  "ja": "鋼の小剣",
+  "zh_cn": "钢制短剑"
+ },
+ "short_c2": {
+  "ko": "글라디우스",
+  "en": "Gladius",
+  "ja": "グラディウス",
+  "zh_cn": "罗马短剑"
+ },
+ "short_c3": {
+  "ko": "경비병 숏소드",
+  "en": "Watchman's Shortsword",
+  "ja": "警備兵の小剣",
+  "zh_cn": "卫兵短剑"
+ },
+ "short_c4": {
+  "ko": "가시날 숏소드",
+  "en": "Barbed Shortsword",
+  "ja": "棘刃の小剣",
+  "zh_cn": "棘刃短剑"
+ },
+ "short_d1": {
+  "ko": "녹슨 숏소드",
+  "en": "Rusty Shortsword",
+  "ja": "錆びた小剣",
+  "zh_cn": "生锈短剑"
+ },
+ "short_d2": {
+  "ko": "무쇠 숏소드",
+  "en": "Iron Shortsword",
+  "ja": "鉄の小剣",
+  "zh_cn": "铁制短剑"
+ },
+ "short_d3": {
+  "ko": "종자의 숏소드",
+  "en": "Squire's Shortsword",
+  "ja": "従者の小剣",
+  "zh_cn": "侍从短剑"
+ },
+ "short_d4": {
+  "ko": "사냥꾼의 숏소드",
+  "en": "Hunter's Shortsword",
+  "ja": "狩人の小剣",
+  "zh_cn": "猎人短剑"
+ },
+ "short_s1": {
+  "ko": "카른웨난",
+  "en": "Carnwennan",
+  "ja": "カルンウェナン",
+  "zh_cn": "卡恩温南"
+ },
+ "short_s2": {
+  "ko": "클라렌트",
+  "en": "Clarent",
+  "ja": "クラレント",
+  "zh_cn": "克拉伦特"
+ }
+}

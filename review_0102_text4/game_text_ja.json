@@ -1,0 +1,704 @@
+{
+ "title_world": "カルデラン王国",
+ "opening": [
+  {
+   "bg": "opening_01_burning_kingdom",
+   "lines": [
+    "カルデランは燃えた。",
+    "たった一夜で。"
+   ]
+  },
+  {
+   "bg": "opening_02_demon_knight",
+   "lines": [
+    "魔界から来た騎士。",
+    "慈悲はなかった。"
+   ]
+  },
+  {
+   "bg": "opening_03_castle_of_night",
+   "lines": [
+    "裏切りの魔術師が",
+    "城を売り渡した。"
+   ]
+  },
+  {
+   "bg": "opening_04_three_knights",
+   "lines": [
+    "生き残りし三騎士。",
+    "先陣はセドリック。"
+   ]
+  },
+  {
+   "bg": "opening_05_knight_and_castle",
+   "lines": [
+    "狙うはただ一人。",
+    "デーモンナイト！"
+   ],
+   "layers": [
+    "opening_05_layer_villains",
+    "opening_05_layer_hero"
+   ]
+  },
+  {
+   "bg": "opening_06_title_flash",
+   "lines": [
+    "剣よ、輝け！",
+    "王国を取り戻せ！"
+   ]
+  }
+ ],
+ "ending": [
+  {
+   "fx": "s6_ending_dawn",
+   "fx_loop": "s6_ending_dawn_loop",
+   "lines": [
+    "門は閉じた。",
+    "朝が来た。"
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "深淵は消えた。",
+    "誓いは果たされた。"
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "カルデランは",
+    "再び立ち上がる。"
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "title": "カルデラン王国",
+   "lines": [
+    "DEMO"
+   ]
+  },
+  {
+   "title": "制作",
+   "lines": [
+    "Calderan Team"
+   ]
+  },
+  {
+   "title": "ドット絵",
+   "lines": [
+    "PixelLab"
+   ]
+  },
+  {
+   "title": "背景・物語の草案",
+   "lines": [
+    "Google Gemini"
+   ]
+  },
+  {
+   "title": "エフェクトツール",
+   "lines": [
+    "pixelfx (patch-gg, MIT)",
+    "Sprite Fusion — Hugo Duprez",
+    "Hollow Crown — rehan-remade"
+   ]
+  },
+  {
+   "title": "効果音 (CC0)",
+   "lines": [
+    "Kenney",
+    "artisticdude (OpenGameArt)",
+    "StarNinjas (OpenGameArt)",
+    "plinkfx — Maximilian Feix"
+   ]
+  },
+  {
+   "title": "フォント",
+   "lines": [
+    "Galmuri — quiple (OFL 1.1)"
+   ]
+  },
+  {
+   "title": "エンジン",
+   "lines": [
+    "Godot Engine (MIT)",
+    "Juan Linietsky, Ariel Manzur",
+    "and contributors"
+   ]
+  },
+  {
+   "title": "開発アシスタント",
+   "lines": [
+    "Claude Code (Anthropic)"
+   ]
+  },
+  {
+   "title": "",
+   "lines": [
+    "遊んでくれて感謝！"
+   ]
+  }
+ ],
+ "the_end": "THE END",
+ "characters": [
+  {
+   "stats": "res://actors/player/player_stats.tres",
+   "name_en": "CEDRIC",
+   "name_ko": "セドリック",
+   "hud_portrait": "res://art/ui/hud_v3/portrait_arthur.png",
+   "blurb": "王国の先陣を切る騎士",
+   "ki_burst": "光よ、昇れ！"
+  },
+  {
+   "stats": "res://actors/player/player_stats_guanyu.tres",
+   "name_en": "GAWAIN",
+   "name_ko": "ガウェイン",
+   "blurb": "剛力の巨漢戦士",
+   "ki_burst": "全て砕いてやる！"
+  },
+  {
+   "stats": "res://actors/player/player_stats_zhangfei.tres",
+   "name_en": "LANCELOT",
+   "name_ko": "ランスロット",
+   "blurb": "素早く鋭い騎士",
+   "ki_burst": "風を断つ！"
+  }
+ ],
+ "bosses": {
+  "boss_b": {
+   "name_en": "PHANTOM WARLOCK",
+   "name_ko": "幻影の黒魔術師",
+   "intro": [
+    "また生贄が来たか。"
+   ],
+   "summon": "目覚めよ、石像！",
+   "defeat": [
+    "これは幻にすぎん。",
+    "塔で待っておるぞ。"
+   ]
+  },
+  "boss": {
+   "name_en": "DEMON KNIGHT",
+   "name_ko": "デーモンナイト",
+   "intro": [
+    "人間など要らぬ。"
+   ],
+   "phase2": "恐怖を見せてやる！",
+   "defeat": [
+    "やるな、虫けら。",
+    "森で殺してやる。"
+   ],
+   "defeat_final": [
+    "門は…開く。"
+   ]
+  },
+  "blood_orc": {
+   "name_en": "BLOOD ORC",
+   "name_ko": "ブラッドオーク",
+   "intro": [
+    "新鮮な肉だ！"
+   ],
+   "defeat": [
+    "腹が…減った…"
+   ]
+  },
+  "arachnid_queen": {
+   "name_en": "ARACHNID QUEEN",
+   "name_ko": "アラクニドクイーン",
+   "intro": [
+    "我が巣へようこそ。"
+   ],
+   "phase2": "よくも私の脚を！",
+   "defeat": [
+    "我が子らよ…"
+   ]
+  },
+  "troll_miner": {
+   "name_en": "TROLL MINER",
+   "name_ko": "ガストロール鉱夫",
+   "intro": [
+    "窒息して死ね！"
+   ],
+   "defeat": [
+    "ガスが…漏れる…"
+   ]
+  },
+  "goliath_brute": {
+   "name_en": "GOLIATH BRUTE",
+   "name_ko": "ゴリアテ・ブルート",
+   "intro": [
+    "すり潰してやる！"
+   ],
+   "phase2": "ドリルが燃えるぜ！",
+   "defeat": [
+    "俺の鉱山が…"
+   ]
+  },
+  "enemy_amalgam": {
+   "name_en": "AMALGAM GHOUL",
+   "name_ko": "融合グール",
+   "intro": [
+    "水の中は…寒い…"
+   ],
+   "defeat": [
+    "やっと…暖かい…"
+   ]
+  },
+  "enemy_commander": {
+   "name_en": "PHANTOM COMMANDER",
+   "name_ko": "先代騎士団長",
+   "intro": [
+    "門は私が守る。"
+   ],
+   "phase2": "騎士団、突撃！",
+   "defeat": [
+    "呪いは解けた。",
+    "我が力を授けよう。"
+   ]
+  },
+  "enemy_ronin": {
+   "name_en": "NAMELESS RONIN",
+   "name_ko": "名もなき剣客",
+   "intro": [
+    "剣を抜け。"
+   ],
+   "phase2": "ここからは本気だ。",
+   "defeat": [
+    "良い…勝負だった。"
+   ]
+  },
+  "enemy_lich": {
+   "name_en": "LICH",
+   "name_ko": "リッチ",
+   "intro": [
+    "生者は去れ。"
+   ],
+   "defeat": [
+    "やっと…眠れる…"
+   ]
+  },
+  "enemy_warlock": {
+   "name_en": "BLACK WARLOCK",
+   "name_ko": "黒魔術師",
+   "intro": [
+    "王国？私が売った。"
+   ],
+   "phase2": "魔界は深淵に喰われた",
+   "defeat": [
+    "門は開いた。",
+    "深淵も来るぞ…"
+   ]
+  },
+  "enemy_hell_hound": {
+   "name_en": "HELL HOUND",
+   "name_ko": "ヘルハウンド"
+  },
+  "enemy_boss_abyss": {
+   "name_en": "ABYSS DEMON KNIGHT",
+   "name_ko": "深淵の魔騎士",
+   "intro": [
+    "この地は我がものだ。"
+   ],
+   "phase2": "全て呑み込んでやる！",
+   "defeat": [
+    "虫けらごときに…"
+   ]
+  }
+ },
+ "enemies": {
+  "bandit": {
+   "name_en": "RED BANDIT",
+   "name_ko": "赤い山賊"
+  },
+  "archer": {
+   "name_en": "RED ARCHER",
+   "name_ko": "赤い弓兵"
+  },
+  "assassin": {
+   "name_en": "BLACK ASSASSIN",
+   "name_ko": "黒い暗殺者"
+  },
+  "brute": {
+   "name_en": "BALD BRUTE",
+   "name_ko": "禿頭の巨漢"
+  },
+  "gargoyle": {
+   "name_en": "STONE GARGOYLE",
+   "name_ko": "石のガーゴイル"
+  },
+  "forest_wolf": {
+   "name_en": "FOREST WOLF",
+   "name_ko": "森の狼"
+  },
+  "poison_goblin": {
+   "name_en": "POISON GOBLIN",
+   "name_ko": "猛毒ゴブリン"
+  },
+  "heavy_merc": {
+   "name_en": "HEAVY MERC",
+   "name_ko": "重装傭兵"
+  },
+  "bomb_goblin": {
+   "name_en": "BOMB GOBLIN",
+   "name_ko": "爆弾ゴブリン"
+  },
+  "mask_enforcer": {
+   "name_en": "MASK ENFORCER",
+   "name_ko": "防毒面の執行官"
+  },
+  "rust_golem": {
+   "name_en": "RUST GOLEM",
+   "name_ko": "錆びた鉄ゴーレム"
+  },
+  "skeleton": {
+   "name_en": "SKELETON SOLDIER",
+   "name_ko": "骸骨兵"
+  },
+  "wraith": {
+   "name_en": "VENGEFUL WRAITH",
+   "name_ko": "怨みの亡霊"
+  },
+  "ghoul": {
+   "name_en": "SLUDGE GHOUL",
+   "name_ko": "汚水グール"
+  },
+  "minotaur": {
+   "name_en": "MINOTAUR AXEMAN",
+   "name_ko": "ミノタウロス斧兵"
+  },
+  "dullahan": {
+   "name_en": "DULLAHAN LANCER",
+   "name_ko": "デュラハン槍兵"
+  },
+  "skel_mage": {
+   "name_en": "SKELETON MAGE",
+   "name_ko": "骸骨魔術師"
+  },
+  "grimoire": {
+   "name_en": "FLYING GRIMOIRE",
+   "name_ko": "空飛ぶ魔導書"
+  },
+  "elite_knight": {
+   "name_en": "ELITE KNIGHT",
+   "name_ko": "精鋭騎士"
+  },
+  "fire_spirit": {
+   "name_en": "FIRE SPIRIT",
+   "name_ko": "炎の精霊"
+  },
+  "spiderling": {
+   "name_en": "SPIDERLING",
+   "name_ko": "子グモ"
+  }
+ },
+ "stage_clear": {
+  "stage1_main": [
+   "奴は森へ逃げた。",
+   "後を追え！"
+  ],
+  "stage1_side": [
+   "幻影を退けた。",
+   "宝物庫が開いた！"
+  ],
+  "stage2": [
+   "蜘蛛の女王を斬った。",
+   "次は魔石の鉱山。"
+  ],
+  "stage3": [
+   "鉱山は崩れた。",
+   "下には納骨堂が。"
+  ],
+  "stage4": [
+   "団長の魂が",
+   "お前を守る。"
+  ],
+  "stage5": [
+   "裏切り者を斬った。",
+   "だが門は開いた。"
+  ],
+  "stage6": [
+   "深淵は散った。",
+   "王国に朝が来る。"
+  ]
+ },
+ "stage_intro": {
+  "stage1": [
+   "ここは夜の城。",
+   "玉座を取り戻せ！"
+  ],
+  "stage2": [
+   "奴を追って",
+   "血の森へ！"
+  ],
+  "stage3": [
+   "魔石の鉱山だ。",
+   "補給を断て！"
+  ],
+  "stage4": [
+   "古き騎士の納骨堂。",
+   "死者が目覚めた。"
+  ],
+  "stage5": [
+   "虚無の塔だ。",
+   "裏切り者を探せ！"
+  ],
+  "stage6": [
+   "門の先は魔界。",
+   "決着をつけろ！"
+  ]
+ },
+ "captions": {
+  "vault_open": [
+   "宝物庫の扉が",
+   "開いた！"
+  ],
+  "secret_passage": [
+   "隠し通路の先は",
+   "玉座の間だ！"
+  ],
+  "stage2_branch": [
+   "どちらへ行く？"
+  ],
+  "stage2_secret": [
+   "隠し倉庫だ！"
+  ],
+  "stage3_branch": [
+   "ガス室に何かある。"
+  ],
+  "stage3_secret": [
+   "所長の金庫だ！"
+  ],
+  "stage3_collapse": [
+   "鉱山が崩れる！",
+   "早く脱出しろ！"
+  ],
+  "stage4_branch": [
+   "ひび割れた壁がある。"
+  ],
+  "stage4_secret": [
+   "呪いなき祭壇だ。",
+   "遺品を借りよう。"
+  ],
+  "stage4_seal": [
+   "団長、安らかに。",
+   "塔の封印が解けた。"
+  ],
+  "stage5_branch": [
+   "本棚の裏に道がある。"
+  ],
+  "stage5_secret": [
+   "聖者の祝福だ。"
+  ],
+  "stage5_void": [
+   "塔が崩れる！",
+   "上へ登れ！"
+  ],
+  "stage6_branch": [
+   "獣の息づかいだ…"
+  ],
+  "stage6_secret": [
+   "風のブーツだ！",
+   "体が軽くなる。"
+  ],
+  "stage6_collapse": [
+   "道が崩れる！",
+   "止まるな！"
+  ]
+ },
+ "game_over": "ここまでか…",
+ "continue": "立ち上がれ！",
+ "items": {
+  "Small Potion": [
+   "MINOR POTION",
+   "下級生命水",
+   "体力を少し回復"
+  ],
+  "Super Potion": [
+   "MAJOR POTION",
+   "上級生命水",
+   "体力を大きく回復"
+  ],
+  "Mana Potion": [
+   "MANA POTION",
+   "マナの薬",
+   "マナを回復"
+  ],
+  "Blessing": [
+   "DIVINE BLESSING",
+   "神聖な祝福",
+   "しばらく攻撃力上昇"
+  ],
+  "Haste": [
+   "WIND ELIXIR",
+   "風の霊薬",
+   "しばらく速度上昇"
+  ],
+  "Chicken Leg": [
+   "ROAST MEAT",
+   "焼き肉",
+   "体力を回復"
+  ],
+  "Boots of Speed": [
+   "LEATHER BOOTS",
+   "革のブーツ",
+   "移動速度上昇"
+  ],
+  "Boots of Wind": [
+   "BOOTS OF WIND",
+   "風のブーツ",
+   "速度が大きく上昇"
+  ],
+  "Chain Mail": [
+   "CHAIN MAIL",
+   "鎖かたびら",
+   "防御力上昇"
+  ],
+  "Plate Armor": [
+   "PLATE ARMOR",
+   "板金鎧",
+   "防御上昇、少し遅い"
+  ],
+  "Leather Cap": [
+   "LEATHER CAP",
+   "革の帽子",
+   "防御力が少し上昇"
+  ],
+  "Iron Helm": [
+   "IRON HELM",
+   "鋼の兜",
+   "防御力上昇"
+  ],
+  "Wooden Shield": [
+   "WOODEN SHIELD",
+   "木の盾",
+   "防御力上昇"
+  ],
+  "Tower Shield": [
+   "TOWER SHIELD",
+   "タワーシールド",
+   "防御上昇、少し遅い"
+  ],
+  "Ring of Strength": [
+   "RING OF POWER",
+   "力の指輪",
+   "攻撃力上昇"
+  ],
+  "Ring of Vitality": [
+   "RING OF LIFE",
+   "生命の指輪",
+   "最大体力上昇"
+  ],
+  "Dagger": [
+   "THROWING DAGGER",
+   "投げ短剣",
+   "遠くへ投げる"
+  ],
+  "Hammer": [
+   "THROWING HAMMER",
+   "投げ槌",
+   "敵を気絶させる"
+  ],
+  "Small Oil": [
+   "FIRE FLASK",
+   "火炎瓶",
+   "投げると燃え上がる"
+  ],
+  "Large Oil": [
+   "HELLFIRE FLASK",
+   "地獄の火炎瓶",
+   "大きな炎が上がる"
+  ],
+  "Sword": [
+   "BROADSWORD",
+   "ブロードソード",
+   "古びた剣"
+  ],
+  "Gem": [
+   "RUBY GEM",
+   "紅い宝石",
+   "高得点"
+  ],
+  "Gold": [
+   "GOLD COIN",
+   "金貨",
+   "得点"
+  ],
+  "Key": [
+   "IRON KEY",
+   "鉄の鍵",
+   "鍵付きの箱を開ける"
+  ],
+  "Ancient Ring": [
+   "ANCIENT RING",
+   "古代守護者の指輪",
+   "全能力上昇"
+  ],
+  "Leather Gloves": [
+   "LEATHER GLOVES",
+   "革の手袋",
+   "攻撃力が少し上昇"
+  ],
+  "Bronze Bracer": [
+   "BRONZE BRACER",
+   "青銅の腕輪",
+   "防御力が少し上昇"
+  ],
+  "Ruby Pendant": [
+   "RUBY PENDANT",
+   "ルビーの首飾り",
+   "最大体力が少し上昇"
+  ],
+  "Feather Charm": [
+   "FEATHER CHARM",
+   "羽のお守り",
+   "速度が少し上昇"
+  ],
+  "Silver Circlet": [
+   "SILVER CIRCLET",
+   "銀の髪飾り",
+   "最大体力が少し上昇"
+  ],
+  "Padded Vest": [
+   "PADDED VEST",
+   "綿入りの胴着",
+   "防御力が少し上昇"
+  ],
+  "Buckler": [
+   "BUCKLER",
+   "バックラー",
+   "防御力が少し上昇"
+  ],
+  "Holy Relic": [
+   "HOLY RELIC",
+   "聖光の聖遺物",
+   "光で全ての敵を焼く"
+  ],
+  "Thunder Rod": [
+   "THUNDER ROD",
+   "雷電の杖",
+   "敵ごとに雷が落ちる"
+  ],
+  "Meteor Orb": [
+   "METEOR ORB",
+   "隕石の宝珠",
+   "隕石を落とす"
+  ],
+  "Frost Horn": [
+   "FROST HORN",
+   "霜の角笛",
+   "氷で敵を遅くする"
+  ],
+  "Inferno Scroll": [
+   "INFERNO SCROLL",
+   "業火の巻物",
+   "炎の輪で敵を焼く"
+  ],
+  "Silver Oath Ring": [
+   "SILVER OATH RING",
+   "銀の誓いの指輪",
+   "死者と亡霊に強い"
+  ]
+ }
+}

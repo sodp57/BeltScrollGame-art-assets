@@ -12,6 +12,8 @@
 Game style: 1990s dark medieval fantasy arcade beat 'em up, in the spirit of old tabletop dungeon adventures. Dark and serious, never bright or triumphant. Instrumental, loopable, around 90 seconds.
 ```
 
+- 06(스테이지 클리어)에는 "Dark and serious, never bright or triumphant." 문장을 빼고 붙입니다(사용자 01/02: 사기가 올라가는 느낌).
+
 ## 곡별 프롬프트
 
 ### 01_title — 타이틀 화면
@@ -41,7 +43,7 @@ Boss battle: A cursed black knight rises from his throne. Crushing, merciless, h
 
 ### 06_stage_clear — 스테이지 클리어 (짧은 곡)
 ```
-Stage clear jingle: The enemy is dead, but at a cost. Short and grave, 8 seconds long.
+Stage clear jingle: The boss has fallen and the heroes raise their swords. Victorious, proud, rousing, ready for the next battle. Short, 8 seconds long, ending on a strong final hit.
 ```
 
 ### 07_game_over — 게임 오버 (짧은 곡)

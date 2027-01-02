@@ -1,0 +1,716 @@
+{
+ "_note": "art-owned game text v2 (2027-01-02, four languages). Keys are stable ids, same in every game_text_<lang>.json. Max 2 lines per screen; per line ko/ja/zh 12 chars, en 24 (spaces included). name_ko and items[1] hold the name in THAT file's language.",
+ "title_world": "칼데란 왕국",
+ "opening": [
+  {
+   "bg": "opening_01_burning_kingdom",
+   "lines": [
+    "칼데란이 불탔다.",
+    "단 하룻밤에."
+   ]
+  },
+  {
+   "bg": "opening_02_demon_knight",
+   "lines": [
+    "마계에서 온 기사.",
+    "자비는 없었다."
+   ]
+  },
+  {
+   "bg": "opening_03_castle_of_night",
+   "lines": [
+    "배신한 마법사가",
+    "왕성을 넘겼다."
+   ]
+  },
+  {
+   "bg": "opening_04_three_knights",
+   "lines": [
+    "살아남은 기사 셋.",
+    "세드릭이 앞장선다."
+   ]
+  },
+  {
+   "bg": "opening_05_knight_and_castle",
+   "lines": [
+    "목표는 하나.",
+    "데몬 나이트!"
+   ],
+   "layers": [
+    "opening_05_layer_villains",
+    "opening_05_layer_hero"
+   ],
+   "layers_note": "optional: start from opening_03 image, fade in villains then hero (pixel-exact overlays of the full image)"
+  },
+  {
+   "bg": "opening_06_title_flash",
+   "lines": [
+    "검이여, 빛나라!",
+    "왕국을 되찾아라!"
+   ]
+  }
+ ],
+ "ending_note": "Demo ending (12/03): after the stage-6 clear caption + result -> ending scenes (same shape as opening; 'fx' = vfx_frames animation played full-screen x3, 'fx_loop' after it, holds on the last scene) -> credits roll -> THE END -> ranking/title.",
+ "ending": [
+  {
+   "fx": "s6_ending_dawn",
+   "fx_loop": "s6_ending_dawn_loop",
+   "lines": [
+    "문이 닫혔다.",
+    "아침이 왔다."
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "심연은 사라지고",
+    "맹세는 지켜졌다."
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "칼데란은",
+    "다시 일어선다."
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "title": "칼데란 왕국",
+   "lines": [
+    "DEMO"
+   ]
+  },
+  {
+   "title": "만든 사람",
+   "lines": [
+    "Calderan Team"
+   ]
+  },
+  {
+   "title": "도트 그림",
+   "lines": [
+    "PixelLab"
+   ]
+  },
+  {
+   "title": "배경·이야기 초안",
+   "lines": [
+    "Google Gemini"
+   ]
+  },
+  {
+   "title": "이펙트 도구",
+   "lines": [
+    "pixelfx (patch-gg, MIT)",
+    "Sprite Fusion — Hugo Duprez",
+    "Hollow Crown — rehan-remade"
+   ]
+  },
+  {
+   "title": "효과음 (CC0)",
+   "lines": [
+    "Kenney",
+    "artisticdude (OpenGameArt)",
+    "StarNinjas (OpenGameArt)",
+    "plinkfx — Maximilian Feix"
+   ]
+  },
+  {
+   "title": "글꼴",
+   "lines": [
+    "갈무리 Galmuri — quiple (OFL 1.1)"
+   ]
+  },
+  {
+   "title": "엔진",
+   "lines": [
+    "Godot Engine (MIT)",
+    "Juan Linietsky, Ariel Manzur",
+    "and contributors"
+   ]
+  },
+  {
+   "title": "개발 도우미",
+   "lines": [
+    "Claude Code (Anthropic)"
+   ]
+  },
+  {
+   "title": "",
+   "lines": [
+    "플레이 감사합니다!"
+   ]
+  }
+ ],
+ "the_end": "THE END",
+ "characters": [
+  {
+   "stats": "res://actors/player/player_stats.tres",
+   "name_en": "CEDRIC",
+   "name_ko": "세드릭",
+   "hud_portrait": "res://art/ui/hud_v3/portrait_arthur.png",
+   "blurb": "칼데란의 선봉 기사",
+   "ki_burst": "빛이여, 솟아라!"
+  },
+  {
+   "stats": "res://actors/player/player_stats_guanyu.tres",
+   "name_en": "GAWAIN",
+   "name_ko": "가웨인",
+   "blurb": "힘센 거구의 전사",
+   "ki_burst": "전부 부숴 주마!"
+  },
+  {
+   "stats": "res://actors/player/player_stats_zhangfei.tres",
+   "name_en": "LANCELOT",
+   "name_ko": "랜슬롯",
+   "blurb": "빠르고 날카로운 기사",
+   "ki_burst": "바람을 가른다!"
+  }
+ ],
+ "bosses": {
+  "boss_b": {
+   "name_en": "PHANTOM WARLOCK",
+   "name_ko": "환영 흑주술사",
+   "intro": [
+    "제물이 또 왔군."
+   ],
+   "summon": "깨어나라, 석상아!",
+   "defeat": [
+    "이건 환영일 뿐.",
+    "탑에서 기다리마."
+   ]
+  },
+  "boss": {
+   "name_en": "DEMON KNIGHT",
+   "name_ko": "데몬 나이트",
+   "intro": [
+    "인간은 필요 없다."
+   ],
+   "phase2": "공포를 보여 주마!",
+   "defeat": [
+    "제법이군, 벌레.",
+    "숲에서 죽여 주마."
+   ],
+   "defeat_final": [
+    "문은... 열린다."
+   ],
+   "defeat_note": "stage 1: defeat = retreat lines (kneels, vanishes in crimson flame). defeat_final = stage 5 last words."
+  },
+  "blood_orc": {
+   "name_en": "BLOOD ORC",
+   "name_ko": "블러드 오크",
+   "intro": [
+    "신선한 고기다!"
+   ],
+   "defeat": [
+    "배가... 고프다..."
+   ],
+   "stage": "stage2 side route mid-boss"
+  },
+  "arachnid_queen": {
+   "name_en": "ARACHNID QUEEN",
+   "name_ko": "아라크니드 퀸",
+   "intro": [
+    "내 둥지에 잘 왔다."
+   ],
+   "phase2": "감히 내 다리를!",
+   "defeat": [
+    "내 새끼들아..."
+   ],
+   "stage": "stage2 boss"
+  },
+  "troll_miner": {
+   "name_en": "TROLL MINER",
+   "name_ko": "가스통 트롤 광부",
+   "intro": [
+    "숨 막혀 죽어라!"
+   ],
+   "defeat": [
+    "가스가... 샌다..."
+   ],
+   "stage": "stage3 side route mid-boss"
+  },
+  "goliath_brute": {
+   "name_en": "GOLIATH BRUTE",
+   "name_ko": "골리앗 브루트",
+   "intro": [
+    "갈아 버려 주마!"
+   ],
+   "phase2": "드릴이 불탄다!",
+   "defeat": [
+    "내 광산이..."
+   ],
+   "stage": "stage3 boss"
+  },
+  "enemy_amalgam": {
+   "name_en": "AMALGAM GHOUL",
+   "name_ko": "융합 구울",
+   "intro": [
+    "물속은... 춥다..."
+   ],
+   "defeat": [
+    "이제... 따뜻해..."
+   ],
+   "stage": "stage4 side route mid-boss (key = scene file name)"
+  },
+  "enemy_commander": {
+   "name_en": "PHANTOM COMMANDER",
+   "name_ko": "선대 기사단장",
+   "intro": [
+    "문은 내가 지킨다."
+   ],
+   "phase2": "기사단, 돌격!",
+   "defeat": [
+    "저주가 풀렸다.",
+    "내 힘을 가져가라."
+   ],
+   "stage": "stage4 boss (key = scene file name; phase 2 summons 2 skeletons)"
+  },
+  "enemy_ronin": {
+   "name_en": "NAMELESS RONIN",
+   "name_ko": "이름 없는 검객",
+   "intro": [
+    "검을 뽑아라."
+   ],
+   "phase2": "이제 진심이다.",
+   "defeat": [
+    "좋은... 승부였다."
+   ]
+  },
+  "enemy_lich": {
+   "name_en": "LICH",
+   "name_ko": "리치",
+   "intro": [
+    "산 자는 나가라."
+   ],
+   "defeat": [
+    "이제... 잠든다..."
+   ]
+  },
+  "enemy_warlock": {
+   "name_en": "BLACK WARLOCK",
+   "name_ko": "흑주술사",
+   "intro": [
+    "왕국? 내가 팔았다."
+   ],
+   "phase2": "마계는 심연에 먹혔다.",
+   "defeat": [
+    "문은 열렸다.",
+    "심연도 따라온다..."
+   ]
+  },
+  "enemy_hell_hound": {
+   "name_en": "HELL HOUND",
+   "name_ko": "지옥 사냥개"
+  },
+  "enemy_boss_abyss": {
+   "name_en": "ABYSS DEMON KNIGHT",
+   "name_ko": "심연의 데몬 나이트",
+   "intro": [
+    "이 땅은 내 것이다."
+   ],
+   "phase2": "모조리 삼켜 주마!",
+   "defeat": [
+    "벌레 따위에게..."
+   ]
+  }
+ },
+ "enemies": {
+  "bandit": {
+   "name_en": "RED BANDIT",
+   "name_ko": "붉은 산적"
+  },
+  "archer": {
+   "name_en": "RED ARCHER",
+   "name_ko": "붉은 궁수"
+  },
+  "assassin": {
+   "name_en": "BLACK ASSASSIN",
+   "name_ko": "검은 암살자"
+  },
+  "brute": {
+   "name_en": "BALD BRUTE",
+   "name_ko": "대머리 거한"
+  },
+  "gargoyle": {
+   "name_en": "STONE GARGOYLE",
+   "name_ko": "돌 가고일"
+  },
+  "forest_wolf": {
+   "name_en": "FOREST WOLF",
+   "name_ko": "숲 늑대"
+  },
+  "poison_goblin": {
+   "name_en": "POISON GOBLIN",
+   "name_ko": "맹독 고블린"
+  },
+  "heavy_merc": {
+   "name_en": "HEAVY MERC",
+   "name_ko": "중무장 용병"
+  },
+  "bomb_goblin": {
+   "name_en": "BOMB GOBLIN",
+   "name_ko": "폭탄 고블린"
+  },
+  "mask_enforcer": {
+   "name_en": "MASK ENFORCER",
+   "name_ko": "방독면 집행관"
+  },
+  "rust_golem": {
+   "name_en": "RUST GOLEM",
+   "name_ko": "녹슨 철골렘"
+  },
+  "skeleton": {
+   "name_en": "SKELETON SOLDIER",
+   "name_ko": "해골 병사"
+  },
+  "wraith": {
+   "name_en": "VENGEFUL WRAITH",
+   "name_ko": "원한 맺힌 유령"
+  },
+  "ghoul": {
+   "name_en": "SLUDGE GHOUL",
+   "name_ko": "오수 구울"
+  },
+  "minotaur": {
+   "name_en": "MINOTAUR AXEMAN",
+   "name_ko": "미노타우르스 도끼병"
+  },
+  "dullahan": {
+   "name_en": "DULLAHAN LANCER",
+   "name_ko": "듀라한 창병"
+  },
+  "skel_mage": {
+   "name_en": "SKELETON MAGE",
+   "name_ko": "해골 법사"
+  },
+  "grimoire": {
+   "name_en": "FLYING GRIMOIRE",
+   "name_ko": "날아다니는 마법서"
+  },
+  "elite_knight": {
+   "name_en": "ELITE KNIGHT",
+   "name_ko": "정예 기사"
+  },
+  "fire_spirit": {
+   "name_en": "FIRE SPIRIT",
+   "name_ko": "불의 정령"
+  },
+  "spiderling": {
+   "name_en": "SPIDERLING",
+   "name_ko": "새끼 거미"
+  }
+ },
+ "stage_clear": {
+  "stage1_main": [
+   "놈이 숲으로 달아났다.",
+   "뒤를 쫓아라!"
+  ],
+  "stage1_side": [
+   "환영을 물리쳤다.",
+   "보물고가 열렸다!"
+  ],
+  "stage2": [
+   "거미 여왕을 베었다.",
+   "다음은 마석 광산."
+  ],
+  "stage3": [
+   "광산이 무너졌다.",
+   "아래는 납골당이다."
+  ],
+  "stage4": [
+   "단장의 영혼이",
+   "너를 지켜 준다."
+  ],
+  "stage5": [
+   "배신자를 베었다.",
+   "그러나 문이 열렸다."
+  ],
+  "stage6": [
+   "심연이 흩어졌다.",
+   "왕국에 아침이 온다."
+  ]
+ },
+ "stage_intro": {
+  "stage1": [
+   "여기는 밤의 성.",
+   "왕좌를 되찾아라!"
+  ],
+  "stage2": [
+   "놈을 쫓아",
+   "피의 숲으로!"
+  ],
+  "stage3": [
+   "마석 광산이다.",
+   "보급을 끊어라!"
+  ],
+  "stage4": [
+   "옛 기사의 납골당.",
+   "망자가 깨어났다."
+  ],
+  "stage5": [
+   "공허의 탑이다.",
+   "배신자를 찾아라!"
+  ],
+  "stage6": [
+   "문 너머는 마계.",
+   "이제 끝을 내라!"
+  ]
+ },
+ "stage_note": "Six stages (11/16): 4 = sunken crypt (Gemini 14-B, art/story/stage4_design.md), 5 = void tower and 6 = gate of hell keep the Gemini 1-3 outline texts (moved from 4/5). stage1_side is no longer used (both routes end in the throne room).",
+ "captions_note": "mid-stage captions (2 lines). vault_open = when the side-route vault opens after the Phantom Warlock, secret_passage = arriving in the throne room through the vault (Gemini fix 1-3, 10/27).",
+ "captions": {
+  "vault_open": [
+   "보물고의 문이",
+   "열렸다!"
+  ],
+  "secret_passage": [
+   "비밀 통로의 끝.",
+   "왕좌의 방이다!"
+  ],
+  "stage2_branch": [
+   "어느 길로 갈까?"
+  ],
+  "stage2_secret": [
+   "숨겨진 창고다!"
+  ],
+  "stage3_branch": [
+   "가스실에 뭔가 있다."
+  ],
+  "stage3_secret": [
+   "소장의 금고다!"
+  ],
+  "stage3_collapse": [
+   "광산이 무너진다!",
+   "어서 나가라!"
+  ],
+  "stage4_branch": [
+   "금 간 벽이 있다."
+  ],
+  "stage4_secret": [
+   "저주 없는 제단이다.",
+   "유품을 빌려 가자."
+  ],
+  "stage4_seal": [
+   "단장님, 편히 쉬소서.",
+   "탑의 봉인이 풀렸다."
+  ],
+  "stage5_branch": [
+   "책장 뒤에 길이 있다."
+  ],
+  "stage5_secret": [
+   "성자의 축복이다."
+  ],
+  "stage5_void": [
+   "탑이 무너진다!",
+   "위로 올라가라!"
+  ],
+  "stage6_branch": [
+   "짐승의 숨소리다..."
+  ],
+  "stage6_secret": [
+   "바람의 장화다!",
+   "몸이 가벼워진다."
+  ],
+  "stage6_collapse": [
+   "길이 무너진다!",
+   "멈추지 마라!"
+  ]
+ },
+ "game_over": "여기서 끝인가...",
+ "continue": "다시 일어서라!",
+ "items": {
+  "Small Potion": [
+   "MINOR POTION",
+   "하급 생명수",
+   "체력 조금 회복"
+  ],
+  "Super Potion": [
+   "MAJOR POTION",
+   "상급 생명수",
+   "체력 크게 회복"
+  ],
+  "Mana Potion": [
+   "MANA POTION",
+   "마나의 물약",
+   "마나 회복"
+  ],
+  "Blessing": [
+   "DIVINE BLESSING",
+   "신성한 축복",
+   "잠시 공격력 상승"
+  ],
+  "Haste": [
+   "WIND ELIXIR",
+   "바람의 영약",
+   "잠시 속도 상승"
+  ],
+  "Chicken Leg": [
+   "ROAST MEAT",
+   "고기구이",
+   "체력 회복"
+  ],
+  "Boots of Speed": [
+   "LEATHER BOOTS",
+   "가죽 장화",
+   "이동 속도 상승"
+  ],
+  "Boots of Wind": [
+   "BOOTS OF WIND",
+   "바람의 장화",
+   "속도 크게 상승"
+  ],
+  "Chain Mail": [
+   "CHAIN MAIL",
+   "사슬 갑옷",
+   "방어력 상승"
+  ],
+  "Plate Armor": [
+   "PLATE ARMOR",
+   "판금 갑옷",
+   "방어 상승, 조금 느림"
+  ],
+  "Leather Cap": [
+   "LEATHER CAP",
+   "가죽 모자",
+   "방어력 조금 상승"
+  ],
+  "Iron Helm": [
+   "IRON HELM",
+   "강철 투구",
+   "방어력 상승"
+  ],
+  "Wooden Shield": [
+   "WOODEN SHIELD",
+   "나무 방패",
+   "방어력 상승"
+  ],
+  "Tower Shield": [
+   "TOWER SHIELD",
+   "타워 실드",
+   "방어 상승, 조금 느림"
+  ],
+  "Ring of Strength": [
+   "RING OF POWER",
+   "힘의 반지",
+   "공격력 상승"
+  ],
+  "Ring of Vitality": [
+   "RING OF LIFE",
+   "생명의 반지",
+   "최대 체력 상승"
+  ],
+  "Dagger": [
+   "THROWING DAGGER",
+   "투척 단검",
+   "멀리 던진다"
+  ],
+  "Hammer": [
+   "THROWING HAMMER",
+   "투척 망치",
+   "적을 기절시킨다"
+  ],
+  "Small Oil": [
+   "FIRE FLASK",
+   "화염병",
+   "던지면 불이 난다"
+  ],
+  "Large Oil": [
+   "HELLFIRE FLASK",
+   "지옥 화염병",
+   "큰 불길이 인다"
+  ],
+  "Sword": [
+   "BROADSWORD",
+   "브로드소드",
+   "낡은 검"
+  ],
+  "Gem": [
+   "RUBY GEM",
+   "붉은 보석",
+   "높은 점수"
+  ],
+  "Gold": [
+   "GOLD COIN",
+   "금화",
+   "점수"
+  ],
+  "Key": [
+   "IRON KEY",
+   "철 열쇠",
+   "잠긴 상자를 연다"
+  ],
+  "Ancient Ring": [
+   "ANCIENT RING",
+   "고대 수호자의 반지",
+   "모든 능력 상승"
+  ],
+  "Leather Gloves": [
+   "LEATHER GLOVES",
+   "가죽 장갑",
+   "공격력 조금 상승"
+  ],
+  "Bronze Bracer": [
+   "BRONZE BRACER",
+   "청동 팔찌",
+   "방어력 조금 상승"
+  ],
+  "Ruby Pendant": [
+   "RUBY PENDANT",
+   "루비 목걸이",
+   "최대 체력 조금 상승"
+  ],
+  "Feather Charm": [
+   "FEATHER CHARM",
+   "깃털 부적",
+   "속도 조금 상승"
+  ],
+  "Silver Circlet": [
+   "SILVER CIRCLET",
+   "은 머리띠",
+   "최대 체력 조금 상승"
+  ],
+  "Padded Vest": [
+   "PADDED VEST",
+   "누빔 조끼",
+   "방어력 조금 상승"
+  ],
+  "Buckler": [
+   "BUCKLER",
+   "버클러",
+   "방어력 조금 상승"
+  ],
+  "Holy Relic": [
+   "HOLY RELIC",
+   "성광의 성유물",
+   "빛으로 모두 태운다"
+  ],
+  "Thunder Rod": [
+   "THUNDER ROD",
+   "뇌전의 지팡이",
+   "적마다 벼락이 친다"
+  ],
+  "Meteor Orb": [
+   "METEOR ORB",
+   "운석의 보주",
+   "운석을 떨어뜨린다"
+  ],
+  "Frost Horn": [
+   "FROST HORN",
+   "서리의 뿔피리",
+   "얼음으로 늦춘다"
+  ],
+  "Inferno Scroll": [
+   "INFERNO SCROLL",
+   "업화의 두루마리",
+   "불 고리로 태운다"
+  ],
+  "Silver Oath Ring": [
+   "SILVER OATH RING",
+   "은빛 맹세 반지",
+   "망자·유령에 강함"
+  ]
+ }
+}

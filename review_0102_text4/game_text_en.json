@@ -1,0 +1,704 @@
+{
+ "title_world": "KINGDOM OF CALDERAN",
+ "opening": [
+  {
+   "bg": "opening_01_burning_kingdom",
+   "lines": [
+    "CALDERAN BURNED.",
+    "IN A SINGLE NIGHT."
+   ]
+  },
+  {
+   "bg": "opening_02_demon_knight",
+   "lines": [
+    "A KNIGHT FROM HELL.",
+    "HE SHOWED NO MERCY."
+   ]
+  },
+  {
+   "bg": "opening_03_castle_of_night",
+   "lines": [
+    "THE COURT MAGE",
+    "SOLD THE CASTLE."
+   ]
+  },
+  {
+   "bg": "opening_04_three_knights",
+   "lines": [
+    "THREE KNIGHTS LIVED.",
+    "CEDRIC LEADS THE WAY."
+   ]
+  },
+  {
+   "bg": "opening_05_knight_and_castle",
+   "lines": [
+    "ONLY ONE TARGET.",
+    "THE DEMON KNIGHT!"
+   ],
+   "layers": [
+    "opening_05_layer_villains",
+    "opening_05_layer_hero"
+   ]
+  },
+  {
+   "bg": "opening_06_title_flash",
+   "lines": [
+    "SHINE, MY BLADE!",
+    "TAKE BACK THE KINGDOM!"
+   ]
+  }
+ ],
+ "ending": [
+  {
+   "fx": "s6_ending_dawn",
+   "fx_loop": "s6_ending_dawn_loop",
+   "lines": [
+    "THE GATE IS SHUT.",
+    "MORNING HAS COME."
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "THE ABYSS IS GONE.",
+    "THE OATH IS KEPT."
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "CALDERAN",
+    "WILL RISE AGAIN."
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "title": "KINGDOM OF CALDERAN",
+   "lines": [
+    "DEMO"
+   ]
+  },
+  {
+   "title": "CREATED BY",
+   "lines": [
+    "Calderan Team"
+   ]
+  },
+  {
+   "title": "PIXEL ART",
+   "lines": [
+    "PixelLab"
+   ]
+  },
+  {
+   "title": "BACKGROUND/STORY DRAFT",
+   "lines": [
+    "Google Gemini"
+   ]
+  },
+  {
+   "title": "EFFECT TOOLS",
+   "lines": [
+    "pixelfx (patch-gg, MIT)",
+    "Sprite Fusion — Hugo Duprez",
+    "Hollow Crown — rehan-remade"
+   ]
+  },
+  {
+   "title": "SOUND EFFECTS (CC0)",
+   "lines": [
+    "Kenney",
+    "artisticdude (OpenGameArt)",
+    "StarNinjas (OpenGameArt)",
+    "plinkfx — Maximilian Feix"
+   ]
+  },
+  {
+   "title": "FONTS",
+   "lines": [
+    "Galmuri — quiple (OFL 1.1)"
+   ]
+  },
+  {
+   "title": "ENGINE",
+   "lines": [
+    "Godot Engine (MIT)",
+    "Juan Linietsky, Ariel Manzur",
+    "and contributors"
+   ]
+  },
+  {
+   "title": "DEV ASSISTANT",
+   "lines": [
+    "Claude Code (Anthropic)"
+   ]
+  },
+  {
+   "title": "",
+   "lines": [
+    "THANKS FOR PLAYING!"
+   ]
+  }
+ ],
+ "the_end": "THE END",
+ "characters": [
+  {
+   "stats": "res://actors/player/player_stats.tres",
+   "name_en": "CEDRIC",
+   "name_ko": "CEDRIC",
+   "hud_portrait": "res://art/ui/hud_v3/portrait_arthur.png",
+   "blurb": "VANGUARD OF CALDERAN",
+   "ki_burst": "RISE, LIGHT!"
+  },
+  {
+   "stats": "res://actors/player/player_stats_guanyu.tres",
+   "name_en": "GAWAIN",
+   "name_ko": "GAWAIN",
+   "blurb": "A GIANT OF RAW POWER",
+   "ki_burst": "I'LL CRUSH YOU ALL!"
+  },
+  {
+   "stats": "res://actors/player/player_stats_zhangfei.tres",
+   "name_en": "LANCELOT",
+   "name_ko": "LANCELOT",
+   "blurb": "A SWIFT, DEADLY KNIGHT",
+   "ki_burst": "I CUT THE WIND!"
+  }
+ ],
+ "bosses": {
+  "boss_b": {
+   "name_en": "PHANTOM WARLOCK",
+   "name_ko": "PHANTOM WARLOCK",
+   "intro": [
+    "ANOTHER SACRIFICE."
+   ],
+   "summon": "AWAKEN, STONE FIEND!",
+   "defeat": [
+    "MERELY A PHANTOM.",
+    "MEET ME IN THE TOWER."
+   ]
+  },
+  "boss": {
+   "name_en": "DEMON KNIGHT",
+   "name_ko": "DEMON KNIGHT",
+   "intro": [
+    "I NEED NO HUMANS."
+   ],
+   "phase2": "NOW KNOW TRUE FEAR!",
+   "defeat": [
+    "NOT BAD, INSECT.",
+    "DIE IN THE FOREST."
+   ],
+   "defeat_final": [
+    "THE GATE... WILL OPEN."
+   ]
+  },
+  "blood_orc": {
+   "name_en": "BLOOD ORC",
+   "name_ko": "BLOOD ORC",
+   "intro": [
+    "FRESH MEAT!"
+   ],
+   "defeat": [
+    "STILL... HUNGRY..."
+   ]
+  },
+  "arachnid_queen": {
+   "name_en": "ARACHNID QUEEN",
+   "name_ko": "ARACHNID QUEEN",
+   "intro": [
+    "WELCOME TO MY NEST."
+   ],
+   "phase2": "HOW DARE YOU! MY LEGS!",
+   "defeat": [
+    "MY CHILDREN..."
+   ]
+  },
+  "troll_miner": {
+   "name_en": "TROLL MINER",
+   "name_ko": "TROLL MINER",
+   "intro": [
+    "CHOKE AND DIE!"
+   ],
+   "defeat": [
+    "GAS... LEAKING..."
+   ]
+  },
+  "goliath_brute": {
+   "name_en": "GOLIATH BRUTE",
+   "name_ko": "GOLIATH BRUTE",
+   "intro": [
+    "I'LL GRIND YOU DOWN!"
+   ],
+   "phase2": "MY DRILL IS BURNING!",
+   "defeat": [
+    "MY MINE..."
+   ]
+  },
+  "enemy_amalgam": {
+   "name_en": "AMALGAM GHOUL",
+   "name_ko": "AMALGAM GHOUL",
+   "intro": [
+    "THE WATER... SO COLD..."
+   ],
+   "defeat": [
+    "AT LAST... WARMTH..."
+   ]
+  },
+  "enemy_commander": {
+   "name_en": "PHANTOM COMMANDER",
+   "name_ko": "PHANTOM COMMANDER",
+   "intro": [
+    "I GUARD THE GATE."
+   ],
+   "phase2": "KNIGHTS, CHARGE!",
+   "defeat": [
+    "THE CURSE IS BROKEN.",
+    "TAKE MY STRENGTH."
+   ]
+  },
+  "enemy_ronin": {
+   "name_en": "NAMELESS RONIN",
+   "name_ko": "NAMELESS RONIN",
+   "intro": [
+    "DRAW YOUR SWORD."
+   ],
+   "phase2": "NOW I FIGHT FOR REAL.",
+   "defeat": [
+    "A FINE... DUEL."
+   ]
+  },
+  "enemy_lich": {
+   "name_en": "LICH",
+   "name_ko": "LICH",
+   "intro": [
+    "BEGONE, LIVING ONE."
+   ],
+   "defeat": [
+    "NOW... I SLEEP..."
+   ]
+  },
+  "enemy_warlock": {
+   "name_en": "BLACK WARLOCK",
+   "name_ko": "BLACK WARLOCK",
+   "intro": [
+    "THE KINGDOM? I SOLD IT."
+   ],
+   "phase2": "THE ABYSS DEVOURED HELL.",
+   "defeat": [
+    "THE GATE IS OPEN.",
+    "THE ABYSS FOLLOWS..."
+   ]
+  },
+  "enemy_hell_hound": {
+   "name_en": "HELL HOUND",
+   "name_ko": "HELL HOUND"
+  },
+  "enemy_boss_abyss": {
+   "name_en": "ABYSS DEMON KNIGHT",
+   "name_ko": "ABYSS DEMON KNIGHT",
+   "intro": [
+    "THIS LAND IS MINE."
+   ],
+   "phase2": "I'LL DEVOUR YOU ALL!",
+   "defeat": [
+    "BEATEN BY AN INSECT..."
+   ]
+  }
+ },
+ "enemies": {
+  "bandit": {
+   "name_en": "RED BANDIT",
+   "name_ko": "RED BANDIT"
+  },
+  "archer": {
+   "name_en": "RED ARCHER",
+   "name_ko": "RED ARCHER"
+  },
+  "assassin": {
+   "name_en": "BLACK ASSASSIN",
+   "name_ko": "BLACK ASSASSIN"
+  },
+  "brute": {
+   "name_en": "BALD BRUTE",
+   "name_ko": "BALD BRUTE"
+  },
+  "gargoyle": {
+   "name_en": "STONE GARGOYLE",
+   "name_ko": "STONE GARGOYLE"
+  },
+  "forest_wolf": {
+   "name_en": "FOREST WOLF",
+   "name_ko": "FOREST WOLF"
+  },
+  "poison_goblin": {
+   "name_en": "POISON GOBLIN",
+   "name_ko": "POISON GOBLIN"
+  },
+  "heavy_merc": {
+   "name_en": "HEAVY MERC",
+   "name_ko": "HEAVY MERC"
+  },
+  "bomb_goblin": {
+   "name_en": "BOMB GOBLIN",
+   "name_ko": "BOMB GOBLIN"
+  },
+  "mask_enforcer": {
+   "name_en": "MASK ENFORCER",
+   "name_ko": "MASK ENFORCER"
+  },
+  "rust_golem": {
+   "name_en": "RUST GOLEM",
+   "name_ko": "RUST GOLEM"
+  },
+  "skeleton": {
+   "name_en": "SKELETON SOLDIER",
+   "name_ko": "SKELETON SOLDIER"
+  },
+  "wraith": {
+   "name_en": "VENGEFUL WRAITH",
+   "name_ko": "VENGEFUL WRAITH"
+  },
+  "ghoul": {
+   "name_en": "SLUDGE GHOUL",
+   "name_ko": "SLUDGE GHOUL"
+  },
+  "minotaur": {
+   "name_en": "MINOTAUR AXEMAN",
+   "name_ko": "MINOTAUR AXEMAN"
+  },
+  "dullahan": {
+   "name_en": "DULLAHAN LANCER",
+   "name_ko": "DULLAHAN LANCER"
+  },
+  "skel_mage": {
+   "name_en": "SKELETON MAGE",
+   "name_ko": "SKELETON MAGE"
+  },
+  "grimoire": {
+   "name_en": "FLYING GRIMOIRE",
+   "name_ko": "FLYING GRIMOIRE"
+  },
+  "elite_knight": {
+   "name_en": "ELITE KNIGHT",
+   "name_ko": "ELITE KNIGHT"
+  },
+  "fire_spirit": {
+   "name_en": "FIRE SPIRIT",
+   "name_ko": "FIRE SPIRIT"
+  },
+  "spiderling": {
+   "name_en": "SPIDERLING",
+   "name_ko": "SPIDERLING"
+  }
+ },
+ "stage_clear": {
+  "stage1_main": [
+   "HE FLED TO THE FOREST.",
+   "AFTER HIM!"
+  ],
+  "stage1_side": [
+   "THE PHANTOM IS GONE.",
+   "THE VAULT IS OPEN!"
+  ],
+  "stage2": [
+   "THE QUEEN IS SLAIN.",
+   "NEXT, THE MINE."
+  ],
+  "stage3": [
+   "THE MINE HAS FALLEN.",
+   "A CRYPT LIES BELOW."
+  ],
+  "stage4": [
+   "THE COMMANDER'S SOUL",
+   "WILL PROTECT YOU."
+  ],
+  "stage5": [
+   "THE TRAITOR IS DEAD.",
+   "BUT THE GATE IS OPEN."
+  ],
+  "stage6": [
+   "THE ABYSS FADES.",
+   "DAWN IS COMING."
+  ]
+ },
+ "stage_intro": {
+  "stage1": [
+   "THE CASTLE OF NIGHT.",
+   "RECLAIM THE THRONE!"
+  ],
+  "stage2": [
+   "AFTER HIM! INTO",
+   "THE BLOOD FOREST!"
+  ],
+  "stage3": [
+   "THE MAGIC STONE MINE.",
+   "CUT THEIR SUPPLY!"
+  ],
+  "stage4": [
+   "CRYPT OF OLD KNIGHTS.",
+   "THE DEAD HAVE RISEN."
+  ],
+  "stage5": [
+   "THE TOWER OF VOID.",
+   "FIND THE TRAITOR!"
+  ],
+  "stage6": [
+   "HELL LIES BEYOND.",
+   "END THIS NOW!"
+  ]
+ },
+ "captions": {
+  "vault_open": [
+   "THE VAULT DOOR",
+   "IS OPEN!"
+  ],
+  "secret_passage": [
+   "THE PASSAGE ENDS.",
+   "THE THRONE ROOM!"
+  ],
+  "stage2_branch": [
+   "WHICH WAY?"
+  ],
+  "stage2_secret": [
+   "A HIDDEN CELLAR!"
+  ],
+  "stage3_branch": [
+   "SOMETHING'S IN THE GAS."
+  ],
+  "stage3_secret": [
+   "THE OVERSEER'S VAULT!"
+  ],
+  "stage3_collapse": [
+   "THE MINE IS FALLING!",
+   "GET OUT NOW!"
+  ],
+  "stage4_branch": [
+   "THERE'S A CRACKED WALL."
+  ],
+  "stage4_secret": [
+   "AN UNCURSED ALTAR.",
+   "BORROW THE RELICS."
+  ],
+  "stage4_seal": [
+   "REST WELL, COMMANDER.",
+   "THE TOWER IS UNSEALED."
+  ],
+  "stage5_branch": [
+   "A PATH BEHIND THE BOOKS."
+  ],
+  "stage5_secret": [
+   "A SAINT'S BLESSING."
+  ],
+  "stage5_void": [
+   "THE TOWER IS FALLING!",
+   "CLIMB TO THE TOP!"
+  ],
+  "stage6_branch": [
+   "A BEAST IS BREATHING..."
+  ],
+  "stage6_secret": [
+   "THE BOOTS OF WIND!",
+   "YOU FEEL LIGHTER."
+  ],
+  "stage6_collapse": [
+   "THE PATH IS FALLING!",
+   "DON'T STOP!"
+  ]
+ },
+ "game_over": "IS THIS THE END...?",
+ "continue": "RISE AGAIN!",
+ "items": {
+  "Small Potion": [
+   "MINOR POTION",
+   "MINOR POTION",
+   "RESTORES SOME HP"
+  ],
+  "Super Potion": [
+   "MAJOR POTION",
+   "MAJOR POTION",
+   "RESTORES MUCH HP"
+  ],
+  "Mana Potion": [
+   "MANA POTION",
+   "MANA POTION",
+   "RESTORES MP"
+  ],
+  "Blessing": [
+   "DIVINE BLESSING",
+   "DIVINE BLESSING",
+   "ATTACK UP FOR A WHILE"
+  ],
+  "Haste": [
+   "WIND ELIXIR",
+   "WIND ELIXIR",
+   "SPEED UP FOR A WHILE"
+  ],
+  "Chicken Leg": [
+   "ROAST MEAT",
+   "ROAST MEAT",
+   "RESTORES HP"
+  ],
+  "Boots of Speed": [
+   "LEATHER BOOTS",
+   "LEATHER BOOTS",
+   "SPEED UP"
+  ],
+  "Boots of Wind": [
+   "BOOTS OF WIND",
+   "BOOTS OF WIND",
+   "SPEED UP (BIG)"
+  ],
+  "Chain Mail": [
+   "CHAIN MAIL",
+   "CHAIN MAIL",
+   "DEFENSE UP"
+  ],
+  "Plate Armor": [
+   "PLATE ARMOR",
+   "PLATE ARMOR",
+   "DEFENSE UP, BUT SLOWER"
+  ],
+  "Leather Cap": [
+   "LEATHER CAP",
+   "LEATHER CAP",
+   "DEFENSE UP (SMALL)"
+  ],
+  "Iron Helm": [
+   "IRON HELM",
+   "IRON HELM",
+   "DEFENSE UP"
+  ],
+  "Wooden Shield": [
+   "WOODEN SHIELD",
+   "WOODEN SHIELD",
+   "DEFENSE UP"
+  ],
+  "Tower Shield": [
+   "TOWER SHIELD",
+   "TOWER SHIELD",
+   "DEFENSE UP, BUT SLOWER"
+  ],
+  "Ring of Strength": [
+   "RING OF POWER",
+   "RING OF POWER",
+   "ATTACK UP"
+  ],
+  "Ring of Vitality": [
+   "RING OF LIFE",
+   "RING OF LIFE",
+   "MAX HP UP"
+  ],
+  "Dagger": [
+   "THROWING DAGGER",
+   "THROWING DAGGER",
+   "THROWN FROM AFAR"
+  ],
+  "Hammer": [
+   "THROWING HAMMER",
+   "THROWING HAMMER",
+   "STUNS ENEMIES"
+  ],
+  "Small Oil": [
+   "FIRE FLASK",
+   "FIRE FLASK",
+   "BURSTS INTO FLAMES"
+  ],
+  "Large Oil": [
+   "HELLFIRE FLASK",
+   "HELLFIRE FLASK",
+   "A HUGE BLAZE"
+  ],
+  "Sword": [
+   "BROADSWORD",
+   "BROADSWORD",
+   "AN OLD SWORD"
+  ],
+  "Gem": [
+   "RUBY GEM",
+   "RUBY GEM",
+   "BIG SCORE"
+  ],
+  "Gold": [
+   "GOLD COIN",
+   "GOLD COIN",
+   "SCORE"
+  ],
+  "Key": [
+   "IRON KEY",
+   "IRON KEY",
+   "OPENS LOCKED CHESTS"
+  ],
+  "Ancient Ring": [
+   "ANCIENT RING",
+   "ANCIENT RING",
+   "ALL STATS UP"
+  ],
+  "Leather Gloves": [
+   "LEATHER GLOVES",
+   "LEATHER GLOVES",
+   "ATTACK UP (SMALL)"
+  ],
+  "Bronze Bracer": [
+   "BRONZE BRACER",
+   "BRONZE BRACER",
+   "DEFENSE UP (SMALL)"
+  ],
+  "Ruby Pendant": [
+   "RUBY PENDANT",
+   "RUBY PENDANT",
+   "MAX HP UP (SMALL)"
+  ],
+  "Feather Charm": [
+   "FEATHER CHARM",
+   "FEATHER CHARM",
+   "SPEED UP (SMALL)"
+  ],
+  "Silver Circlet": [
+   "SILVER CIRCLET",
+   "SILVER CIRCLET",
+   "MAX HP UP (SMALL)"
+  ],
+  "Padded Vest": [
+   "PADDED VEST",
+   "PADDED VEST",
+   "DEFENSE UP (SMALL)"
+  ],
+  "Buckler": [
+   "BUCKLER",
+   "BUCKLER",
+   "DEFENSE UP (SMALL)"
+  ],
+  "Holy Relic": [
+   "HOLY RELIC",
+   "HOLY RELIC",
+   "LIGHT BURNS ALL FOES"
+  ],
+  "Thunder Rod": [
+   "THUNDER ROD",
+   "THUNDER ROD",
+   "BOLTS STRIKE EACH FOE"
+  ],
+  "Meteor Orb": [
+   "METEOR ORB",
+   "METEOR ORB",
+   "CALLS DOWN METEORS"
+  ],
+  "Frost Horn": [
+   "FROST HORN",
+   "FROST HORN",
+   "ICE SLOWS ENEMIES"
+  ],
+  "Inferno Scroll": [
+   "INFERNO SCROLL",
+   "INFERNO SCROLL",
+   "A RING OF FIRE"
+  ],
+  "Silver Oath Ring": [
+   "SILVER OATH RING",
+   "SILVER OATH RING",
+   "STRONG VS THE UNDEAD"
+  ]
+ }
+}

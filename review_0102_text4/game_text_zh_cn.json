@@ -1,0 +1,704 @@
+{
+ "title_world": "卡尔德兰王国",
+ "opening": [
+  {
+   "bg": "opening_01_burning_kingdom",
+   "lines": [
+    "卡尔德兰燃烧了。",
+    "仅仅一夜之间。"
+   ]
+  },
+  {
+   "bg": "opening_02_demon_knight",
+   "lines": [
+    "来自魔界的骑士。",
+    "毫无慈悲。"
+   ]
+  },
+  {
+   "bg": "opening_03_castle_of_night",
+   "lines": [
+    "叛变的宫廷法师",
+    "出卖了王城。"
+   ]
+  },
+  {
+   "bg": "opening_04_three_knights",
+   "lines": [
+    "幸存的三名骑士。",
+    "塞德里克打头阵。"
+   ]
+  },
+  {
+   "bg": "opening_05_knight_and_castle",
+   "lines": [
+    "目标只有一个。",
+    "恶魔骑士！"
+   ],
+   "layers": [
+    "opening_05_layer_villains",
+    "opening_05_layer_hero"
+   ]
+  },
+  {
+   "bg": "opening_06_title_flash",
+   "lines": [
+    "剑啊，闪耀吧！",
+    "夺回王国！"
+   ]
+  }
+ ],
+ "ending": [
+  {
+   "fx": "s6_ending_dawn",
+   "fx_loop": "s6_ending_dawn_loop",
+   "lines": [
+    "大门关闭了。",
+    "清晨来临。"
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "深渊消散，",
+    "誓言已兑现。"
+   ]
+  },
+  {
+   "fx": "s6_ending_dawn_loop",
+   "lines": [
+    "卡尔德兰",
+    "将再次崛起。"
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "title": "卡尔德兰王国",
+   "lines": [
+    "DEMO"
+   ]
+  },
+  {
+   "title": "制作",
+   "lines": [
+    "Calderan Team"
+   ]
+  },
+  {
+   "title": "像素美术",
+   "lines": [
+    "PixelLab"
+   ]
+  },
+  {
+   "title": "背景与剧情草案",
+   "lines": [
+    "Google Gemini"
+   ]
+  },
+  {
+   "title": "特效工具",
+   "lines": [
+    "pixelfx (patch-gg, MIT)",
+    "Sprite Fusion — Hugo Duprez",
+    "Hollow Crown — rehan-remade"
+   ]
+  },
+  {
+   "title": "音效 (CC0)",
+   "lines": [
+    "Kenney",
+    "artisticdude (OpenGameArt)",
+    "StarNinjas (OpenGameArt)",
+    "plinkfx — Maximilian Feix"
+   ]
+  },
+  {
+   "title": "字体",
+   "lines": [
+    "Galmuri — quiple (OFL 1.1)"
+   ]
+  },
+  {
+   "title": "引擎",
+   "lines": [
+    "Godot Engine (MIT)",
+    "Juan Linietsky, Ariel Manzur",
+    "and contributors"
+   ]
+  },
+  {
+   "title": "开发助手",
+   "lines": [
+    "Claude Code (Anthropic)"
+   ]
+  },
+  {
+   "title": "",
+   "lines": [
+    "感谢游玩！"
+   ]
+  }
+ ],
+ "the_end": "THE END",
+ "characters": [
+  {
+   "stats": "res://actors/player/player_stats.tres",
+   "name_en": "CEDRIC",
+   "name_ko": "塞德里克",
+   "hud_portrait": "res://art/ui/hud_v3/portrait_arthur.png",
+   "blurb": "卡尔德兰先锋骑士",
+   "ki_burst": "光啊，升起吧！"
+  },
+  {
+   "stats": "res://actors/player/player_stats_guanyu.tres",
+   "name_en": "GAWAIN",
+   "name_ko": "高文",
+   "blurb": "力大无穷的巨汉",
+   "ki_burst": "全部粉碎！"
+  },
+  {
+   "stats": "res://actors/player/player_stats_zhangfei.tres",
+   "name_en": "LANCELOT",
+   "name_ko": "兰斯洛特",
+   "blurb": "迅捷致命的骑士",
+   "ki_burst": "斩断疾风！"
+  }
+ ],
+ "bosses": {
+  "boss_b": {
+   "name_en": "PHANTOM WARLOCK",
+   "name_ko": "幻影黑术士",
+   "intro": [
+    "又来了个祭品。"
+   ],
+   "summon": "醒来吧，石像！",
+   "defeat": [
+    "这不过是幻影。",
+    "我在塔中等你。"
+   ]
+  },
+  "boss": {
+   "name_en": "DEMON KNIGHT",
+   "name_ko": "恶魔骑士",
+   "intro": [
+    "人类毫无用处。"
+   ],
+   "phase2": "见识真正的恐惧吧！",
+   "defeat": [
+    "不错嘛，虫子。",
+    "森林就是你的坟墓。"
+   ],
+   "defeat_final": [
+    "大门…终将开启。"
+   ]
+  },
+  "blood_orc": {
+   "name_en": "BLOOD ORC",
+   "name_ko": "鲜血兽人",
+   "intro": [
+    "新鲜的肉！"
+   ],
+   "defeat": [
+    "肚子…好饿…"
+   ]
+  },
+  "arachnid_queen": {
+   "name_en": "ARACHNID QUEEN",
+   "name_ko": "蛛后",
+   "intro": [
+    "欢迎来到我的巢穴。"
+   ],
+   "phase2": "竟敢伤我的腿！",
+   "defeat": [
+    "我的孩子们…"
+   ]
+  },
+  "troll_miner": {
+   "name_en": "TROLL MINER",
+   "name_ko": "毒气巨魔矿工",
+   "intro": [
+    "窒息而死吧！"
+   ],
+   "defeat": [
+    "毒气…漏了…"
+   ]
+  },
+  "goliath_brute": {
+   "name_en": "GOLIATH BRUTE",
+   "name_ko": "歌利亚蛮兵",
+   "intro": [
+    "把你碾成粉末！"
+   ],
+   "phase2": "钻头燃烧起来了！",
+   "defeat": [
+    "我的矿山…"
+   ]
+  },
+  "enemy_amalgam": {
+   "name_en": "AMALGAM GHOUL",
+   "name_ko": "融合食尸鬼",
+   "intro": [
+    "水里…好冷…"
+   ],
+   "defeat": [
+    "终于…暖和了…"
+   ]
+  },
+  "enemy_commander": {
+   "name_en": "PHANTOM COMMANDER",
+   "name_ko": "前代骑士团长",
+   "intro": [
+    "大门由我守护。"
+   ],
+   "phase2": "骑士团，冲锋！",
+   "defeat": [
+    "诅咒解除了。",
+    "收下我的力量吧。"
+   ]
+  },
+  "enemy_ronin": {
+   "name_en": "NAMELESS RONIN",
+   "name_ko": "无名剑客",
+   "intro": [
+    "拔剑吧。"
+   ],
+   "phase2": "现在我要认真了。",
+   "defeat": [
+    "真是…一场好决斗。"
+   ]
+  },
+  "enemy_lich": {
+   "name_en": "LICH",
+   "name_ko": "巫妖",
+   "intro": [
+    "活人，滚出去。"
+   ],
+   "defeat": [
+    "终于…能长眠了…"
+   ]
+  },
+  "enemy_warlock": {
+   "name_en": "BLACK WARLOCK",
+   "name_ko": "黑术士",
+   "intro": [
+    "王国？我卖掉了。"
+   ],
+   "phase2": "魔界已被深渊吞噬。",
+   "defeat": [
+    "门已打开。",
+    "深渊也将随之而来…"
+   ]
+  },
+  "enemy_hell_hound": {
+   "name_en": "HELL HOUND",
+   "name_ko": "地狱犬"
+  },
+  "enemy_boss_abyss": {
+   "name_en": "ABYSS DEMON KNIGHT",
+   "name_ko": "深渊恶魔骑士",
+   "intro": [
+    "这片土地归我了。"
+   ],
+   "phase2": "把一切都吞噬！",
+   "defeat": [
+    "竟败给…一只虫子…"
+   ]
+  }
+ },
+ "enemies": {
+  "bandit": {
+   "name_en": "RED BANDIT",
+   "name_ko": "红衣山贼"
+  },
+  "archer": {
+   "name_en": "RED ARCHER",
+   "name_ko": "红衣弓手"
+  },
+  "assassin": {
+   "name_en": "BLACK ASSASSIN",
+   "name_ko": "黑衣刺客"
+  },
+  "brute": {
+   "name_en": "BALD BRUTE",
+   "name_ko": "秃头巨汉"
+  },
+  "gargoyle": {
+   "name_en": "STONE GARGOYLE",
+   "name_ko": "石像鬼"
+  },
+  "forest_wolf": {
+   "name_en": "FOREST WOLF",
+   "name_ko": "森林狼"
+  },
+  "poison_goblin": {
+   "name_en": "POISON GOBLIN",
+   "name_ko": "剧毒哥布林"
+  },
+  "heavy_merc": {
+   "name_en": "HEAVY MERC",
+   "name_ko": "重装佣兵"
+  },
+  "bomb_goblin": {
+   "name_en": "BOMB GOBLIN",
+   "name_ko": "炸弹哥布林"
+  },
+  "mask_enforcer": {
+   "name_en": "MASK ENFORCER",
+   "name_ko": "防毒面具执行官"
+  },
+  "rust_golem": {
+   "name_en": "RUST GOLEM",
+   "name_ko": "锈铁魔像"
+  },
+  "skeleton": {
+   "name_en": "SKELETON SOLDIER",
+   "name_ko": "骷髅士兵"
+  },
+  "wraith": {
+   "name_en": "VENGEFUL WRAITH",
+   "name_ko": "怨灵"
+  },
+  "ghoul": {
+   "name_en": "SLUDGE GHOUL",
+   "name_ko": "污水食尸鬼"
+  },
+  "minotaur": {
+   "name_en": "MINOTAUR AXEMAN",
+   "name_ko": "牛头人斧兵"
+  },
+  "dullahan": {
+   "name_en": "DULLAHAN LANCER",
+   "name_ko": "无头骑士枪兵"
+  },
+  "skel_mage": {
+   "name_en": "SKELETON MAGE",
+   "name_ko": "骷髅法师"
+  },
+  "grimoire": {
+   "name_en": "FLYING GRIMOIRE",
+   "name_ko": "飞天魔导书"
+  },
+  "elite_knight": {
+   "name_en": "ELITE KNIGHT",
+   "name_ko": "精英骑士"
+  },
+  "fire_spirit": {
+   "name_en": "FIRE SPIRIT",
+   "name_ko": "火焰精灵"
+  },
+  "spiderling": {
+   "name_en": "SPIDERLING",
+   "name_ko": "小蜘蛛"
+  }
+ },
+ "stage_clear": {
+  "stage1_main": [
+   "他逃进了森林。",
+   "追上去！"
+  ],
+  "stage1_side": [
+   "击退了幻影。",
+   "宝库打开了！"
+  ],
+  "stage2": [
+   "斩杀了蛛后。",
+   "下一站，魔石矿山。"
+  ],
+  "stage3": [
+   "矿山坍塌了。",
+   "下面是一座墓穴。"
+  ],
+  "stage4": [
+   "团长的灵魂",
+   "将守护你。"
+  ],
+  "stage5": [
+   "斩杀了叛徒。",
+   "但大门已经打开。"
+  ],
+  "stage6": [
+   "深渊消散了。",
+   "王国迎来清晨。"
+  ]
+ },
+ "stage_intro": {
+  "stage1": [
+   "这里是夜之城。",
+   "夺回王座！"
+  ],
+  "stage2": [
+   "追击敌人，",
+   "进入鲜血森林！"
+  ],
+  "stage3": [
+   "这里是魔石矿山。",
+   "切断补给！"
+  ],
+  "stage4": [
+   "古代骑士的墓穴。",
+   "亡者苏醒了。"
+  ],
+  "stage5": [
+   "这里是虚空之塔。",
+   "找出叛徒！"
+  ],
+  "stage6": [
+   "门后便是魔界。",
+   "做个了断吧！"
+  ]
+ },
+ "captions": {
+  "vault_open": [
+   "宝库的大门",
+   "打开了！"
+  ],
+  "secret_passage": [
+   "密道的尽头，",
+   "正是王座之间！"
+  ],
+  "stage2_branch": [
+   "走哪条路？"
+  ],
+  "stage2_secret": [
+   "隐藏的仓库！"
+  ],
+  "stage3_branch": [
+   "毒气室里有东西。"
+  ],
+  "stage3_secret": [
+   "矿长的金库！"
+  ],
+  "stage3_collapse": [
+   "矿山要塌了！",
+   "快逃出去！"
+  ],
+  "stage4_branch": [
+   "有一面开裂的墙。"
+  ],
+  "stage4_secret": [
+   "未被诅咒的祭坛。",
+   "借用遗物吧。"
+  ],
+  "stage4_seal": [
+   "团长，请安息。",
+   "高塔的封印解除了。"
+  ],
+  "stage5_branch": [
+   "书架后面有路。"
+  ],
+  "stage5_secret": [
+   "圣者的祝福。"
+  ],
+  "stage5_void": [
+   "高塔要塌了！",
+   "往上爬！"
+  ],
+  "stage6_branch": [
+   "有野兽的喘息声…"
+  ],
+  "stage6_secret": [
+   "疾风之靴！",
+   "身体变轻了。"
+  ],
+  "stage6_collapse": [
+   "道路要塌了！",
+   "别停下！"
+  ]
+ },
+ "game_over": "到此为止了吗…",
+ "continue": "再次站起来！",
+ "items": {
+  "Small Potion": [
+   "MINOR POTION",
+   "初级生命水",
+   "恢复少量体力"
+  ],
+  "Super Potion": [
+   "MAJOR POTION",
+   "高级生命水",
+   "恢复大量体力"
+  ],
+  "Mana Potion": [
+   "MANA POTION",
+   "魔力药水",
+   "恢复魔力"
+  ],
+  "Blessing": [
+   "DIVINE BLESSING",
+   "神圣祝福",
+   "短时间提升攻击"
+  ],
+  "Haste": [
+   "WIND ELIXIR",
+   "疾风灵药",
+   "短时间提升速度"
+  ],
+  "Chicken Leg": [
+   "ROAST MEAT",
+   "烤肉",
+   "恢复体力"
+  ],
+  "Boots of Speed": [
+   "LEATHER BOOTS",
+   "皮靴",
+   "提升移动速度"
+  ],
+  "Boots of Wind": [
+   "BOOTS OF WIND",
+   "疾风之靴",
+   "大幅提升速度"
+  ],
+  "Chain Mail": [
+   "CHAIN MAIL",
+   "锁子甲",
+   "提升防御"
+  ],
+  "Plate Armor": [
+   "PLATE ARMOR",
+   "板甲",
+   "提升防御，略减速"
+  ],
+  "Leather Cap": [
+   "LEATHER CAP",
+   "皮帽",
+   "略微提升防御"
+  ],
+  "Iron Helm": [
+   "IRON HELM",
+   "钢铁头盔",
+   "提升防御"
+  ],
+  "Wooden Shield": [
+   "WOODEN SHIELD",
+   "木盾",
+   "提升防御"
+  ],
+  "Tower Shield": [
+   "TOWER SHIELD",
+   "塔盾",
+   "提升防御，略减速"
+  ],
+  "Ring of Strength": [
+   "RING OF POWER",
+   "力量之戒",
+   "提升攻击"
+  ],
+  "Ring of Vitality": [
+   "RING OF LIFE",
+   "生命之戒",
+   "提升最大体力"
+  ],
+  "Dagger": [
+   "THROWING DAGGER",
+   "投掷短剑",
+   "可远距离投掷"
+  ],
+  "Hammer": [
+   "THROWING HAMMER",
+   "投掷锤",
+   "使敌人眩晕"
+  ],
+  "Small Oil": [
+   "FIRE FLASK",
+   "火焰瓶",
+   "投掷后起火"
+  ],
+  "Large Oil": [
+   "HELLFIRE FLASK",
+   "地狱火焰瓶",
+   "燃起熊熊大火"
+  ],
+  "Sword": [
+   "BROADSWORD",
+   "阔剑",
+   "一把旧剑"
+  ],
+  "Gem": [
+   "RUBY GEM",
+   "红宝石",
+   "获得高分"
+  ],
+  "Gold": [
+   "GOLD COIN",
+   "金币",
+   "获得分数"
+  ],
+  "Key": [
+   "IRON KEY",
+   "铁钥匙",
+   "打开上锁的箱子"
+  ],
+  "Ancient Ring": [
+   "ANCIENT RING",
+   "古代守护者之戒",
+   "提升所有能力"
+  ],
+  "Leather Gloves": [
+   "LEATHER GLOVES",
+   "皮手套",
+   "略微提升攻击"
+  ],
+  "Bronze Bracer": [
+   "BRONZE BRACER",
+   "青铜护腕",
+   "略微提升防御"
+  ],
+  "Ruby Pendant": [
+   "RUBY PENDANT",
+   "红宝石项链",
+   "略微提升最大体力"
+  ],
+  "Feather Charm": [
+   "FEATHER CHARM",
+   "羽毛护符",
+   "略微提升速度"
+  ],
+  "Silver Circlet": [
+   "SILVER CIRCLET",
+   "银头环",
+   "略微提升最大体力"
+  ],
+  "Padded Vest": [
+   "PADDED VEST",
+   "棉甲背心",
+   "略微提升防御"
+  ],
+  "Buckler": [
+   "BUCKLER",
+   "小圆盾",
+   "略微提升防御"
+  ],
+  "Holy Relic": [
+   "HOLY RELIC",
+   "圣光遗物",
+   "以圣光灼烧全体"
+  ],
+  "Thunder Rod": [
+   "THUNDER ROD",
+   "雷电之杖",
+   "雷击每个敌人"
+  ],
+  "Meteor Orb": [
+   "METEOR ORB",
+   "陨石宝珠",
+   "召唤陨石坠落"
+  ],
+  "Frost Horn": [
+   "FROST HORN",
+   "寒霜号角",
+   "冰霜减缓敌人"
+  ],
+  "Inferno Scroll": [
+   "INFERNO SCROLL",
+   "业火卷轴",
+   "火环灼烧敌人"
+  ],
+  "Silver Oath Ring": [
+   "SILVER OATH RING",
+   "银誓之戒",
+   "克制亡者与幽灵"
+  ]
+ }
+}
