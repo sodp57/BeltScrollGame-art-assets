@@ -18,8 +18,9 @@ Tension: something terrible is near and it is coming slowly. Half-step dissonanc
 
 ## 전투 곡 공통 문장 (사용자 01/02 "너무 늘어진다, 전투용으로 텐션 올리기")
 - 전투 곡 02·04·05·09~16은 위의 공통 문장과 위기감 문장 대신 이것만 붙입니다. 어두운 음색은 그대로, 쉬지 않는 반복 리듬으로 긴장을 만듭니다. 88~108 BPM.
+- 사용자 01/02 "결과물은 좋은데 다 비슷하게 들린다" → 같은 공통 문장이 길어 곡을 덮었음. 공통 문장을 줄이고 곡마다 **대표 소리·박자·첫 소리**를 다르게 함(80~116 BPM).
 ```
-Battle style: dark medieval combat score for a few low instruments: cellos, double basses, violas, bassoon, low horn and a dry deep hand drum. Starts at full tension in the first second, with no slow introduction. A short, hard low string ostinato repeats without stopping and pushes the music forward; every eight bars one new layer or a harsher accent raises the pressure, then it tightens again. Short clipped notes, strong accents, no long held pads, no empty pauses. Natural minor and Phrygian harmony only, no major chords, no heroic or triumphant melody. Menacing, tense and physical. Instrumental, no drum kit, no synthesizer, no choir, loopable, around 90 seconds.
+Battle style: dark medieval combat music for a small dry ensemble, tense from the first second. The main sound above must stay in front for the whole piece. Minor and Phrygian only, no major chords, not heroic, no drum kit, no synthesizer. Instrumental, loopable, around 90 seconds.
 ```
 
 ## 곡별 프롬프트
@@ -31,7 +32,7 @@ A kingdom already lost. Mournful, very slow, 54 BPM, D minor. A single cello pla
 
 ### 02_stage1_castle — 성문 통로·안뜰 (스테이지 1 일반 구간)
 ```
-Fighting through a condemned castle full of the dead. Grim and determined, 96 BPM, E minor. Cellos hammer a short low figure in steady eighth notes, a bassoon and low horn trade a bleak three-note theme, hand drum hits on every beat.
+Main sound: hammering cellos. Fighting through a condemned castle full of the dead. 4/4, 96 BPM, E minor. Opens with cellos alone striking a hard low figure in steady eighth notes. A low horn and bassoon trade a bleak three-note theme, hand drum on every beat.
 ```
 
 ### 03_crypt — 지하 묘실 (샛길)
@@ -41,12 +42,12 @@ Alone in a burial chamber, the torch is dying. Almost still, 50 BPM, C minor. Ba
 
 ### 04_midboss_sorcerer — 흑주술사 전투
 ```
-Battle against a dark sorcerer in the middle of his ritual. Evil and tightening, 104 BPM, F sharp minor. Violas circle quickly on three close notes, sharp stabs from low strings interrupt, a bassoon crawls beneath, the drum beats like a racing heart.
+Main sound: a dry, out-of-tune harpsichord. Battle against a dark sorcerer in the middle of his ritual. Limping 7/8 rhythm, 112 BPM, F sharp minor. Opens with the harpsichord circling nervously on three close notes. A bassoon whispers a crooked melody below, violas stab without warning. No drum at all.
 ```
 
 ### 05_boss_demon_knight — 데몬 나이트 전투
 ```
-Battle against a cursed black knight. Merciless and crushing, 100 BPM, B minor. Double basses and cellos drive a grim galloping figure without rest, low horn strikes a four-note theme with terrible weight, heavy drum on the first beat.
+Main sound: a small old pipe organ in its lowest register. Battle against a cursed black knight on his throne. Galloping 12/8 rhythm, 100 BPM, B minor. Opens with one crushing organ chord, then double basses gallop without rest. Two trombones snarl a grim four-note theme, heavy drum on the first beat.
 ```
 
 ### 06_stage_clear — 스테이지 클리어 (짧은 곡)
@@ -66,40 +67,40 @@ Grey dawn over ashes, the war is over and many are gone. Tired, tender and sorro
 
 ### 09_stage2_forest — 피의 숲 (스테이지 2)
 ```
-Ambushed in a cursed forest, enemies on every side. Hunted and feral, 100 BPM, D minor. Dry fast plucked low strings like running feet, sour bent notes from a bassoon, sudden viola scrapes, restless hand drum.
+Main sound: a hurdy-gurdy drone and a hoarse low wooden flute. Ambushed in a cursed forest, hunted like an animal. Pagan 6/8 rhythm, 104 BPM, D minor. Opens with frame drums alone. The flute plays a short feral folk phrase with bent, breathy notes. No orchestra strings.
 ```
 
 ### 10_boss_spider_queen — 거미 여왕 둥지 (스테이지 2 보스)
 ```
-Battle in the nest of a giant spider. Crawling panic, 108 BPM, C minor. Quick plucked strings climb and fall in half steps, violas tremble near the bridge, abrupt one-beat stops, then the attack resumes.
+Main sound: only plucked strings and wooden bow taps. Battle in a giant spider's nest. Uneven 5/4 rhythm, 116 BPM, C minor. Opens with a few single plucks that quickly multiply like many legs. Notes scurry up and drop in half steps, sudden one-beat stops. No drum, no horn, no long notes.
 ```
 
 ### 11_stage3_mine — 버려진 광산 (스테이지 3)
 ```
-Fighting deep in a collapsing mine. Heavy and airless, 92 BPM, E minor. Double basses grind a pounding work rhythm, an iron strike on every second beat, a low horn groans a worn theme above it.
+Main sound: hammers on iron, dragging chains and wooden mallets. Fighting deep in a collapsing mine. Stomping 4/4, 88 BPM, E minor. Opens with iron strikes alone setting a work rhythm. A contrabassoon grinds a low rough riff, and short worn phrases come from a single cello. Mostly percussion, very little melody.
 ```
 
 ### 12_boss_goliath — 족장 골리앗 (스테이지 3 보스)
 ```
-Battle against a giant troll chieftain. Brutal and overwhelming, 88 BPM, A minor. Huge stomping low string accents, a deep drum answers each one, cellos churn in fast notes between the steps, low horn growls the theme.
+Main sound: one enormous deep drum and two tubas. Battle against a giant troll chieftain. Lumbering 3/4, 80 BPM, A minor. Opens with three huge footsteps and silence. The tubas growl a slow brutal theme, and between the steps double basses scrape a fast angry figure.
 ```
 
 ### 13_stage4_crypt — 침수된 납골당 (스테이지 4)
 ```
-Betrayed knights rise from black water. Ghostly and pressing, 92 BPM, B minor. A cold pulsing bass figure never stops, solo cello cuts through with a bitter lament, violas slide in falling half steps.
+Main sound: a solo viola da gamba and a cold funeral bell. Betrayed knights rise from black water. Flowing triplets, 92 BPM, B minor. Opens with the bell, then the gamba plays a bitter winding lament that never stops moving over a quiet pulsing bass. Sorrow turned into pressure. No drum.
 ```
 
 ### 14_boss_phantom_commander — 선대 기사단장 (스테이지 4 보스)
 ```
-Duel with a dead commander. Tragic and furious, 102 BPM, G minor. Cellos and violas drive a tense marching figure, a low horn carries a ruined battle call, the drum snaps like a war march for the dead.
+Main sound: a military field drum and distant horn calls. Duel with a dead commander. Strict war march 4/4, 108 BPM, G minor. Opens with the field drum alone. A ruined battle call is passed between two low horns, while cellos and violas chase each other with the same theme like a duel.
 ```
 
 ### 15_stage5_void_tower — 공허의 탑 (스테이지 5)
 ```
-Fighting upward while the void rises below. Dizzying and desperate, 98 BPM, F sharp minor. Violas repeat a fast figure that feels slightly wrong, the bass climbs in half steps and drops back again, a bassoon wanders in fear.
+Main sound: the lowest keys of an old piano, struck hard, and bowed metal. Fighting upward while the void rises below. Unstable 7/4 rhythm, 100 BPM, F sharp minor. Opens with a piano figure that seems to lose a beat each time. The bass climbs in half steps and suddenly falls. Strange, dizzying, no real melody.
 ```
 
 ### 16_stage6_hell_gate — 마계의 문 (스테이지 6 · 최종)
 ```
-The last battle at the gate of hell. Black, immense and unstoppable, 106 BPM, D minor. All low strings charge in a hard driving figure, low horn states a doomed theme, pounding deep drum, dissonance growing heavier with each return.
+Main sound: a few monks chanting one low wordless note, as an instrument, and a deep tolling bell. The last battle at the gate of hell. Driving 4/4, 110 BPM, D minor. Opens with the chant alone, then all low strings charge. A doomed theme from trombones returns three times, each time darker and heavier.
 ```
